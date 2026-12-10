@@ -1,0 +1,14 @@
+
+.reader-library .short-answer { max-width: 72ch; border-left: 3px solid var(--red); padding-left: 1rem; }
+.reader-library .comparison-jump { display: flex; flex-wrap: wrap; gap: .55rem 1.1rem; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.reader-comparison-body > p, .reader-comparison-body > ul, .reader-comparison-body > ol { max-width: 77ch; }
+.reader-comparison-body h2 { margin-top: 2.8rem; border-top: 1px solid var(--line); padding-top: .8rem; }
+.reader-comparison-body h2, .reader-comparison-body h3 { scroll-margin-top: 2rem; }
+.reader-comparison-body img { display: block; max-width: min(100%, 850px); height: auto; background: var(--panel); border: 1px solid var(--line); }
+.comparison-table { overflow-x: auto; margin: 1.25rem 0 2rem; }
+.comparison-table:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.comparison-table table { width: 100%; border-collapse: collapse; min-width: 36rem; font: .94rem/1.5 var(--sans); }
+.comparison-table th, .comparison-table td { text-align: left; padding: .65rem .8rem; border: 1px solid var(--line); vertical-align: top; }
+.comparison-table thead th, .comparison-table tbody th { background: var(--panel); }
+.reader-library .article-formats { padding: 1rem 0; border-top: 1px solid var(--line); }
+.reader-library .article-formats > a + a { margin-left: 1rem; }

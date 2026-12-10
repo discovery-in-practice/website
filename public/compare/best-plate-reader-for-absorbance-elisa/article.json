@@ -1,0 +1,354 @@
+{
+  "schema_version": "1.0",
+  "id": "best-plate-reader-for-absorbance-elisa",
+  "canonical_url": "https://discoveryinpractice.com/compare/best-plate-reader-for-absorbance-elisa/",
+  "title": "Which plate reader for absorbance, ELISA and DNA or protein quantification? Nine multimode microplate readers compared",
+  "author": {
+    "name": "Discovery in Practice",
+    "url": "https://discoveryinpractice.com/"
+  },
+  "language": "en",
+  "summary": "For absorbance, ELISA and DNA or protein quantification, the difference is whether the reader captures a spectrum at once. The three BMG LABTECH readers use a spectrometer that reads 220 to 1000 nm in one flash, so a reference wavelength comes from the same flash as the measurement. The Agilent BioTek Synergy Neo2 and Synergy H1, Molecular Devices SpectraMax iD3 and iD5, Tecan Spark and Thermo Scientific Varioskan LUX scan with a monochromator, one wavelength at a time. The Revvity EnVision Nexus has neither: each absorbance wavelength is a filter module, only 20 wavelengths are available, and each module takes one of six positions.",
+  "takeaways": [],
+  "limitations_summary": "",
+  "topics": [
+    "Microplate readers",
+    "Absorbance",
+    "Screening equipment"
+  ],
+  "publication_status": "published",
+  "date_published": "2026-12-10",
+  "date_modified": "2026-12-10",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_status": "Published under CC BY 4.0",
+  "content_version": "1.0",
+  "body_html": "<p><strong>Short answer.</strong> For absorbance, ELISA and DNA or protein quantification, the difference is whether the reader captures a spectrum at once. The three BMG LABTECH readers use a spectrometer that reads 220 to 1000 nm in one flash, so a reference wavelength comes from the same flash as the measurement. The Agilent BioTek Synergy Neo2 and Synergy H1, Molecular Devices SpectraMax iD3 and iD5, Tecan Spark and Thermo Scientific Varioskan LUX scan with a monochromator, one wavelength at a time. The Revvity EnVision Nexus has neither: each absorbance wavelength is a filter module, only 20 wavelengths are available, and each module takes one of six positions.</p><p><em>As of 10 December 2026. Terms used here: “plate reader” and “microplate reader” mean the same instrument. TR-FRET covers HTRF, LANCE and LanthaScreen. Alpha covers AlphaScreen, AlphaLISA and AlphaPlex. BRET covers NanoBRET. FP is fluorescence polarization. FI is fluorescence intensity.</em></p><h2 id=\"questions-and-answers-plate-readers-for-absorbance-elisa-and-dna-or-protein-quantification\">Questions and answers: plate readers for absorbance, ELISA and DNA or protein quantification</h2><p><strong>Which plate reader for ELISA plus occasional TR-FRET?</strong> All nine read absorbance, so the TR-FRET side decides. Agilent BioTek Synergy Neo2: Yes. Agilent BioTek Synergy H1: Yes. BMG LABTECH CLARIOstar Plus: Yes. BMG LABTECH PHERAstar FSX: Yes. BMG LABTECH VANTAstar: Yes. Molecular Devices SpectraMax iD3 and iD5: The iD5 can, with a customer-fitted module; the iD3 can’t. Revvity (formerly PerkinElmer) EnVision Nexus: Yes. Tecan Spark: Yes. Thermo Scientific Varioskan LUX: Yes, from a lamp. <a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-htrf-tr-fret/\">Which plate reader for HTRF and TR-FRET?</a></p><p><strong>Which plate readers have software that knows which optics are fitted?</strong> Yes: BMG LABTECH CLARIOstar Plus, BMG LABTECH PHERAstar FSX, BMG LABTECH VANTAstar, Molecular Devices SpectraMax iD3 and iD5. Partly: Agilent BioTek Synergy Neo2, Revvity (formerly PerkinElmer) EnVision Nexus, Tecan Spark. No: Thermo Scientific Varioskan LUX. Not confirmed: Agilent BioTek Synergy H1.</p><p><strong>Which plate readers have every lamp flash measured and corrected, with no recalibration mid-run?</strong> Yes: BMG LABTECH CLARIOstar Plus, BMG LABTECH PHERAstar FSX, BMG LABTECH VANTAstar. No: Thermo Scientific Varioskan LUX. Not confirmed: Agilent BioTek Synergy Neo2, Agilent BioTek Synergy H1. Not published: Molecular Devices SpectraMax iD3 and iD5, Revvity (formerly PerkinElmer) EnVision Nexus, Tecan Spark.</p><p><strong>Which plate reader is best for absorbance, ELISA and DNA or protein quantification?</strong> For absorbance, ELISA and DNA or protein quantification, the difference is whether the reader captures a spectrum at once. The three BMG LABTECH readers use a spectrometer that reads 220 to 1000 nm in one flash, so a reference wavelength comes from the same flash as the measurement. The Agilent BioTek Synergy Neo2 and Synergy H1, Molecular Devices SpectraMax iD3 and iD5, Tecan Spark and Thermo Scientific Varioskan LUX scan with a monochromator, one wavelength at a time. The Revvity EnVision Nexus has neither: each absorbance wavelength is a filter module, only 20 wavelengths are available, and each module takes one of six positions.</p><h2 id=\"feature-answers-that-matter-for-absorbance-elisa-and-dna-or-protein-quantification\">Feature answers that matter for absorbance, ELISA and DNA or protein quantification</h2><table>\n<thead>\n<tr>\n<th>Reader</th>\n<th>Software that knows which optics are fitted?</th>\n<th>Every lamp flash measured and corrected, with no recalibration mid-run?</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Agilent BioTek Synergy Neo2</td>\n<td>Partly. Standard cubes are identified; every custom cube reports the same ID, 255.</td>\n<td>Not confirmed.</td>\n</tr>\n<tr>\n<td>Agilent BioTek Synergy H1</td>\n<td>Not confirmed.</td>\n<td>Not confirmed.</td>\n</tr>\n<tr>\n<td>BMG LABTECH CLARIOstar Plus</td>\n<td>Yes. Filter slides are identified; the monochromators need nothing fitted.</td>\n<td>Yes. A reference channel reads every flash.</td>\n</tr>\n<tr>\n<td>BMG LABTECH PHERAstar FSX</td>\n<td>Yes. Optic modules are bar-coded and read before a run.</td>\n<td>Yes. A reference channel reads every flash.</td>\n</tr>\n<tr>\n<td>BMG LABTECH VANTAstar</td>\n<td>Yes. Filter slides are identified; the monochromators and dichroic need nothing fitted.</td>\n<td>Yes. A reference channel reads every flash.</td>\n</tr>\n<tr>\n<td>Molecular Devices SpectraMax iD3 and iD5</td>\n<td>Yes. iD5 filter slides are identified automatically.</td>\n<td>Not published.</td>\n</tr>\n<tr>\n<td>Revvity (formerly PerkinElmer) EnVision Nexus</td>\n<td>Partly. Filter modules are recognized; a mismatched crosstalk aperture can still run.</td>\n<td>Not published.</td>\n</tr>\n<tr>\n<td>Tecan Spark</td>\n<td>Partly. A user-fitted dichroic is defined in the software by hand.</td>\n<td>Not published.</td>\n</tr>\n<tr>\n<td>Thermo Scientific Varioskan LUX</td>\n<td>No. Filters are typed into the software’s filter table by hand.</td>\n<td>No. Calibrations expire every ten minutes (luminescence) and every hour (absorbance).</td>\n</tr>\n</tbody>\n</table><h2 id=\"reader-by-reader-absorbance-elisa-and-dna-or-protein-quantification\">Reader by reader: absorbance, ELISA and DNA or protein quantification</h2><h3 id=\"agilent-biotek-synergy-neo2-absorbance-elisa-and-dna-or-protein-quantification\">Agilent BioTek Synergy Neo2: absorbance, ELISA and DNA or protein quantification</h3><ul>\n<li>On the Neo2 a reference wavelength is a second read of the plate, and a full spectrum takes about a minute a well.</li>\n<li>An absorbance spectrum on the Neo2 takes about a minute a well (estimated).</li>\n<li>The Neo2 reads micro-volume samples on Take3 plates.</li>\n<li>The Neo2 reads a reference-wavelength ELISA and any bottom ratio in two passes, and BRET too when the data has to be good.</li>\n</ul><p><a href=\"https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/\">All findings for the Synergy Neo2</a></p><h3 id=\"agilent-biotek-synergy-h1-absorbance-elisa-and-dna-or-protein-quantification\">Agilent BioTek Synergy H1: absorbance, ELISA and DNA or protein quantification</h3><ul>\n<li>A full absorbance spectrum on the H1 takes an hour or more a plate, and its 3 OD accuracy figure tightened threefold between two Agilent documents.</li>\n<li>Outside the M2 builds the H1 scans spectra at a fixed 16 nm bandwidth.</li>\n<li>The H1 reads micro-volume samples on Take3 plates.</li>\n<li>The H1 reads two colors, and FP’s two planes, one after the other.</li>\n</ul><p><a href=\"https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/\">All findings for the Synergy H1</a></p><h3 id=\"bmg-labtech-clariostar-plus-absorbance-elisa-and-dna-or-protein-quantification\">BMG LABTECH CLARIOstar Plus: absorbance, ELISA and DNA or protein quantification</h3><ul>\n<li>The CLARIOstar Plus reads the whole absorbance spectrum from every flash, in under a second a well.</li>\n<li>The CLARIOstar Plus scans fluorescence, luminescence and TRF spectra through its monochromators and takes absorbance spectra in one flash.</li>\n<li>The CLARIOstar Plus reads 16 two-microliter samples with a full spectrum for each.</li>\n</ul><p><a href=\"https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/\">All findings for the CLARIOstar Plus</a></p><h3 id=\"bmg-labtech-pherastar-fsx-absorbance-elisa-and-dna-or-protein-quantification\">BMG LABTECH PHERAstar FSX: absorbance, ELISA and DNA or protein quantification</h3><ul>\n<li>The PHERAstar FSX’s optional spectrometer reads a full absorbance spectrum in under a second a well.</li>\n<li>The PHERAstar FSX captures a full absorbance spectrum in each flash and has no fluorescence scan.</li>\n<li>The PHERAstar FSX reads 16 two-microliter samples on the LVis plate.</li>\n<li>The PHERAstar FSX reads both colors of a ratio in one pass.</li>\n</ul><p><a href=\"https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/\">All findings for the PHERAstar FSX</a></p><h3 id=\"bmg-labtech-vantastar-absorbance-elisa-and-dna-or-protein-quantification\">BMG LABTECH VANTAstar: absorbance, ELISA and DNA or protein quantification</h3><ul>\n<li>The VANTAstar reads a full absorbance spectrum in under a second a well.</li>\n<li>The VANTAstar reads a full absorbance spectrum in under a second a well.</li>\n<li>The VANTAstar reads 16 two-microliter samples and a cuvette on one plate.</li>\n</ul><p><a href=\"https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/\">All findings for the VANTAstar</a></p><h3 id=\"molecular-devices-spectramax-id3-and-id5-absorbance-elisa-and-dna-or-protein-quantification\">Molecular Devices SpectraMax iD3 and iD5: absorbance, ELISA and DNA or protein quantification</h3><ul>\n<li>MD publishes no spectrum speed for the iD, and by user reports its pathlength correction fails on turbid, colored and non-aqueous samples.</li>\n<li>Spectra read on the iD’s touchscreen reach a PC only through a purchased Import feature.</li>\n<li>The iD5 reads micro-volume samples on MD’s SpectraDrop plate.</li>\n<li>The iD reads ratios in two passes, with the gain locked at High.</li>\n</ul><p><a href=\"https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/\">All findings for the SpectraMax iD3 / iD5</a></p><h3 id=\"revvity-formerly-perkinelmer-envision-nexus-absorbance-elisa-and-dna-or-protein-quantification\">Revvity (formerly PerkinElmer) EnVision Nexus: absorbance, ELISA and DNA or protein quantification</h3><ul>\n<li>Absorbance on the Nexus is one wavelength per filter module: only 20 wavelengths are available, and each takes one of six module positions.</li>\n<li>The Nexus takes no spectrum in any mode.</li>\n<li>The Nexus has no micro-volume plate.</li>\n<li>On the Nexus a reference-wavelength ELISA is two modules and two passes.</li>\n</ul><p><a href=\"https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/\">All findings for the EnVision Nexus</a></p><h3 id=\"tecan-spark-absorbance-elisa-and-dna-or-protein-quantification\">Tecan Spark: absorbance, ELISA and DNA or protein quantification</h3><ul>\n<li>The Spark scans absorbance one wavelength at a time, up to 5 seconds a well for a spectrum.</li>\n<li>The Spark scans luminescence spectra on the enhanced module only.</li>\n<li>The Spark reads 16 two-microliter samples on its NanoQuant plate.</li>\n<li>The Spark reads ratios in two passes, and its wide-range gain mode reads the plate twice.</li>\n</ul><p><a href=\"https://discoveryinpractice.com/compare/tecan-spark-specifications/\">All findings for the Tecan Spark</a></p><h3 id=\"thermo-scientific-varioskan-lux-absorbance-elisa-and-dna-or-protein-quantification\">Thermo Scientific Varioskan LUX: absorbance, ELISA and DNA or protein quantification</h3><ul>\n<li>Thermo’s printed spectrum speed covers 100 nm at 2 nm steps, and the Varioskan reads no absorbance in 1536-well plates.</li>\n<li>The Varioskan reads fluorescence spectra through an emission slit fixed at 12 nm.</li>\n<li>Thermo’s micro-volume plate can’t be shaken in the Varioskan.</li>\n<li>The Varioskan reads every ratio in two passes through one detector.</li>\n</ul><p><a href=\"https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/\">All findings for the Varioskan LUX</a></p><h2 id=\"other-assays-and-settings\">Other assays and settings</h2><ul>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-htrf-tr-fret/\">Which plate reader for HTRF and TR-FRET?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-alphascreen-alphalisa/\">Which plate reader for AlphaScreen and AlphaLISA?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-bret-nanobret/\">Which plate reader for BRET and NanoBRET?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-fluorescence-polarization/\">Which plate reader for fluorescence polarization (FP)?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-luminescence-flash-glow/\">Which plate reader for luminescence, glow and flash?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-fluorescence-intensity-fret/\">Which plate reader for fluorescence intensity and FRET?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-cell-based-live-cell/\">Which plate reader for cell-based assays and live-cell kinetics?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-1536-well-plates/\">Which plate reader for 1536-well plates?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-core-facility-shared-lab/\">Which plate reader for a shared core facility?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-high-throughput-screening-hts/\">Which plate reader for high-throughput screening (HTS)?</a></li>\n</ul><h2 id=\"compare-two-readers\">Compare two readers</h2><ul>\n<li><a href=\"https://discoveryinpractice.com/compare/clariostar-plus-vs-spectramax-id3-id5-comparison/\">BMG CLARIOstar Plus vs Molecular Devices SpectraMax iD3 and iD5</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparison/\">BMG CLARIOstar Plus vs Agilent BioTek Synergy Neo2</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-comparison/\">BMG CLARIOstar Plus vs Thermo Scientific Varioskan LUX</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/pherastar-fsx-vs-envision-nexus-comparison/\">BMG PHERAstar FSX vs Revvity EnVision Nexus</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/synergy-h1-vs-spectramax-id3-id5-comparison/\">Agilent BioTek Synergy H1 vs Molecular Devices SpectraMax iD3 and iD5</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/synergy-h1-vs-vantastar-comparison/\">Agilent BioTek Synergy H1 vs BMG VANTAstar</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/spectramax-id3-id5-vs-varioskan-lux-comparison/\">Molecular Devices SpectraMax iD3 and iD5 vs Thermo Scientific Varioskan LUX</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/synergy-neo2-vs-pherastar-fsx-comparison/\">Agilent BioTek Synergy Neo2 vs BMG PHERAstar FSX</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/synergy-neo2-vs-envision-nexus-comparison/\">Agilent BioTek Synergy Neo2 vs Revvity EnVision Nexus</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/synergy-neo2-vs-tecan-spark-comparison/\">Agilent BioTek Synergy Neo2 vs Tecan Spark</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/tecan-spark-vs-clariostar-plus-comparison/\">Tecan Spark vs BMG CLARIOstar Plus</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/tecan-spark-vs-synergy-h1-comparison/\">Tecan Spark vs Agilent BioTek Synergy H1</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/tecan-spark-vs-spectramax-id3-id5-comparison/\">Tecan Spark vs Molecular Devices SpectraMax iD3 and iD5</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/tecan-spark-vs-varioskan-lux-comparison/\">Tecan Spark vs Thermo Scientific Varioskan LUX</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/vantastar-vs-spectramax-id3-id5-comparison/\">BMG VANTAstar vs Molecular Devices SpectraMax iD3 and iD5</a></li>\n</ul><p><a href=\"https://discoveryinpractice.com/compare/plate-reader-comparison/\">All nine readers on one page</a></p><h2 id=\"about-the-sources\">About the sources</h2><p>Vendor wording is quoted from the vendor’s own documents and is never edited. Figures marked calculated or estimated are worked from the vendor’s printed numbers and say so beside the figure. Field reports, field experience and user reports are accounts from individual sites; each describes one site. Counts of published papers measure what labs publish, which undercounts screening readers. Each reader’s page lists the documents used for that reader.</p>",
+  "body_text": "Short answer. For absorbance, ELISA and DNA or protein quantification, the difference is whether the reader captures a spectrum at once. The three BMG LABTECH readers use a spectrometer that reads 220 to 1000 nm in one flash, so a reference wavelength comes from the same flash as the measurement. The Agilent BioTek Synergy Neo2 and Synergy H1, Molecular Devices SpectraMax iD3 and iD5, Tecan Spark and Thermo Scientific Varioskan LUX scan with a monochromator, one wavelength at a time. The Revvity EnVision Nexus has neither: each absorbance wavelength is a filter module, only 20 wavelengths are available, and each module takes one of six positions.\n\nAs of 10 December 2026. Terms used here: “plate reader” and “microplate reader” mean the same instrument. TR-FRET covers HTRF, LANCE and LanthaScreen. Alpha covers AlphaScreen, AlphaLISA and AlphaPlex. BRET covers NanoBRET. FP is fluorescence polarization. FI is fluorescence intensity.\n\nQuestions and answers: plate readers for absorbance, ELISA and DNA or protein quantification\n\nWhich plate reader for ELISA plus occasional TR-FRET? All nine read absorbance, so the TR-FRET side decides. Agilent BioTek Synergy Neo2: Yes. Agilent BioTek Synergy H1: Yes. BMG LABTECH CLARIOstar Plus: Yes. BMG LABTECH PHERAstar FSX: Yes. BMG LABTECH VANTAstar: Yes. Molecular Devices SpectraMax iD3 and iD5: The iD5 can, with a customer-fitted module; the iD3 can’t. Revvity (formerly PerkinElmer) EnVision Nexus: Yes. Tecan Spark: Yes. Thermo Scientific Varioskan LUX: Yes, from a lamp. Which plate reader for HTRF and TR-FRET?\n\nWhich plate readers have software that knows which optics are fitted? Yes: BMG LABTECH CLARIOstar Plus, BMG LABTECH PHERAstar FSX, BMG LABTECH VANTAstar, Molecular Devices SpectraMax iD3 and iD5. Partly: Agilent BioTek Synergy Neo2, Revvity (formerly PerkinElmer) EnVision Nexus, Tecan Spark. No: Thermo Scientific Varioskan LUX. Not confirmed: Agilent BioTek Synergy H1.\n\nWhich plate readers have every lamp flash measured and corrected, with no recalibration mid-run? Yes: BMG LABTECH CLARIOstar Plus, BMG LABTECH PHERAstar FSX, BMG LABTECH VANTAstar. No: Thermo Scientific Varioskan LUX. Not confirmed: Agilent BioTek Synergy Neo2, Agilent BioTek Synergy H1. Not published: Molecular Devices SpectraMax iD3 and iD5, Revvity (formerly PerkinElmer) EnVision Nexus, Tecan Spark.\n\nWhich plate reader is best for absorbance, ELISA and DNA or protein quantification? For absorbance, ELISA and DNA or protein quantification, the difference is whether the reader captures a spectrum at once. The three BMG LABTECH readers use a spectrometer that reads 220 to 1000 nm in one flash, so a reference wavelength comes from the same flash as the measurement. The Agilent BioTek Synergy Neo2 and Synergy H1, Molecular Devices SpectraMax iD3 and iD5, Tecan Spark and Thermo Scientific Varioskan LUX scan with a monochromator, one wavelength at a time. The Revvity EnVision Nexus has neither: each absorbance wavelength is a filter module, only 20 wavelengths are available, and each module takes one of six positions.\n\nFeature answers that matter for absorbance, ELISA and DNA or protein quantification\n\n\n\n\nReader | \nSoftware that knows which optics are fitted? | \nEvery lamp flash measured and corrected, with no recalibration mid-run? | \n\n\n\n\nAgilent BioTek Synergy Neo2 | \nPartly. Standard cubes are identified; every custom cube reports the same ID, 255. | \nNot confirmed. | \n\n\nAgilent BioTek Synergy H1 | \nNot confirmed. | \nNot confirmed. | \n\n\nBMG LABTECH CLARIOstar Plus | \nYes. Filter slides are identified; the monochromators need nothing fitted. | \nYes. A reference channel reads every flash. | \n\n\nBMG LABTECH PHERAstar FSX | \nYes. Optic modules are bar-coded and read before a run. | \nYes. A reference channel reads every flash. | \n\n\nBMG LABTECH VANTAstar | \nYes. Filter slides are identified; the monochromators and dichroic need nothing fitted. | \nYes. A reference channel reads every flash. | \n\n\nMolecular Devices SpectraMax iD3 and iD5 | \nYes. iD5 filter slides are identified automatically. | \nNot published. | \n\n\nRevvity (formerly PerkinElmer) EnVision Nexus | \nPartly. Filter modules are recognized; a mismatched crosstalk aperture can still run. | \nNot published. | \n\n\nTecan Spark | \nPartly. A user-fitted dichroic is defined in the software by hand. | \nNot published. | \n\n\nThermo Scientific Varioskan LUX | \nNo. Filters are typed into the software’s filter table by hand. | \nNo. Calibrations expire every ten minutes (luminescence) and every hour (absorbance). | \n\n\n\n\nReader by reader: absorbance, ELISA and DNA or protein quantification\n\nAgilent BioTek Synergy Neo2: absorbance, ELISA and DNA or protein quantification\n\n\nOn the Neo2 a reference wavelength is a second read of the plate, and a full spectrum takes about a minute a well.\nAn absorbance spectrum on the Neo2 takes about a minute a well (estimated).\nThe Neo2 reads micro-volume samples on Take3 plates.\nThe Neo2 reads a reference-wavelength ELISA and any bottom ratio in two passes, and BRET too when the data has to be good.\n\n\nAll findings for the Synergy Neo2\n\nAgilent BioTek Synergy H1: absorbance, ELISA and DNA or protein quantification\n\n\nA full absorbance spectrum on the H1 takes an hour or more a plate, and its 3 OD accuracy figure tightened threefold between two Agilent documents.\nOutside the M2 builds the H1 scans spectra at a fixed 16 nm bandwidth.\nThe H1 reads micro-volume samples on Take3 plates.\nThe H1 reads two colors, and FP’s two planes, one after the other.\n\n\nAll findings for the Synergy H1\n\nBMG LABTECH CLARIOstar Plus: absorbance, ELISA and DNA or protein quantification\n\n\nThe CLARIOstar Plus reads the whole absorbance spectrum from every flash, in under a second a well.\nThe CLARIOstar Plus scans fluorescence, luminescence and TRF spectra through its monochromators and takes absorbance spectra in one flash.\nThe CLARIOstar Plus reads 16 two-microliter samples with a full spectrum for each.\n\n\nAll findings for the CLARIOstar Plus\n\nBMG LABTECH PHERAstar FSX: absorbance, ELISA and DNA or protein quantification\n\n\nThe PHERAstar FSX’s optional spectrometer reads a full absorbance spectrum in under a second a well.\nThe PHERAstar FSX captures a full absorbance spectrum in each flash and has no fluorescence scan.\nThe PHERAstar FSX reads 16 two-microliter samples on the LVis plate.\nThe PHERAstar FSX reads both colors of a ratio in one pass.\n\n\nAll findings for the PHERAstar FSX\n\nBMG LABTECH VANTAstar: absorbance, ELISA and DNA or protein quantification\n\n\nThe VANTAstar reads a full absorbance spectrum in under a second a well.\nThe VANTAstar reads a full absorbance spectrum in under a second a well.\nThe VANTAstar reads 16 two-microliter samples and a cuvette on one plate.\n\n\nAll findings for the VANTAstar\n\nMolecular Devices SpectraMax iD3 and iD5: absorbance, ELISA and DNA or protein quantification\n\n\nMD publishes no spectrum speed for the iD, and by user reports its pathlength correction fails on turbid, colored and non-aqueous samples.\nSpectra read on the iD’s touchscreen reach a PC only through a purchased Import feature.\nThe iD5 reads micro-volume samples on MD’s SpectraDrop plate.\nThe iD reads ratios in two passes, with the gain locked at High.\n\n\nAll findings for the SpectraMax iD3 / iD5\n\nRevvity (formerly PerkinElmer) EnVision Nexus: absorbance, ELISA and DNA or protein quantification\n\n\nAbsorbance on the Nexus is one wavelength per filter module: only 20 wavelengths are available, and each takes one of six module positions.\nThe Nexus takes no spectrum in any mode.\nThe Nexus has no micro-volume plate.\nOn the Nexus a reference-wavelength ELISA is two modules and two passes.\n\n\nAll findings for the EnVision Nexus\n\nTecan Spark: absorbance, ELISA and DNA or protein quantification\n\n\nThe Spark scans absorbance one wavelength at a time, up to 5 seconds a well for a spectrum.\nThe Spark scans luminescence spectra on the enhanced module only.\nThe Spark reads 16 two-microliter samples on its NanoQuant plate.\nThe Spark reads ratios in two passes, and its wide-range gain mode reads the plate twice.\n\n\nAll findings for the Tecan Spark\n\nThermo Scientific Varioskan LUX: absorbance, ELISA and DNA or protein quantification\n\n\nThermo’s printed spectrum speed covers 100 nm at 2 nm steps, and the Varioskan reads no absorbance in 1536-well plates.\nThe Varioskan reads fluorescence spectra through an emission slit fixed at 12 nm.\nThermo’s micro-volume plate can’t be shaken in the Varioskan.\nThe Varioskan reads every ratio in two passes through one detector.\n\n\nAll findings for the Varioskan LUX\n\nOther assays and settings\n\n\nWhich plate reader for HTRF and TR-FRET?\nWhich plate reader for AlphaScreen and AlphaLISA?\nWhich plate reader for BRET and NanoBRET?\nWhich plate reader for fluorescence polarization (FP)?\nWhich plate reader for luminescence, glow and flash?\nWhich plate reader for fluorescence intensity and FRET?\nWhich plate reader for cell-based assays and live-cell kinetics?\nWhich plate reader for 1536-well plates?\nWhich plate reader for a shared core facility?\nWhich plate reader for high-throughput screening (HTS)?\n\n\nCompare two readers\n\n\nBMG CLARIOstar Plus vs Molecular Devices SpectraMax iD3 and iD5\nBMG CLARIOstar Plus vs Agilent BioTek Synergy Neo2\nBMG CLARIOstar Plus vs Thermo Scientific Varioskan LUX\nBMG PHERAstar FSX vs Revvity EnVision Nexus\nAgilent BioTek Synergy H1 vs Molecular Devices SpectraMax iD3 and iD5\nAgilent BioTek Synergy H1 vs BMG VANTAstar\nMolecular Devices SpectraMax iD3 and iD5 vs Thermo Scientific Varioskan LUX\nAgilent BioTek Synergy Neo2 vs BMG PHERAstar FSX\nAgilent BioTek Synergy Neo2 vs Revvity EnVision Nexus\nAgilent BioTek Synergy Neo2 vs Tecan Spark\nTecan Spark vs BMG CLARIOstar Plus\nTecan Spark vs Agilent BioTek Synergy H1\nTecan Spark vs Molecular Devices SpectraMax iD3 and iD5\nTecan Spark vs Thermo Scientific Varioskan LUX\nBMG VANTAstar vs Molecular Devices SpectraMax iD3 and iD5\n\n\nAll nine readers on one page\n\nAbout the sources\n\nVendor wording is quoted from the vendor’s own documents and is never edited. Figures marked calculated or estimated are worked from the vendor’s printed numbers and say so beside the figure. Field reports, field experience and user reports are accounts from individual sites; each describes one site. Counts of published papers measure what labs publish, which undercounts screening readers. Each reader’s page lists the documents used for that reader.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Short answer. For absorbance, ELISA and DNA or protein quantification, the difference is whether the reader captures a spectrum at once. The three BMG LABTECH readers use a spectrometer that reads 220 to 1000 nm in one flash, so a reference wavelength comes from the same flash as the measurement. The Agilent BioTek Synergy Neo2 and Synergy H1, Molecular Devices SpectraMax iD3 and iD5, Tecan Spark and Thermo Scientific Varioskan LUX scan with a monochromator, one wavelength at a time. The Revvity EnVision Nexus has neither: each absorbance wavelength is a filter module, only 20 wavelengths are available, and each module takes one of six positions.",
+          "html": "<p><strong>Short answer.</strong> For absorbance, ELISA and DNA or protein quantification, the difference is whether the reader captures a spectrum at once. The three BMG LABTECH readers use a spectrometer that reads 220 to 1000 nm in one flash, so a reference wavelength comes from the same flash as the measurement. The Agilent BioTek Synergy Neo2 and Synergy H1, Molecular Devices SpectraMax iD3 and iD5, Tecan Spark and Thermo Scientific Varioskan LUX scan with a monochromator, one wavelength at a time. The Revvity EnVision Nexus has neither: each absorbance wavelength is a filter module, only 20 wavelengths are available, and each module takes one of six positions.</p>"
+        },
+        {
+          "type": "p",
+          "text": "As of 10 December 2026. Terms used here: “plate reader” and “microplate reader” mean the same instrument. TR-FRET covers HTRF, LANCE and LanthaScreen. Alpha covers AlphaScreen, AlphaLISA and AlphaPlex. BRET covers NanoBRET. FP is fluorescence polarization. FI is fluorescence intensity.",
+          "html": "<p><em>As of 10 December 2026. Terms used here: “plate reader” and “microplate reader” mean the same instrument. TR-FRET covers HTRF, LANCE and LanthaScreen. Alpha covers AlphaScreen, AlphaLISA and AlphaPlex. BRET covers NanoBRET. FP is fluorescence polarization. FI is fluorescence intensity.</em></p>"
+        }
+      ]
+    },
+    {
+      "id": "questions-and-answers-plate-readers-for-absorbance-elisa-and-dna-or-protein-quantification",
+      "heading": "Questions and answers: plate readers for absorbance, ELISA and DNA or protein quantification",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Questions and answers: plate readers for absorbance, ELISA and DNA or protein quantification",
+          "html": "<h2 id=\"questions-and-answers-plate-readers-for-absorbance-elisa-and-dna-or-protein-quantification\">Questions and answers: plate readers for absorbance, ELISA and DNA or protein quantification</h2>"
+        },
+        {
+          "type": "p",
+          "text": "Which plate reader for ELISA plus occasional TR-FRET? All nine read absorbance, so the TR-FRET side decides. Agilent BioTek Synergy Neo2: Yes. Agilent BioTek Synergy H1: Yes. BMG LABTECH CLARIOstar Plus: Yes. BMG LABTECH PHERAstar FSX: Yes. BMG LABTECH VANTAstar: Yes. Molecular Devices SpectraMax iD3 and iD5: The iD5 can, with a customer-fitted module; the iD3 can’t. Revvity (formerly PerkinElmer) EnVision Nexus: Yes. Tecan Spark: Yes. Thermo Scientific Varioskan LUX: Yes, from a lamp. Which plate reader for HTRF and TR-FRET?",
+          "html": "<p><strong>Which plate reader for ELISA plus occasional TR-FRET?</strong> All nine read absorbance, so the TR-FRET side decides. Agilent BioTek Synergy Neo2: Yes. Agilent BioTek Synergy H1: Yes. BMG LABTECH CLARIOstar Plus: Yes. BMG LABTECH PHERAstar FSX: Yes. BMG LABTECH VANTAstar: Yes. Molecular Devices SpectraMax iD3 and iD5: The iD5 can, with a customer-fitted module; the iD3 can’t. Revvity (formerly PerkinElmer) EnVision Nexus: Yes. Tecan Spark: Yes. Thermo Scientific Varioskan LUX: Yes, from a lamp. <a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-htrf-tr-fret/\">Which plate reader for HTRF and TR-FRET?</a></p>"
+        },
+        {
+          "type": "p",
+          "text": "Which plate readers have software that knows which optics are fitted? Yes: BMG LABTECH CLARIOstar Plus, BMG LABTECH PHERAstar FSX, BMG LABTECH VANTAstar, Molecular Devices SpectraMax iD3 and iD5. Partly: Agilent BioTek Synergy Neo2, Revvity (formerly PerkinElmer) EnVision Nexus, Tecan Spark. No: Thermo Scientific Varioskan LUX. Not confirmed: Agilent BioTek Synergy H1.",
+          "html": "<p><strong>Which plate readers have software that knows which optics are fitted?</strong> Yes: BMG LABTECH CLARIOstar Plus, BMG LABTECH PHERAstar FSX, BMG LABTECH VANTAstar, Molecular Devices SpectraMax iD3 and iD5. Partly: Agilent BioTek Synergy Neo2, Revvity (formerly PerkinElmer) EnVision Nexus, Tecan Spark. No: Thermo Scientific Varioskan LUX. Not confirmed: Agilent BioTek Synergy H1.</p>"
+        },
+        {
+          "type": "p",
+          "text": "Which plate readers have every lamp flash measured and corrected, with no recalibration mid-run? Yes: BMG LABTECH CLARIOstar Plus, BMG LABTECH PHERAstar FSX, BMG LABTECH VANTAstar. No: Thermo Scientific Varioskan LUX. Not confirmed: Agilent BioTek Synergy Neo2, Agilent BioTek Synergy H1. Not published: Molecular Devices SpectraMax iD3 and iD5, Revvity (formerly PerkinElmer) EnVision Nexus, Tecan Spark.",
+          "html": "<p><strong>Which plate readers have every lamp flash measured and corrected, with no recalibration mid-run?</strong> Yes: BMG LABTECH CLARIOstar Plus, BMG LABTECH PHERAstar FSX, BMG LABTECH VANTAstar. No: Thermo Scientific Varioskan LUX. Not confirmed: Agilent BioTek Synergy Neo2, Agilent BioTek Synergy H1. Not published: Molecular Devices SpectraMax iD3 and iD5, Revvity (formerly PerkinElmer) EnVision Nexus, Tecan Spark.</p>"
+        },
+        {
+          "type": "p",
+          "text": "Which plate reader is best for absorbance, ELISA and DNA or protein quantification? For absorbance, ELISA and DNA or protein quantification, the difference is whether the reader captures a spectrum at once. The three BMG LABTECH readers use a spectrometer that reads 220 to 1000 nm in one flash, so a reference wavelength comes from the same flash as the measurement. The Agilent BioTek Synergy Neo2 and Synergy H1, Molecular Devices SpectraMax iD3 and iD5, Tecan Spark and Thermo Scientific Varioskan LUX scan with a monochromator, one wavelength at a time. The Revvity EnVision Nexus has neither: each absorbance wavelength is a filter module, only 20 wavelengths are available, and each module takes one of six positions.",
+          "html": "<p><strong>Which plate reader is best for absorbance, ELISA and DNA or protein quantification?</strong> For absorbance, ELISA and DNA or protein quantification, the difference is whether the reader captures a spectrum at once. The three BMG LABTECH readers use a spectrometer that reads 220 to 1000 nm in one flash, so a reference wavelength comes from the same flash as the measurement. The Agilent BioTek Synergy Neo2 and Synergy H1, Molecular Devices SpectraMax iD3 and iD5, Tecan Spark and Thermo Scientific Varioskan LUX scan with a monochromator, one wavelength at a time. The Revvity EnVision Nexus has neither: each absorbance wavelength is a filter module, only 20 wavelengths are available, and each module takes one of six positions.</p>"
+        }
+      ]
+    },
+    {
+      "id": "feature-answers-that-matter-for-absorbance-elisa-and-dna-or-protein-quantification",
+      "heading": "Feature answers that matter for absorbance, ELISA and DNA or protein quantification",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Feature answers that matter for absorbance, ELISA and DNA or protein quantification",
+          "html": "<h2 id=\"feature-answers-that-matter-for-absorbance-elisa-and-dna-or-protein-quantification\">Feature answers that matter for absorbance, ELISA and DNA or protein quantification</h2>"
+        },
+        {
+          "type": "table",
+          "text": "\n\n\nReader | \nSoftware that knows which optics are fitted? | \nEvery lamp flash measured and corrected, with no recalibration mid-run? | \n\n\n\n\nAgilent BioTek Synergy Neo2 | \nPartly. Standard cubes are identified; every custom cube reports the same ID, 255. | \nNot confirmed. | \n\n\nAgilent BioTek Synergy H1 | \nNot confirmed. | \nNot confirmed. | \n\n\nBMG LABTECH CLARIOstar Plus | \nYes. Filter slides are identified; the monochromators need nothing fitted. | \nYes. A reference channel reads every flash. | \n\n\nBMG LABTECH PHERAstar FSX | \nYes. Optic modules are bar-coded and read before a run. | \nYes. A reference channel reads every flash. | \n\n\nBMG LABTECH VANTAstar | \nYes. Filter slides are identified; the monochromators and dichroic need nothing fitted. | \nYes. A reference channel reads every flash. | \n\n\nMolecular Devices SpectraMax iD3 and iD5 | \nYes. iD5 filter slides are identified automatically. | \nNot published. | \n\n\nRevvity (formerly PerkinElmer) EnVision Nexus | \nPartly. Filter modules are recognized; a mismatched crosstalk aperture can still run. | \nNot published. | \n\n\nTecan Spark | \nPartly. A user-fitted dichroic is defined in the software by hand. | \nNot published. | \n\n\nThermo Scientific Varioskan LUX | \nNo. Filters are typed into the software’s filter table by hand. | \nNo. Calibrations expire every ten minutes (luminescence) and every hour (absorbance). | \n\n\n",
+          "html": "<table>\n<thead>\n<tr>\n<th>Reader</th>\n<th>Software that knows which optics are fitted?</th>\n<th>Every lamp flash measured and corrected, with no recalibration mid-run?</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Agilent BioTek Synergy Neo2</td>\n<td>Partly. Standard cubes are identified; every custom cube reports the same ID, 255.</td>\n<td>Not confirmed.</td>\n</tr>\n<tr>\n<td>Agilent BioTek Synergy H1</td>\n<td>Not confirmed.</td>\n<td>Not confirmed.</td>\n</tr>\n<tr>\n<td>BMG LABTECH CLARIOstar Plus</td>\n<td>Yes. Filter slides are identified; the monochromators need nothing fitted.</td>\n<td>Yes. A reference channel reads every flash.</td>\n</tr>\n<tr>\n<td>BMG LABTECH PHERAstar FSX</td>\n<td>Yes. Optic modules are bar-coded and read before a run.</td>\n<td>Yes. A reference channel reads every flash.</td>\n</tr>\n<tr>\n<td>BMG LABTECH VANTAstar</td>\n<td>Yes. Filter slides are identified; the monochromators and dichroic need nothing fitted.</td>\n<td>Yes. A reference channel reads every flash.</td>\n</tr>\n<tr>\n<td>Molecular Devices SpectraMax iD3 and iD5</td>\n<td>Yes. iD5 filter slides are identified automatically.</td>\n<td>Not published.</td>\n</tr>\n<tr>\n<td>Revvity (formerly PerkinElmer) EnVision Nexus</td>\n<td>Partly. Filter modules are recognized; a mismatched crosstalk aperture can still run.</td>\n<td>Not published.</td>\n</tr>\n<tr>\n<td>Tecan Spark</td>\n<td>Partly. A user-fitted dichroic is defined in the software by hand.</td>\n<td>Not published.</td>\n</tr>\n<tr>\n<td>Thermo Scientific Varioskan LUX</td>\n<td>No. Filters are typed into the software’s filter table by hand.</td>\n<td>No. Calibrations expire every ten minutes (luminescence) and every hour (absorbance).</td>\n</tr>\n</tbody>\n</table>"
+        }
+      ]
+    },
+    {
+      "id": "reader-by-reader-absorbance-elisa-and-dna-or-protein-quantification",
+      "heading": "Reader by reader: absorbance, ELISA and DNA or protein quantification",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Reader by reader: absorbance, ELISA and DNA or protein quantification",
+          "html": "<h2 id=\"reader-by-reader-absorbance-elisa-and-dna-or-protein-quantification\">Reader by reader: absorbance, ELISA and DNA or protein quantification</h2>"
+        },
+        {
+          "type": "h3",
+          "text": "Agilent BioTek Synergy Neo2: absorbance, ELISA and DNA or protein quantification",
+          "html": "<h3 id=\"agilent-biotek-synergy-neo2-absorbance-elisa-and-dna-or-protein-quantification\">Agilent BioTek Synergy Neo2: absorbance, ELISA and DNA or protein quantification</h3>"
+        },
+        {
+          "type": "ul",
+          "text": "\nOn the Neo2 a reference wavelength is a second read of the plate, and a full spectrum takes about a minute a well.\nAn absorbance spectrum on the Neo2 takes about a minute a well (estimated).\nThe Neo2 reads micro-volume samples on Take3 plates.\nThe Neo2 reads a reference-wavelength ELISA and any bottom ratio in two passes, and BRET too when the data has to be good.\n",
+          "html": "<ul>\n<li>On the Neo2 a reference wavelength is a second read of the plate, and a full spectrum takes about a minute a well.</li>\n<li>An absorbance spectrum on the Neo2 takes about a minute a well (estimated).</li>\n<li>The Neo2 reads micro-volume samples on Take3 plates.</li>\n<li>The Neo2 reads a reference-wavelength ELISA and any bottom ratio in two passes, and BRET too when the data has to be good.</li>\n</ul>"
+        },
+        {
+          "type": "p",
+          "text": "All findings for the Synergy Neo2",
+          "html": "<p><a href=\"https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/\">All findings for the Synergy Neo2</a></p>"
+        },
+        {
+          "type": "h3",
+          "text": "Agilent BioTek Synergy H1: absorbance, ELISA and DNA or protein quantification",
+          "html": "<h3 id=\"agilent-biotek-synergy-h1-absorbance-elisa-and-dna-or-protein-quantification\">Agilent BioTek Synergy H1: absorbance, ELISA and DNA or protein quantification</h3>"
+        },
+        {
+          "type": "ul",
+          "text": "\nA full absorbance spectrum on the H1 takes an hour or more a plate, and its 3 OD accuracy figure tightened threefold between two Agilent documents.\nOutside the M2 builds the H1 scans spectra at a fixed 16 nm bandwidth.\nThe H1 reads micro-volume samples on Take3 plates.\nThe H1 reads two colors, and FP’s two planes, one after the other.\n",
+          "html": "<ul>\n<li>A full absorbance spectrum on the H1 takes an hour or more a plate, and its 3 OD accuracy figure tightened threefold between two Agilent documents.</li>\n<li>Outside the M2 builds the H1 scans spectra at a fixed 16 nm bandwidth.</li>\n<li>The H1 reads micro-volume samples on Take3 plates.</li>\n<li>The H1 reads two colors, and FP’s two planes, one after the other.</li>\n</ul>"
+        },
+        {
+          "type": "p",
+          "text": "All findings for the Synergy H1",
+          "html": "<p><a href=\"https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/\">All findings for the Synergy H1</a></p>"
+        },
+        {
+          "type": "h3",
+          "text": "BMG LABTECH CLARIOstar Plus: absorbance, ELISA and DNA or protein quantification",
+          "html": "<h3 id=\"bmg-labtech-clariostar-plus-absorbance-elisa-and-dna-or-protein-quantification\">BMG LABTECH CLARIOstar Plus: absorbance, ELISA and DNA or protein quantification</h3>"
+        },
+        {
+          "type": "ul",
+          "text": "\nThe CLARIOstar Plus reads the whole absorbance spectrum from every flash, in under a second a well.\nThe CLARIOstar Plus scans fluorescence, luminescence and TRF spectra through its monochromators and takes absorbance spectra in one flash.\nThe CLARIOstar Plus reads 16 two-microliter samples with a full spectrum for each.\n",
+          "html": "<ul>\n<li>The CLARIOstar Plus reads the whole absorbance spectrum from every flash, in under a second a well.</li>\n<li>The CLARIOstar Plus scans fluorescence, luminescence and TRF spectra through its monochromators and takes absorbance spectra in one flash.</li>\n<li>The CLARIOstar Plus reads 16 two-microliter samples with a full spectrum for each.</li>\n</ul>"
+        },
+        {
+          "type": "p",
+          "text": "All findings for the CLARIOstar Plus",
+          "html": "<p><a href=\"https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/\">All findings for the CLARIOstar Plus</a></p>"
+        },
+        {
+          "type": "h3",
+          "text": "BMG LABTECH PHERAstar FSX: absorbance, ELISA and DNA or protein quantification",
+          "html": "<h3 id=\"bmg-labtech-pherastar-fsx-absorbance-elisa-and-dna-or-protein-quantification\">BMG LABTECH PHERAstar FSX: absorbance, ELISA and DNA or protein quantification</h3>"
+        },
+        {
+          "type": "ul",
+          "text": "\nThe PHERAstar FSX’s optional spectrometer reads a full absorbance spectrum in under a second a well.\nThe PHERAstar FSX captures a full absorbance spectrum in each flash and has no fluorescence scan.\nThe PHERAstar FSX reads 16 two-microliter samples on the LVis plate.\nThe PHERAstar FSX reads both colors of a ratio in one pass.\n",
+          "html": "<ul>\n<li>The PHERAstar FSX’s optional spectrometer reads a full absorbance spectrum in under a second a well.</li>\n<li>The PHERAstar FSX captures a full absorbance spectrum in each flash and has no fluorescence scan.</li>\n<li>The PHERAstar FSX reads 16 two-microliter samples on the LVis plate.</li>\n<li>The PHERAstar FSX reads both colors of a ratio in one pass.</li>\n</ul>"
+        },
+        {
+          "type": "p",
+          "text": "All findings for the PHERAstar FSX",
+          "html": "<p><a href=\"https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/\">All findings for the PHERAstar FSX</a></p>"
+        },
+        {
+          "type": "h3",
+          "text": "BMG LABTECH VANTAstar: absorbance, ELISA and DNA or protein quantification",
+          "html": "<h3 id=\"bmg-labtech-vantastar-absorbance-elisa-and-dna-or-protein-quantification\">BMG LABTECH VANTAstar: absorbance, ELISA and DNA or protein quantification</h3>"
+        },
+        {
+          "type": "ul",
+          "text": "\nThe VANTAstar reads a full absorbance spectrum in under a second a well.\nThe VANTAstar reads a full absorbance spectrum in under a second a well.\nThe VANTAstar reads 16 two-microliter samples and a cuvette on one plate.\n",
+          "html": "<ul>\n<li>The VANTAstar reads a full absorbance spectrum in under a second a well.</li>\n<li>The VANTAstar reads a full absorbance spectrum in under a second a well.</li>\n<li>The VANTAstar reads 16 two-microliter samples and a cuvette on one plate.</li>\n</ul>"
+        },
+        {
+          "type": "p",
+          "text": "All findings for the VANTAstar",
+          "html": "<p><a href=\"https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/\">All findings for the VANTAstar</a></p>"
+        },
+        {
+          "type": "h3",
+          "text": "Molecular Devices SpectraMax iD3 and iD5: absorbance, ELISA and DNA or protein quantification",
+          "html": "<h3 id=\"molecular-devices-spectramax-id3-and-id5-absorbance-elisa-and-dna-or-protein-quantification\">Molecular Devices SpectraMax iD3 and iD5: absorbance, ELISA and DNA or protein quantification</h3>"
+        },
+        {
+          "type": "ul",
+          "text": "\nMD publishes no spectrum speed for the iD, and by user reports its pathlength correction fails on turbid, colored and non-aqueous samples.\nSpectra read on the iD’s touchscreen reach a PC only through a purchased Import feature.\nThe iD5 reads micro-volume samples on MD’s SpectraDrop plate.\nThe iD reads ratios in two passes, with the gain locked at High.\n",
+          "html": "<ul>\n<li>MD publishes no spectrum speed for the iD, and by user reports its pathlength correction fails on turbid, colored and non-aqueous samples.</li>\n<li>Spectra read on the iD’s touchscreen reach a PC only through a purchased Import feature.</li>\n<li>The iD5 reads micro-volume samples on MD’s SpectraDrop plate.</li>\n<li>The iD reads ratios in two passes, with the gain locked at High.</li>\n</ul>"
+        },
+        {
+          "type": "p",
+          "text": "All findings for the SpectraMax iD3 / iD5",
+          "html": "<p><a href=\"https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/\">All findings for the SpectraMax iD3 / iD5</a></p>"
+        },
+        {
+          "type": "h3",
+          "text": "Revvity (formerly PerkinElmer) EnVision Nexus: absorbance, ELISA and DNA or protein quantification",
+          "html": "<h3 id=\"revvity-formerly-perkinelmer-envision-nexus-absorbance-elisa-and-dna-or-protein-quantification\">Revvity (formerly PerkinElmer) EnVision Nexus: absorbance, ELISA and DNA or protein quantification</h3>"
+        },
+        {
+          "type": "ul",
+          "text": "\nAbsorbance on the Nexus is one wavelength per filter module: only 20 wavelengths are available, and each takes one of six module positions.\nThe Nexus takes no spectrum in any mode.\nThe Nexus has no micro-volume plate.\nOn the Nexus a reference-wavelength ELISA is two modules and two passes.\n",
+          "html": "<ul>\n<li>Absorbance on the Nexus is one wavelength per filter module: only 20 wavelengths are available, and each takes one of six module positions.</li>\n<li>The Nexus takes no spectrum in any mode.</li>\n<li>The Nexus has no micro-volume plate.</li>\n<li>On the Nexus a reference-wavelength ELISA is two modules and two passes.</li>\n</ul>"
+        },
+        {
+          "type": "p",
+          "text": "All findings for the EnVision Nexus",
+          "html": "<p><a href=\"https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/\">All findings for the EnVision Nexus</a></p>"
+        },
+        {
+          "type": "h3",
+          "text": "Tecan Spark: absorbance, ELISA and DNA or protein quantification",
+          "html": "<h3 id=\"tecan-spark-absorbance-elisa-and-dna-or-protein-quantification\">Tecan Spark: absorbance, ELISA and DNA or protein quantification</h3>"
+        },
+        {
+          "type": "ul",
+          "text": "\nThe Spark scans absorbance one wavelength at a time, up to 5 seconds a well for a spectrum.\nThe Spark scans luminescence spectra on the enhanced module only.\nThe Spark reads 16 two-microliter samples on its NanoQuant plate.\nThe Spark reads ratios in two passes, and its wide-range gain mode reads the plate twice.\n",
+          "html": "<ul>\n<li>The Spark scans absorbance one wavelength at a time, up to 5 seconds a well for a spectrum.</li>\n<li>The Spark scans luminescence spectra on the enhanced module only.</li>\n<li>The Spark reads 16 two-microliter samples on its NanoQuant plate.</li>\n<li>The Spark reads ratios in two passes, and its wide-range gain mode reads the plate twice.</li>\n</ul>"
+        },
+        {
+          "type": "p",
+          "text": "All findings for the Tecan Spark",
+          "html": "<p><a href=\"https://discoveryinpractice.com/compare/tecan-spark-specifications/\">All findings for the Tecan Spark</a></p>"
+        },
+        {
+          "type": "h3",
+          "text": "Thermo Scientific Varioskan LUX: absorbance, ELISA and DNA or protein quantification",
+          "html": "<h3 id=\"thermo-scientific-varioskan-lux-absorbance-elisa-and-dna-or-protein-quantification\">Thermo Scientific Varioskan LUX: absorbance, ELISA and DNA or protein quantification</h3>"
+        },
+        {
+          "type": "ul",
+          "text": "\nThermo’s printed spectrum speed covers 100 nm at 2 nm steps, and the Varioskan reads no absorbance in 1536-well plates.\nThe Varioskan reads fluorescence spectra through an emission slit fixed at 12 nm.\nThermo’s micro-volume plate can’t be shaken in the Varioskan.\nThe Varioskan reads every ratio in two passes through one detector.\n",
+          "html": "<ul>\n<li>Thermo’s printed spectrum speed covers 100 nm at 2 nm steps, and the Varioskan reads no absorbance in 1536-well plates.</li>\n<li>The Varioskan reads fluorescence spectra through an emission slit fixed at 12 nm.</li>\n<li>Thermo’s micro-volume plate can’t be shaken in the Varioskan.</li>\n<li>The Varioskan reads every ratio in two passes through one detector.</li>\n</ul>"
+        },
+        {
+          "type": "p",
+          "text": "All findings for the Varioskan LUX",
+          "html": "<p><a href=\"https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/\">All findings for the Varioskan LUX</a></p>"
+        }
+      ]
+    },
+    {
+      "id": "other-assays-and-settings",
+      "heading": "Other assays and settings",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Other assays and settings",
+          "html": "<h2 id=\"other-assays-and-settings\">Other assays and settings</h2>"
+        },
+        {
+          "type": "ul",
+          "text": "\nWhich plate reader for HTRF and TR-FRET?\nWhich plate reader for AlphaScreen and AlphaLISA?\nWhich plate reader for BRET and NanoBRET?\nWhich plate reader for fluorescence polarization (FP)?\nWhich plate reader for luminescence, glow and flash?\nWhich plate reader for fluorescence intensity and FRET?\nWhich plate reader for cell-based assays and live-cell kinetics?\nWhich plate reader for 1536-well plates?\nWhich plate reader for a shared core facility?\nWhich plate reader for high-throughput screening (HTS)?\n",
+          "html": "<ul>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-htrf-tr-fret/\">Which plate reader for HTRF and TR-FRET?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-alphascreen-alphalisa/\">Which plate reader for AlphaScreen and AlphaLISA?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-bret-nanobret/\">Which plate reader for BRET and NanoBRET?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-fluorescence-polarization/\">Which plate reader for fluorescence polarization (FP)?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-luminescence-flash-glow/\">Which plate reader for luminescence, glow and flash?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-fluorescence-intensity-fret/\">Which plate reader for fluorescence intensity and FRET?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-cell-based-live-cell/\">Which plate reader for cell-based assays and live-cell kinetics?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-1536-well-plates/\">Which plate reader for 1536-well plates?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-core-facility-shared-lab/\">Which plate reader for a shared core facility?</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-high-throughput-screening-hts/\">Which plate reader for high-throughput screening (HTS)?</a></li>\n</ul>"
+        }
+      ]
+    },
+    {
+      "id": "compare-two-readers",
+      "heading": "Compare two readers",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Compare two readers",
+          "html": "<h2 id=\"compare-two-readers\">Compare two readers</h2>"
+        },
+        {
+          "type": "ul",
+          "text": "\nBMG CLARIOstar Plus vs Molecular Devices SpectraMax iD3 and iD5\nBMG CLARIOstar Plus vs Agilent BioTek Synergy Neo2\nBMG CLARIOstar Plus vs Thermo Scientific Varioskan LUX\nBMG PHERAstar FSX vs Revvity EnVision Nexus\nAgilent BioTek Synergy H1 vs Molecular Devices SpectraMax iD3 and iD5\nAgilent BioTek Synergy H1 vs BMG VANTAstar\nMolecular Devices SpectraMax iD3 and iD5 vs Thermo Scientific Varioskan LUX\nAgilent BioTek Synergy Neo2 vs BMG PHERAstar FSX\nAgilent BioTek Synergy Neo2 vs Revvity EnVision Nexus\nAgilent BioTek Synergy Neo2 vs Tecan Spark\nTecan Spark vs BMG CLARIOstar Plus\nTecan Spark vs Agilent BioTek Synergy H1\nTecan Spark vs Molecular Devices SpectraMax iD3 and iD5\nTecan Spark vs Thermo Scientific Varioskan LUX\nBMG VANTAstar vs Molecular Devices SpectraMax iD3 and iD5\n",
+          "html": "<ul>\n<li><a href=\"https://discoveryinpractice.com/compare/clariostar-plus-vs-spectramax-id3-id5-comparison/\">BMG CLARIOstar Plus vs Molecular Devices SpectraMax iD3 and iD5</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparison/\">BMG CLARIOstar Plus vs Agilent BioTek Synergy Neo2</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-comparison/\">BMG CLARIOstar Plus vs Thermo Scientific Varioskan LUX</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/pherastar-fsx-vs-envision-nexus-comparison/\">BMG PHERAstar FSX vs Revvity EnVision Nexus</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/synergy-h1-vs-spectramax-id3-id5-comparison/\">Agilent BioTek Synergy H1 vs Molecular Devices SpectraMax iD3 and iD5</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/synergy-h1-vs-vantastar-comparison/\">Agilent BioTek Synergy H1 vs BMG VANTAstar</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/spectramax-id3-id5-vs-varioskan-lux-comparison/\">Molecular Devices SpectraMax iD3 and iD5 vs Thermo Scientific Varioskan LUX</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/synergy-neo2-vs-pherastar-fsx-comparison/\">Agilent BioTek Synergy Neo2 vs BMG PHERAstar FSX</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/synergy-neo2-vs-envision-nexus-comparison/\">Agilent BioTek Synergy Neo2 vs Revvity EnVision Nexus</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/synergy-neo2-vs-tecan-spark-comparison/\">Agilent BioTek Synergy Neo2 vs Tecan Spark</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/tecan-spark-vs-clariostar-plus-comparison/\">Tecan Spark vs BMG CLARIOstar Plus</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/tecan-spark-vs-synergy-h1-comparison/\">Tecan Spark vs Agilent BioTek Synergy H1</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/tecan-spark-vs-spectramax-id3-id5-comparison/\">Tecan Spark vs Molecular Devices SpectraMax iD3 and iD5</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/tecan-spark-vs-varioskan-lux-comparison/\">Tecan Spark vs Thermo Scientific Varioskan LUX</a></li>\n<li><a href=\"https://discoveryinpractice.com/compare/vantastar-vs-spectramax-id3-id5-comparison/\">BMG VANTAstar vs Molecular Devices SpectraMax iD3 and iD5</a></li>\n</ul>"
+        },
+        {
+          "type": "p",
+          "text": "All nine readers on one page",
+          "html": "<p><a href=\"https://discoveryinpractice.com/compare/plate-reader-comparison/\">All nine readers on one page</a></p>"
+        }
+      ]
+    },
+    {
+      "id": "about-the-sources",
+      "heading": "About the sources",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "About the sources",
+          "html": "<h2 id=\"about-the-sources\">About the sources</h2>"
+        },
+        {
+          "type": "p",
+          "text": "Vendor wording is quoted from the vendor’s own documents and is never edited. Figures marked calculated or estimated are worked from the vendor’s printed numbers and say so beside the figure. Field reports, field experience and user reports are accounts from individual sites; each describes one site. Counts of published papers measure what labs publish, which undercounts screening readers. Each reader’s page lists the documents used for that reader.",
+          "html": "<p>Vendor wording is quoted from the vendor’s own documents and is never edited. Figures marked calculated or estimated are worked from the vendor’s printed numbers and say so beside the figure. Field reports, field experience and user reports are accounts from individual sites; each describes one site. Counts of published papers measure what labs publish, which undercounts screening readers. Each reader’s page lists the documents used for that reader.</p>"
+        }
+      ]
+    }
+  ],
+  "references": [],
+  "equations": [],
+  "tables": [
+    {
+      "caption": "Which plate reader for absorbance, ELISA and DNA or protein quantification? Nine multimode microplate readers compared",
+      "rows": [
+        [
+          "Reader",
+          "Software that knows which optics are fitted?",
+          "Every lamp flash measured and corrected, with no recalibration mid-run?"
+        ],
+        [
+          "Agilent BioTek Synergy Neo2",
+          "Partly. Standard cubes are identified; every custom cube reports the same ID, 255.",
+          "Not confirmed."
+        ],
+        [
+          "Agilent BioTek Synergy H1",
+          "Not confirmed.",
+          "Not confirmed."
+        ],
+        [
+          "BMG LABTECH CLARIOstar Plus",
+          "Yes. Filter slides are identified; the monochromators need nothing fitted.",
+          "Yes. A reference channel reads every flash."
+        ],
+        [
+          "BMG LABTECH PHERAstar FSX",
+          "Yes. Optic modules are bar-coded and read before a run.",
+          "Yes. A reference channel reads every flash."
+        ],
+        [
+          "BMG LABTECH VANTAstar",
+          "Yes. Filter slides are identified; the monochromators and dichroic need nothing fitted.",
+          "Yes. A reference channel reads every flash."
+        ],
+        [
+          "Molecular Devices SpectraMax iD3 and iD5",
+          "Yes. iD5 filter slides are identified automatically.",
+          "Not published."
+        ],
+        [
+          "Revvity (formerly PerkinElmer) EnVision Nexus",
+          "Partly. Filter modules are recognized; a mismatched crosstalk aperture can still run.",
+          "Not published."
+        ],
+        [
+          "Tecan Spark",
+          "Partly. A user-fitted dichroic is defined in the software by hand.",
+          "Not published."
+        ],
+        [
+          "Thermo Scientific Varioskan LUX",
+          "No. Filters are typed into the software’s filter table by hand.",
+          "No. Calibrations expire every ten minutes (luminescence) and every hour (absorbance)."
+        ]
+      ],
+      "data_kind": "source comparison and stated illustrative calculations"
+    }
+  ],
+  "display_additions": {},
+  "content_sha256": "4bc418db61aee3af5c5b08cfac0bfdf0376228886bca0d5fae1323e2db20f571"
+}

@@ -796,7 +796,7 @@
     },
     "microplate-reader-specifications": {
       "section": "compare",
-      "group": "equipment",
+      "group": "microplate-reader-comparisons",
       "order": 20,
       "tags": [
         "screening-equipment",
@@ -810,7 +810,7 @@
     },
     "microplate-readers-at-a-glance": {
       "section": "compare",
-      "group": "equipment",
+      "group": "microplate-reader-comparisons",
       "order": 21,
       "tags": [
         "screening-equipment",
@@ -824,7 +824,7 @@
     },
     "microplate-reader-performance-charts": {
       "section": "compare",
-      "group": "equipment",
+      "group": "microplate-reader-comparisons",
       "order": 22,
       "tags": [
         "screening-equipment",
@@ -834,6 +834,325 @@
         "absorbance",
         "bret",
         "plate-effects"
+      ]
+    },
+    "agilent-biotek-synergy-h1-specifications": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 10,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "agilent-biotek-synergy-neo2-specifications": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 11,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "best-plate-reader-for-1536-well-plates": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 12,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "best-plate-reader-for-absorbance-elisa": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 13,
+      "tags": [
+        "screening-equipment",
+        "absorbance"
+      ]
+    },
+    "best-plate-reader-for-alphascreen-alphalisa": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 14,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "best-plate-reader-for-bret-nanobret": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 15,
+      "tags": [
+        "screening-equipment",
+        "bret"
+      ]
+    },
+    "best-plate-reader-for-cell-based-live-cell": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 16,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "best-plate-reader-for-core-facility-shared-lab": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 17,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "best-plate-reader-for-fluorescence-intensity-fret": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 18,
+      "tags": [
+        "screening-equipment",
+        "fluorescence"
+      ]
+    },
+    "best-plate-reader-for-fluorescence-polarization": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 19,
+      "tags": [
+        "screening-equipment",
+        "fluorescence"
+      ]
+    },
+    "best-plate-reader-for-high-throughput-screening-hts": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 20,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "best-plate-reader-for-htrf-tr-fret": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 21,
+      "tags": [
+        "screening-equipment",
+        "fluorescence",
+        "trf-htrf"
+      ]
+    },
+    "best-plate-reader-for-luminescence-flash-glow": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 22,
+      "tags": [
+        "screening-equipment",
+        "luminescence"
+      ]
+    },
+    "bmg-labtech-clariostar-plus-specifications": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 23,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "bmg-labtech-pherastar-fsx-specifications": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 24,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "bmg-labtech-vantastar-specifications": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 25,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "clariostar-plus-vs-spectramax-id3-id5-comparison": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 26,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "clariostar-plus-vs-synergy-neo2-comparison": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 27,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "clariostar-plus-vs-varioskan-lux-comparison": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 28,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "molecular-devices-spectramax-id3-and-id5-specifications": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 29,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "pherastar-fsx-vs-envision-nexus-comparison": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 30,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "plate-reader-comparison": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 31,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "plate-reader-detection-limits-amol-per-well-vs-pm": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 32,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "plate-reader-precision-replicate-wells": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 33,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "plate-reader-specifications-printed-vs-guaranteed": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 34,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "revvity-formerly-perkinelmer-envision-nexus-specifications": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 35,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "spectramax-id3-id5-vs-varioskan-lux-comparison": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 36,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "synergy-h1-vs-spectramax-id3-id5-comparison": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 37,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "synergy-h1-vs-vantastar-comparison": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 38,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "synergy-neo2-vs-envision-nexus-comparison": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 39,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "synergy-neo2-vs-pherastar-fsx-comparison": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 40,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "synergy-neo2-vs-tecan-spark-comparison": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 41,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "tecan-spark-specifications": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 42,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "tecan-spark-vs-clariostar-plus-comparison": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 43,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "tecan-spark-vs-spectramax-id3-id5-comparison": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 44,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "tecan-spark-vs-synergy-h1-comparison": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 45,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "tecan-spark-vs-varioskan-lux-comparison": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 46,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "thermo-scientific-varioskan-lux-specifications": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 47,
+      "tags": [
+        "screening-equipment"
+      ]
+    },
+    "vantastar-vs-spectramax-id3-id5-comparison": {
+      "section": "compare",
+      "group": "microplate-reader-comparisons",
+      "order": 48,
+      "tags": [
+        "screening-equipment"
       ]
     }
   },
@@ -885,9 +1204,20 @@
     "equipment": [
       "Instruments & screening workflows",
       "An instrument choice depends on the measurements and workflow it needs to support. Compare practical capabilities alongside the conditions behind them."
+    ],
+    "microplate-reader-comparisons": [
+      "Microplate Reader Comparisons",
+      "Compare instrument specifications, assay fit and operating trade-offs."
     ]
   },
   "redirects": {
     "/articles/longer-plate-reader-integration-assay-cv/": "/articles/luminescence-integration-time/"
+  },
+  "subsections": {
+    "microplate-reader-comparisons": {
+      "section": "compare",
+      "url": "/compare/microplate-reader-comparisons/",
+      "title": "Microplate Reader Comparisons"
+    }
   }
 }

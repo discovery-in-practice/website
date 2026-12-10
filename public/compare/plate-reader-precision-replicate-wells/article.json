@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "id": "plate-reader-precision-replicate-wells",
+  "canonical_url": "https://discoveryinpractice.com/compare/plate-reader-precision-replicate-wells/",
+  "title": "Why 1 mP and 5 mP are 25 wells apart: plate reader precision gaps as replicate wells",
+  "author": {
+    "name": "Discovery in Practice",
+    "url": "https://discoveryinpractice.com/"
+  },
+  "language": "en",
+  "summary": "A precision or detection-limit figure set by random noise improves only with the square root of the light collected. Halving the noise takes four times the light, four times the read time, or four wells averaged in place of one. So two specifications are farther apart than they look: the gap in replicate wells is the square of the ratio between them. A reader specified at 5 mP needs 25 wells to match one well on a reader specified at 1 mP.",
+  "takeaways": [],
+  "limitations_summary": "",
+  "topics": [
+    "Microplate readers",
+    "Screening equipment"
+  ],
+  "publication_status": "published",
+  "date_published": "2026-12-10",
+  "date_modified": "2026-12-10",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_status": "Published under CC BY 4.0",
+  "content_version": "1.0",
+  "body_html": "<p><strong>Short answer.</strong> A precision or detection-limit figure set by random noise improves only with the square root of the light collected. Halving the noise takes four times the light, four times the read time, or four wells averaged in place of one. So two specifications are farther apart than they look: the gap in replicate wells is the square of the ratio between them. A reader specified at 5 mP needs 25 wells to match one well on a reader specified at 1 mP.</p><p><em>As of 10 December 2026. Terms used here: “plate reader” and “microplate reader” mean the same instrument. TR-FRET covers HTRF, LANCE and LanthaScreen. Alpha covers AlphaScreen, AlphaLISA and AlphaPlex. BRET covers NanoBRET. FP is fluorescence polarization. FI is fluorescence intensity.</em></p><p><strong>Is 1 mP against 5 mP FP precision a big difference?</strong> Yes. FP precision is a noise figure, and noise falls with the square root of the light collected. Closing a five-fold gap takes 25 times the light, or 25 wells averaged in place of one.</p><h2 id=\"the-rule\">The rule</h2><p>A dim photo gets better with a longer exposure. A shaky camera doesn’t. Reader precision follows the first half of that rule. An FP specification in mP is scatter: how far repeat readings of the same well wander. It is a noise figure, and noise falls with the square root of the light collected. Averaging n wells divides random scatter by √n, so closing a noise gap of k takes k² wells.</p><table>\n<thead>\n<tr>\n<th>One figure is worse by</th>\n<th>Wells needed to match one well</th>\n<th>The same in two-fold dilution steps lost</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1.5×</td>\n<td>about 2</td>\n<td>under 1</td>\n</tr>\n<tr>\n<td>2×</td>\n<td>4</td>\n<td>1</td>\n</tr>\n<tr>\n<td>3×</td>\n<td>9</td>\n<td>about 1.5</td>\n</tr>\n<tr>\n<td>5×</td>\n<td>25</td>\n<td>over 2</td>\n</tr>\n<tr>\n<td>10×</td>\n<td>100</td>\n<td>over 3</td>\n</tr>\n<tr>\n<td>40×</td>\n<td>1,600</td>\n<td>over 5</td>\n</tr>\n</tbody>\n</table><h2 id=\"examples-from-vendors-own-documents\">Examples from vendors’ own documents</h2><ul>\n<li>Molecular Devices SpectraMax iD5, FP: 1 mP optimized against 5 mP guaranteed, a ratio of 5, which is 25 wells.</li>\n<li>Agilent BioTek Synergy H1, fluorescein on filters: 0.25 pM on the data sheet against 10 pM guaranteed, a ratio of 40, which is 1,600 wells.</li>\n<li>Tecan Spark, FP: 1.5 mP on the specification sheet against under 5 mP in the manual, a ratio of 3.3, which is about 11 wells.</li>\n<li>Agilent BioTek Synergy Neo2, europium TRF from the flash lamp: 40 fM on the data sheet against 250 fM guaranteed, a ratio of about 6, which is close to 40 wells.</li>\n<li>Molecular Devices SpectraMax iD3 and iD5, fluorescein: 1 pM in the brochure against a 6 pM pass mark on the validation plate, which is 36 wells.</li>\n</ul><p><img alt=\"Replicate wells needed to close precision gaps between and within two readers.\" src=\"https://discoveryinpractice.com/assets/reader-comparisons/synergy_h1_vs_spectramax_id3_id5_precision.png\" loading=\"lazy\"></p><p><em>Figure. Replicate wells needed to close the gap between printed and guaranteed figures on the Agilent BioTek Synergy H1 and the Molecular Devices SpectraMax iD3 and iD5. Wells are calculated as the square of the ratio.</em></p><h2 id=\"two-cautions\">Two cautions</h2><p>Vendors measure under different conditions, so treat the well counts as the size of the gap and confirm it on your own plate. And some readers stop improving: past a point, more light or more wells changes almost nothing. That is the shaky camera, and no exposure time fixes it.</p><p><a href=\"https://discoveryinpractice.com/compare/plate-reader-specifications-printed-vs-guaranteed/\">Printed and guaranteed specifications</a> · <a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-fluorescence-polarization/\">Which plate reader for FP?</a> · <a href=\"https://discoveryinpractice.com/compare/plate-reader-comparison/\">All nine readers on one page</a></p><h2 id=\"about-the-sources\">About the sources</h2><p>Vendor wording is quoted from the vendor’s own documents and is never edited. Figures marked calculated or estimated are worked from the vendor’s printed numbers and say so beside the figure. Field reports, field experience and user reports are accounts from individual sites; each describes one site. Counts of published papers measure what labs publish, which undercounts screening readers.</p>",
+  "body_text": "Short answer. A precision or detection-limit figure set by random noise improves only with the square root of the light collected. Halving the noise takes four times the light, four times the read time, or four wells averaged in place of one. So two specifications are farther apart than they look: the gap in replicate wells is the square of the ratio between them. A reader specified at 5 mP needs 25 wells to match one well on a reader specified at 1 mP.\n\nAs of 10 December 2026. Terms used here: “plate reader” and “microplate reader” mean the same instrument. TR-FRET covers HTRF, LANCE and LanthaScreen. Alpha covers AlphaScreen, AlphaLISA and AlphaPlex. BRET covers NanoBRET. FP is fluorescence polarization. FI is fluorescence intensity.\n\nIs 1 mP against 5 mP FP precision a big difference? Yes. FP precision is a noise figure, and noise falls with the square root of the light collected. Closing a five-fold gap takes 25 times the light, or 25 wells averaged in place of one.\n\nThe rule\n\nA dim photo gets better with a longer exposure. A shaky camera doesn’t. Reader precision follows the first half of that rule. An FP specification in mP is scatter: how far repeat readings of the same well wander. It is a noise figure, and noise falls with the square root of the light collected. Averaging n wells divides random scatter by √n, so closing a noise gap of k takes k² wells.\n\n\n\n\nOne figure is worse by | \nWells needed to match one well | \nThe same in two-fold dilution steps lost | \n\n\n\n\n1.5× | \nabout 2 | \nunder 1 | \n\n\n2× | \n4 | \n1 | \n\n\n3× | \n9 | \nabout 1.5 | \n\n\n5× | \n25 | \nover 2 | \n\n\n10× | \n100 | \nover 3 | \n\n\n40× | \n1,600 | \nover 5 | \n\n\n\n\nExamples from vendors’ own documents\n\n\nMolecular Devices SpectraMax iD5, FP: 1 mP optimized against 5 mP guaranteed, a ratio of 5, which is 25 wells.\nAgilent BioTek Synergy H1, fluorescein on filters: 0.25 pM on the data sheet against 10 pM guaranteed, a ratio of 40, which is 1,600 wells.\nTecan Spark, FP: 1.5 mP on the specification sheet against under 5 mP in the manual, a ratio of 3.3, which is about 11 wells.\nAgilent BioTek Synergy Neo2, europium TRF from the flash lamp: 40 fM on the data sheet against 250 fM guaranteed, a ratio of about 6, which is close to 40 wells.\nMolecular Devices SpectraMax iD3 and iD5, fluorescein: 1 pM in the brochure against a 6 pM pass mark on the validation plate, which is 36 wells.\n\n\n\n\nFigure. Replicate wells needed to close the gap between printed and guaranteed figures on the Agilent BioTek Synergy H1 and the Molecular Devices SpectraMax iD3 and iD5. Wells are calculated as the square of the ratio.\n\nTwo cautions\n\nVendors measure under different conditions, so treat the well counts as the size of the gap and confirm it on your own plate. And some readers stop improving: past a point, more light or more wells changes almost nothing. That is the shaky camera, and no exposure time fixes it.\n\nPrinted and guaranteed specifications · Which plate reader for FP? · All nine readers on one page\n\nAbout the sources\n\nVendor wording is quoted from the vendor’s own documents and is never edited. Figures marked calculated or estimated are worked from the vendor’s printed numbers and say so beside the figure. Field reports, field experience and user reports are accounts from individual sites; each describes one site. Counts of published papers measure what labs publish, which undercounts screening readers.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Short answer. A precision or detection-limit figure set by random noise improves only with the square root of the light collected. Halving the noise takes four times the light, four times the read time, or four wells averaged in place of one. So two specifications are farther apart than they look: the gap in replicate wells is the square of the ratio between them. A reader specified at 5 mP needs 25 wells to match one well on a reader specified at 1 mP.",
+          "html": "<p><strong>Short answer.</strong> A precision or detection-limit figure set by random noise improves only with the square root of the light collected. Halving the noise takes four times the light, four times the read time, or four wells averaged in place of one. So two specifications are farther apart than they look: the gap in replicate wells is the square of the ratio between them. A reader specified at 5 mP needs 25 wells to match one well on a reader specified at 1 mP.</p>"
+        },
+        {
+          "type": "p",
+          "text": "As of 10 December 2026. Terms used here: “plate reader” and “microplate reader” mean the same instrument. TR-FRET covers HTRF, LANCE and LanthaScreen. Alpha covers AlphaScreen, AlphaLISA and AlphaPlex. BRET covers NanoBRET. FP is fluorescence polarization. FI is fluorescence intensity.",
+          "html": "<p><em>As of 10 December 2026. Terms used here: “plate reader” and “microplate reader” mean the same instrument. TR-FRET covers HTRF, LANCE and LanthaScreen. Alpha covers AlphaScreen, AlphaLISA and AlphaPlex. BRET covers NanoBRET. FP is fluorescence polarization. FI is fluorescence intensity.</em></p>"
+        },
+        {
+          "type": "p",
+          "text": "Is 1 mP against 5 mP FP precision a big difference? Yes. FP precision is a noise figure, and noise falls with the square root of the light collected. Closing a five-fold gap takes 25 times the light, or 25 wells averaged in place of one.",
+          "html": "<p><strong>Is 1 mP against 5 mP FP precision a big difference?</strong> Yes. FP precision is a noise figure, and noise falls with the square root of the light collected. Closing a five-fold gap takes 25 times the light, or 25 wells averaged in place of one.</p>"
+        }
+      ]
+    },
+    {
+      "id": "the-rule",
+      "heading": "The rule",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "The rule",
+          "html": "<h2 id=\"the-rule\">The rule</h2>"
+        },
+        {
+          "type": "p",
+          "text": "A dim photo gets better with a longer exposure. A shaky camera doesn’t. Reader precision follows the first half of that rule. An FP specification in mP is scatter: how far repeat readings of the same well wander. It is a noise figure, and noise falls with the square root of the light collected. Averaging n wells divides random scatter by √n, so closing a noise gap of k takes k² wells.",
+          "html": "<p>A dim photo gets better with a longer exposure. A shaky camera doesn’t. Reader precision follows the first half of that rule. An FP specification in mP is scatter: how far repeat readings of the same well wander. It is a noise figure, and noise falls with the square root of the light collected. Averaging n wells divides random scatter by √n, so closing a noise gap of k takes k² wells.</p>"
+        },
+        {
+          "type": "table",
+          "text": "\n\n\nOne figure is worse by | \nWells needed to match one well | \nThe same in two-fold dilution steps lost | \n\n\n\n\n1.5× | \nabout 2 | \nunder 1 | \n\n\n2× | \n4 | \n1 | \n\n\n3× | \n9 | \nabout 1.5 | \n\n\n5× | \n25 | \nover 2 | \n\n\n10× | \n100 | \nover 3 | \n\n\n40× | \n1,600 | \nover 5 | \n\n\n",
+          "html": "<table>\n<thead>\n<tr>\n<th>One figure is worse by</th>\n<th>Wells needed to match one well</th>\n<th>The same in two-fold dilution steps lost</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1.5×</td>\n<td>about 2</td>\n<td>under 1</td>\n</tr>\n<tr>\n<td>2×</td>\n<td>4</td>\n<td>1</td>\n</tr>\n<tr>\n<td>3×</td>\n<td>9</td>\n<td>about 1.5</td>\n</tr>\n<tr>\n<td>5×</td>\n<td>25</td>\n<td>over 2</td>\n</tr>\n<tr>\n<td>10×</td>\n<td>100</td>\n<td>over 3</td>\n</tr>\n<tr>\n<td>40×</td>\n<td>1,600</td>\n<td>over 5</td>\n</tr>\n</tbody>\n</table>"
+        }
+      ]
+    },
+    {
+      "id": "examples-from-vendors-own-documents",
+      "heading": "Examples from vendors’ own documents",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Examples from vendors’ own documents",
+          "html": "<h2 id=\"examples-from-vendors-own-documents\">Examples from vendors’ own documents</h2>"
+        },
+        {
+          "type": "ul",
+          "text": "\nMolecular Devices SpectraMax iD5, FP: 1 mP optimized against 5 mP guaranteed, a ratio of 5, which is 25 wells.\nAgilent BioTek Synergy H1, fluorescein on filters: 0.25 pM on the data sheet against 10 pM guaranteed, a ratio of 40, which is 1,600 wells.\nTecan Spark, FP: 1.5 mP on the specification sheet against under 5 mP in the manual, a ratio of 3.3, which is about 11 wells.\nAgilent BioTek Synergy Neo2, europium TRF from the flash lamp: 40 fM on the data sheet against 250 fM guaranteed, a ratio of about 6, which is close to 40 wells.\nMolecular Devices SpectraMax iD3 and iD5, fluorescein: 1 pM in the brochure against a 6 pM pass mark on the validation plate, which is 36 wells.\n",
+          "html": "<ul>\n<li>Molecular Devices SpectraMax iD5, FP: 1 mP optimized against 5 mP guaranteed, a ratio of 5, which is 25 wells.</li>\n<li>Agilent BioTek Synergy H1, fluorescein on filters: 0.25 pM on the data sheet against 10 pM guaranteed, a ratio of 40, which is 1,600 wells.</li>\n<li>Tecan Spark, FP: 1.5 mP on the specification sheet against under 5 mP in the manual, a ratio of 3.3, which is about 11 wells.</li>\n<li>Agilent BioTek Synergy Neo2, europium TRF from the flash lamp: 40 fM on the data sheet against 250 fM guaranteed, a ratio of about 6, which is close to 40 wells.</li>\n<li>Molecular Devices SpectraMax iD3 and iD5, fluorescein: 1 pM in the brochure against a 6 pM pass mark on the validation plate, which is 36 wells.</li>\n</ul>"
+        },
+        {
+          "type": "p",
+          "text": "",
+          "html": "<p><img alt=\"Replicate wells needed to close precision gaps between and within two readers.\" src=\"https://discoveryinpractice.com/assets/reader-comparisons/synergy_h1_vs_spectramax_id3_id5_precision.png\" loading=\"lazy\"></p>"
+        },
+        {
+          "type": "p",
+          "text": "Figure. Replicate wells needed to close the gap between printed and guaranteed figures on the Agilent BioTek Synergy H1 and the Molecular Devices SpectraMax iD3 and iD5. Wells are calculated as the square of the ratio.",
+          "html": "<p><em>Figure. Replicate wells needed to close the gap between printed and guaranteed figures on the Agilent BioTek Synergy H1 and the Molecular Devices SpectraMax iD3 and iD5. Wells are calculated as the square of the ratio.</em></p>"
+        }
+      ]
+    },
+    {
+      "id": "two-cautions",
+      "heading": "Two cautions",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Two cautions",
+          "html": "<h2 id=\"two-cautions\">Two cautions</h2>"
+        },
+        {
+          "type": "p",
+          "text": "Vendors measure under different conditions, so treat the well counts as the size of the gap and confirm it on your own plate. And some readers stop improving: past a point, more light or more wells changes almost nothing. That is the shaky camera, and no exposure time fixes it.",
+          "html": "<p>Vendors measure under different conditions, so treat the well counts as the size of the gap and confirm it on your own plate. And some readers stop improving: past a point, more light or more wells changes almost nothing. That is the shaky camera, and no exposure time fixes it.</p>"
+        },
+        {
+          "type": "p",
+          "text": "Printed and guaranteed specifications · Which plate reader for FP? · All nine readers on one page",
+          "html": "<p><a href=\"https://discoveryinpractice.com/compare/plate-reader-specifications-printed-vs-guaranteed/\">Printed and guaranteed specifications</a> · <a href=\"https://discoveryinpractice.com/compare/best-plate-reader-for-fluorescence-polarization/\">Which plate reader for FP?</a> · <a href=\"https://discoveryinpractice.com/compare/plate-reader-comparison/\">All nine readers on one page</a></p>"
+        }
+      ]
+    },
+    {
+      "id": "about-the-sources",
+      "heading": "About the sources",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "About the sources",
+          "html": "<h2 id=\"about-the-sources\">About the sources</h2>"
+        },
+        {
+          "type": "p",
+          "text": "Vendor wording is quoted from the vendor’s own documents and is never edited. Figures marked calculated or estimated are worked from the vendor’s printed numbers and say so beside the figure. Field reports, field experience and user reports are accounts from individual sites; each describes one site. Counts of published papers measure what labs publish, which undercounts screening readers.",
+          "html": "<p>Vendor wording is quoted from the vendor’s own documents and is never edited. Figures marked calculated or estimated are worked from the vendor’s printed numbers and say so beside the figure. Field reports, field experience and user reports are accounts from individual sites; each describes one site. Counts of published papers measure what labs publish, which undercounts screening readers.</p>"
+        }
+      ]
+    }
+  ],
+  "references": [],
+  "equations": [],
+  "tables": [
+    {
+      "caption": "Why 1 mP and 5 mP are 25 wells apart: plate reader precision gaps as replicate wells",
+      "rows": [
+        [
+          "One figure is worse by",
+          "Wells needed to match one well",
+          "The same in two-fold dilution steps lost"
+        ],
+        [
+          "1.5×",
+          "about 2",
+          "under 1"
+        ],
+        [
+          "2×",
+          "4",
+          "1"
+        ],
+        [
+          "3×",
+          "9",
+          "about 1.5"
+        ],
+        [
+          "5×",
+          "25",
+          "over 2"
+        ],
+        [
+          "10×",
+          "100",
+          "over 3"
+        ],
+        [
+          "40×",
+          "1,600",
+          "over 5"
+        ]
+      ],
+      "data_kind": "source comparison and stated illustrative calculations"
+    }
+  ],
+  "display_additions": {},
+  "content_sha256": "0c248996aab9ae443ca58249e72af38e78cc6159f41f431dbaeae580d74a8d90"
+}

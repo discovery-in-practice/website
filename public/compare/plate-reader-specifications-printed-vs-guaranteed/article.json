@@ -1,0 +1,315 @@
+{
+  "schema_version": "1.0",
+  "id": "plate-reader-specifications-printed-vs-guaranteed",
+  "canonical_url": "https://discoveryinpractice.com/compare/plate-reader-specifications-printed-vs-guaranteed/",
+  "title": "Typical, optimized or guaranteed? Printed plate reader specifications and which number goes on the acceptance test",
+  "author": {
+    "name": "Discovery in Practice",
+    "url": "https://discoveryinpractice.com/"
+  },
+  "language": "en",
+  "summary": "A plate reader brochure and the same reader’s manual often print different numbers for the same measurement. The brochure figure may be a typical or optimized value, and the manual or installation test holds the reader to a looser one. Before comparing two readers, find out which kind of number each vendor printed, with what plate, volume and read time, and ask which figure the unit will be checked against when it is installed.",
+  "takeaways": [],
+  "limitations_summary": "",
+  "topics": [
+    "Microplate readers",
+    "Screening equipment"
+  ],
+  "publication_status": "published",
+  "date_published": "2026-12-10",
+  "date_modified": "2026-12-10",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_status": "Published under CC BY 4.0",
+  "content_version": "1.0",
+  "body_html": "<p><strong>Short answer.</strong> A plate reader brochure and the same reader’s manual often print different numbers for the same measurement. The brochure figure may be a typical or optimized value, and the manual or installation test holds the reader to a looser one. Before comparing two readers, find out which kind of number each vendor printed, with what plate, volume and read time, and ask which figure the unit will be checked against when it is installed.</p><p><em>As of 10 December 2026. Terms used here: “plate reader” and “microplate reader” mean the same instrument. TR-FRET covers HTRF, LANCE and LanthaScreen. Alpha covers AlphaScreen, AlphaLISA and AlphaPlex. BRET covers NanoBRET. FP is fluorescence polarization. FI is fluorescence intensity.</em></p><h2 id=\"questions-and-answers-printed-and-guaranteed-plate-reader-specifications\">Questions and answers: printed and guaranteed plate reader specifications</h2><p><strong>Why do plate reader brochures and manuals give different sensitivity numbers?</strong> The brochure figure may be a typical or optimized value, measured under the vendor’s best conditions. The manual or the installation test holds the reader to a looser one, and the two can differ several-fold on the same reader.</p><p><strong>What does “typical” mean on a plate reader data sheet?</strong> A typical figure describes what the vendor expects from the design. A delivered unit is tested against the guaranteed figure, which is usually looser, so ask which number the installation test uses.</p><h2 id=\"typical-optimized-and-guaranteed-what-each-vendor-prints\">Typical, optimized and guaranteed: what each vendor prints</h2><table>\n<thead>\n<tr>\n<th>Reader</th>\n<th>How the numbers are printed</th>\n<th>Units and conditions</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Agilent BioTek Synergy Neo2</td>\n<td>Agilent’s Neo2 sheet prints BioTek’s “typical” values as its headline numbers.</td>\n<td>BioTek specifies the Neo2’s speed and its sensitivity at different settings.</td>\n</tr>\n<tr>\n<td>Agilent BioTek Synergy H1</td>\n<td>Agilent’s H1 data sheet prints best cases with no conditions; the manual’s guarantees are 2.5 to 40 times looser.</td>\n<td>Agilent’s H1 sheet names a plate for fluorescence only; luminescence, TRF and FP carry none.</td>\n</tr>\n<tr>\n<td>BMG LABTECH CLARIOstar Plus</td>\n<td>BMG prints each CLARIOstar Plus sensitivity as a limit, with plate, volume, dye and the method.</td>\n<td>—</td>\n</tr>\n<tr>\n<td>BMG LABTECH PHERAstar FSX</td>\n<td>BMG prints each PHERAstar FSX figure as a limit with its conditions, and read times at three flash counts.</td>\n<td>—</td>\n</tr>\n<tr>\n<td>BMG LABTECH VANTAstar</td>\n<td>BMG prints each VANTAstar sensitivity as a limit, with its conditions and the method.</td>\n<td>BMG prints plate, volume, dye and the detection-limit method beside every VANTAstar figure.</td>\n</tr>\n<tr>\n<td>Molecular Devices SpectraMax iD3 and iD5</td>\n<td>MD prints guaranteed and optimized figures in its guides, and the optimized ones in its brochure.</td>\n<td>MD’s 2025 brochure prints the iD5e’s “optimized” sensitivities with the word removed.</td>\n</tr>\n<tr>\n<td>Revvity (formerly PerkinElmer) EnVision Nexus</td>\n<td>Revvity’s measured Nexus values sit in a separate note, at ten times the sheet’s read time.</td>\n<td>Revvity’s Nexus sheet states no flash count, read time or well layout for any figure.</td>\n</tr>\n<tr>\n<td>Tecan Spark</td>\n<td>Tecan’s brochure numbers are factory averages, and the manual’s specification is 40 times looser.</td>\n<td>Tecan’s enhanced fluorescence figure is three times better per well and three times worse as a concentration.</td>\n</tr>\n<tr>\n<td>Thermo Scientific Varioskan LUX</td>\n<td>Thermo’s chart shows seven decades of fluorescein; its product page commits to six.</td>\n<td>Thermo’s Varioskan figures give an amount and a plate, with no volume, flash count or read time.</td>\n</tr>\n</tbody>\n</table><h2 id=\"the-gaps-drawn\">The gaps, drawn</h2><h3 id=\"agilents-h1-data-sheet-prints-025-pm-agilents-own-instructions-guarantee-10-pm\">Agilent’s H1 data sheet prints 0.25 pM. Agilent’s own instructions guarantee 10 pM.</h3><p>The 2026 data sheet gives the H1’s fluorescein limit on filters as 0.25 pM and never says whether that figure is typical, average or guaranteed. Agilent’s Instructions for Use guarantee 10 pM and give 3 pM as typical. The same pattern runs through the sheet: luminescence 10 amol printed and 75 guaranteed, europium under 40 fM printed and 250 guaranteed, FP 2 mP printed and 5 guaranteed.</p><p><img alt=\"Agilent BioTek Synergy H1 data-sheet figures against the guarantees in Agilent’s own manual and Instructions for Use. Fluorescein on filters: 0.25 pM on the 2026 data sheet, 3 pM typical and 10 pM guaranteed (40 times the sheet). ATP luminescence: 10 amol on the sheet, 30 typical, 75 guaranteed. Europium TRF: under 40 fM on the sheet, 250 fM guaranteed. FP precision: 2 mP on the sheet with no plate stated, 5 mP guaranteed in a 96-well plate.\" src=\"https://discoveryinpractice.com/assets/reader-comparisons/h1_spec.png\" loading=\"lazy\"></p><p><em>Figure. Agilent BioTek Synergy H1 data-sheet figures against the guarantees in Agilent’s own manual and Instructions for Use. Fluorescein on filters: 0.25 pM on the 2026 data sheet, 3 pM typical and 10 pM guaranteed (40 times the sheet). ATP luminescence: 10 amol on the sheet, 30 typical, 75 guaranteed. Europium TRF: under 40 fM on the sheet, 250 fM guaranteed. FP precision: 2 mP on the sheet with no plate stated, 5 mP guaranteed in a 96-well plate.</em></p><h3 id=\"mds-2025-brochure-prints-the-id5es-optimized-sensitivities-with-the-word-removed\">MD’s 2025 brochure prints the iD5e’s “optimized” sensitivities with the word removed.</h3><p>MD’s user guide gives two figures for every mode, “Guaranteed” and “Optimized.” For fluorescein in 384 wells they are 6 pM and 1 pM; for flash ATP, 50 amol and 20. The 2017 brochure printed the better figures and labeled the rows “Optimized.” The 2025 brochure prints the same figures with no label.</p><p><img alt=\"SpectraMax iD5e sensitivity in Molecular Devices’ 2025 brochure against the guaranteed values in MD’s 2025 user guide. Fluorescein, top read, 384-well: 1 pM in the brochure, 6 pM guaranteed. Flash ATP luminescence: 20 amol in the brochure, 50 amol guaranteed. TRF europium: 30 fM in the brochure, 150 fM guaranteed. The 2017 brochure labeled the lower figures “Optimized”; the 2025 brochure prints them without a label. MD’s validation plate passes an iD at 6 pM fluorescein.\" src=\"https://discoveryinpractice.com/assets/reader-comparisons/id_optimized.png\" loading=\"lazy\"></p><p><em>Figure. SpectraMax iD5e sensitivity in Molecular Devices’ 2025 brochure against the guaranteed values in MD’s 2025 user guide. Fluorescein, top read, 384-well: 1 pM in the brochure, 6 pM guaranteed. Flash ATP luminescence: 20 amol in the brochure, 50 amol guaranteed. TRF europium: 30 fM in the brochure, 150 fM guaranteed. The 2017 brochure labeled the lower figures “Optimized”; the 2025 brochure prints them without a label. MD’s validation plate passes an iD at 6 pM fluorescein.</em></p><h3 id=\"the-spark-brochure-describes-the-enhanced-modules-the-quote-may-carry-the-standard-ones\">The Spark brochure describes the enhanced modules. The quote may carry the standard ones.</h3><p>Most Spark detection modes are sold in two grades, standard and enhanced, with different specifications. The fluorescence monochromator is the clearest case: the standard module’s bandwidth is fixed at 20 nm and the enhanced one adjusts from 5 to 50; the standard carries one dichroic and the enhanced three. In 2023 a university reviewing a Spark quote found standard modules in five places (absorbance, crosstalk aperture, bottom reading, luminescence and FP) while holding the enhanced specification sheet.</p><p><img alt=\"Tecan Spark brochure figures against the Spark manual’s specifications. Fluorescein, standard monochromator: 0.5 pM in the brochure, under 20 pM in the manual (40 times looser). FP precision: 1.5 mP on the specification sheet, under 5 mP in the manual (3.3 times). Alpha: under 2.5 ng/mL Omnibeads in the brochure, under 12.5 ng/mL in the manual (5 times). Tecan’s brochure states that its values are factory averages and refers to the manual for specifications.\" src=\"https://discoveryinpractice.com/assets/reader-comparisons/spark_quote.png\" loading=\"lazy\"></p><p><em>Figure. Tecan Spark brochure figures against the Spark manual’s specifications. Fluorescein, standard monochromator: 0.5 pM in the brochure, under 20 pM in the manual (40 times looser). FP precision: 1.5 mP on the specification sheet, under 5 mP in the manual (3.3 times). Alpha: under 2.5 ng/mL Omnibeads in the brochure, under 12.5 ng/mL in the manual (5 times). Tecan’s brochure states that its values are factory averages and refers to the manual for specifications.</em></p><h3 id=\"agilent-prints-5-amol-of-atp-for-the-neo2-bioteks-installation-test-passes-some-neo2s-at-500\">Agilent prints 5 amol of ATP for the Neo2. BioTek’s installation test passes some Neo2s at 500.</h3><p>The data sheet says 5 amol “typical.” BioTek’s manual specifies “≤ 50 amol/well, 10 amol typical,” at 10 seconds per well on the “standard low-noise PMT.” If the reader was built with the red-shifted tube instead, the installation test passes it at “≤ 500 amol”: ten times the specification, fifty times the manual’s typical, and a hundred times the data-sheet figure (which is for a different plate). Which tube reads luminescence is a build code, and an owner who doesn’t know is told to “please contact BioTek TAC.”</p><p><img alt=\"Synergy Neo2 ATP luminescence detection limits in Agilent BioTek’s own documents: 5 amol typical on the 2026 data sheet (384-well low-volume plate); 10 amol typical and 50 amol specified in the manual (96-well, 10 seconds per well, low-noise PMT); 500 amol accepted by the installation test for a Neo2 built with the red-shifted PMT. 500 amol is 100 times the data-sheet figure.\" src=\"https://discoveryinpractice.com/assets/reader-comparisons/neo2_lumi.png\" loading=\"lazy\"></p><p><em>Figure. Synergy Neo2 ATP luminescence detection limits in Agilent BioTek’s own documents: 5 amol typical on the 2026 data sheet (384-well low-volume plate); 10 amol typical and 50 amol specified in the manual (96-well, 10 seconds per well, low-noise PMT); 500 amol accepted by the installation test for a Neo2 built with the red-shifted PMT. 500 amol is 100 times the data-sheet figure.</em></p><h3 id=\"revvitys-spec-sheet-says-the-nexus-detects-0001-pm-revvitys-own-note-measured-829-pm\">Revvity’s spec sheet says the Nexus detects 0.001 pM. Revvity’s own note measured 8.29 pM.</h3><p>Specification sheet <a href=\"https://resources.revvity.com/pdfs/spc-new-envision-nexus-npi.pdf\">947574</a> gives ultrasensitive luminescence as under 0.001 pM of ATP at default settings. Revvity’s technical note ran the same kit, plate and volume with bright and dim wells side by side and ten times the read time, and measured 8.29 pM: 8,290 times the sheet. Revvity’s words: “where bright samples are adjacent to dim samples, similar to realistic scenarios, there is increased crosstalk and reduced sensitivity.”</p><p><img alt=\"Revvity EnVision Nexus ATP luminescence detection limits, specification sheet 947574 against Revvity’s own technical note (same ATPlite 1step kit, 384 shallow-well AlphaPlate, 15 µL; the note used 1 s integration and a layout with bright wells beside dim ones). Ultra-sensitive mode: under 0.001 pM on the sheet, 8.29 pM measured (8,290 times). Enhanced: under 0.025 pM on the sheet, 85.99 pM measured. Standard: under 0.25 pM on the sheet, 138.77 pM measured.\" src=\"https://discoveryinpractice.com/assets/reader-comparisons/nexus_lumispec.png\" loading=\"lazy\"></p><p><em>Figure. Revvity EnVision Nexus ATP luminescence detection limits, specification sheet <a href=\"https://resources.revvity.com/pdfs/spc-new-envision-nexus-npi.pdf\">947574</a> against Revvity’s own technical note (same ATPlite 1step kit, 384 shallow-well AlphaPlate, 15 µL; the note used 1 s integration and a layout with bright wells beside dim ones). Ultra-sensitive mode: under 0.001 pM on the sheet, 8.29 pM measured (8,290 times). Enhanced: under 0.025 pM on the sheet, 85.99 pM measured. Standard: under 0.25 pM on the sheet, 138.77 pM measured.</em></p><h2 id=\"questions-to-put-to-any-vendor\">Questions to put to any vendor</h2><ul>\n<li>Which figure will the installation test hold this unit to?</li>\n<li>What plate, volume, flash count and read time are behind the printed figure?</li>\n<li>Is the printed figure typical, optimized or guaranteed?</li>\n</ul><p><a href=\"https://discoveryinpractice.com/compare/plate-reader-precision-replicate-wells/\">Why two close-looking figures can be far apart</a> · <a href=\"https://discoveryinpractice.com/compare/plate-reader-comparison/\">All nine readers on one page</a></p><h2 id=\"about-the-sources\">About the sources</h2><p>Vendor wording is quoted from the vendor’s own documents and is never edited. Figures marked calculated or estimated are worked from the vendor’s printed numbers and say so beside the figure. Field reports, field experience and user reports are accounts from individual sites; each describes one site. Counts of published papers measure what labs publish, which undercounts screening readers.</p><h3 id=\"source-documents-linked-on-this-page\">Source documents linked on this page</h3><ul>\n<li><a href=\"https://resources.revvity.com/pdfs/spc-new-envision-nexus-npi.pdf\">Revvity EnVision Nexus specification sheet 947574</a></li>\n</ul><p>Each link goes to the publisher’s own site. Other documents named on this page are not linked because no public address on the publisher’s site is on record.</p>",
+  "body_text": "Short answer. A plate reader brochure and the same reader’s manual often print different numbers for the same measurement. The brochure figure may be a typical or optimized value, and the manual or installation test holds the reader to a looser one. Before comparing two readers, find out which kind of number each vendor printed, with what plate, volume and read time, and ask which figure the unit will be checked against when it is installed.\n\nAs of 10 December 2026. Terms used here: “plate reader” and “microplate reader” mean the same instrument. TR-FRET covers HTRF, LANCE and LanthaScreen. Alpha covers AlphaScreen, AlphaLISA and AlphaPlex. BRET covers NanoBRET. FP is fluorescence polarization. FI is fluorescence intensity.\n\nQuestions and answers: printed and guaranteed plate reader specifications\n\nWhy do plate reader brochures and manuals give different sensitivity numbers? The brochure figure may be a typical or optimized value, measured under the vendor’s best conditions. The manual or the installation test holds the reader to a looser one, and the two can differ several-fold on the same reader.\n\nWhat does “typical” mean on a plate reader data sheet? A typical figure describes what the vendor expects from the design. A delivered unit is tested against the guaranteed figure, which is usually looser, so ask which number the installation test uses.\n\nTypical, optimized and guaranteed: what each vendor prints\n\n\n\n\nReader | \nHow the numbers are printed | \nUnits and conditions | \n\n\n\n\nAgilent BioTek Synergy Neo2 | \nAgilent’s Neo2 sheet prints BioTek’s “typical” values as its headline numbers. | \nBioTek specifies the Neo2’s speed and its sensitivity at different settings. | \n\n\nAgilent BioTek Synergy H1 | \nAgilent’s H1 data sheet prints best cases with no conditions; the manual’s guarantees are 2.5 to 40 times looser. | \nAgilent’s H1 sheet names a plate for fluorescence only; luminescence, TRF and FP carry none. | \n\n\nBMG LABTECH CLARIOstar Plus | \nBMG prints each CLARIOstar Plus sensitivity as a limit, with plate, volume, dye and the method. | \n— | \n\n\nBMG LABTECH PHERAstar FSX | \nBMG prints each PHERAstar FSX figure as a limit with its conditions, and read times at three flash counts. | \n— | \n\n\nBMG LABTECH VANTAstar | \nBMG prints each VANTAstar sensitivity as a limit, with its conditions and the method. | \nBMG prints plate, volume, dye and the detection-limit method beside every VANTAstar figure. | \n\n\nMolecular Devices SpectraMax iD3 and iD5 | \nMD prints guaranteed and optimized figures in its guides, and the optimized ones in its brochure. | \nMD’s 2025 brochure prints the iD5e’s “optimized” sensitivities with the word removed. | \n\n\nRevvity (formerly PerkinElmer) EnVision Nexus | \nRevvity’s measured Nexus values sit in a separate note, at ten times the sheet’s read time. | \nRevvity’s Nexus sheet states no flash count, read time or well layout for any figure. | \n\n\nTecan Spark | \nTecan’s brochure numbers are factory averages, and the manual’s specification is 40 times looser. | \nTecan’s enhanced fluorescence figure is three times better per well and three times worse as a concentration. | \n\n\nThermo Scientific Varioskan LUX | \nThermo’s chart shows seven decades of fluorescein; its product page commits to six. | \nThermo’s Varioskan figures give an amount and a plate, with no volume, flash count or read time. | \n\n\n\n\nThe gaps, drawn\n\nAgilent’s H1 data sheet prints 0.25 pM. Agilent’s own instructions guarantee 10 pM.\n\nThe 2026 data sheet gives the H1’s fluorescein limit on filters as 0.25 pM and never says whether that figure is typical, average or guaranteed. Agilent’s Instructions for Use guarantee 10 pM and give 3 pM as typical. The same pattern runs through the sheet: luminescence 10 amol printed and 75 guaranteed, europium under 40 fM printed and 250 guaranteed, FP 2 mP printed and 5 guaranteed.\n\n\n\nFigure. Agilent BioTek Synergy H1 data-sheet figures against the guarantees in Agilent’s own manual and Instructions for Use. Fluorescein on filters: 0.25 pM on the 2026 data sheet, 3 pM typical and 10 pM guaranteed (40 times the sheet). ATP luminescence: 10 amol on the sheet, 30 typical, 75 guaranteed. Europium TRF: under 40 fM on the sheet, 250 fM guaranteed. FP precision: 2 mP on the sheet with no plate stated, 5 mP guaranteed in a 96-well plate.\n\nMD’s 2025 brochure prints the iD5e’s “optimized” sensitivities with the word removed.\n\nMD’s user guide gives two figures for every mode, “Guaranteed” and “Optimized.” For fluorescein in 384 wells they are 6 pM and 1 pM; for flash ATP, 50 amol and 20. The 2017 brochure printed the better figures and labeled the rows “Optimized.” The 2025 brochure prints the same figures with no label.\n\n\n\nFigure. SpectraMax iD5e sensitivity in Molecular Devices’ 2025 brochure against the guaranteed values in MD’s 2025 user guide. Fluorescein, top read, 384-well: 1 pM in the brochure, 6 pM guaranteed. Flash ATP luminescence: 20 amol in the brochure, 50 amol guaranteed. TRF europium: 30 fM in the brochure, 150 fM guaranteed. The 2017 brochure labeled the lower figures “Optimized”; the 2025 brochure prints them without a label. MD’s validation plate passes an iD at 6 pM fluorescein.\n\nThe Spark brochure describes the enhanced modules. The quote may carry the standard ones.\n\nMost Spark detection modes are sold in two grades, standard and enhanced, with different specifications. The fluorescence monochromator is the clearest case: the standard module’s bandwidth is fixed at 20 nm and the enhanced one adjusts from 5 to 50; the standard carries one dichroic and the enhanced three. In 2023 a university reviewing a Spark quote found standard modules in five places (absorbance, crosstalk aperture, bottom reading, luminescence and FP) while holding the enhanced specification sheet.\n\n\n\nFigure. Tecan Spark brochure figures against the Spark manual’s specifications. Fluorescein, standard monochromator: 0.5 pM in the brochure, under 20 pM in the manual (40 times looser). FP precision: 1.5 mP on the specification sheet, under 5 mP in the manual (3.3 times). Alpha: under 2.5 ng/mL Omnibeads in the brochure, under 12.5 ng/mL in the manual (5 times). Tecan’s brochure states that its values are factory averages and refers to the manual for specifications.\n\nAgilent prints 5 amol of ATP for the Neo2. BioTek’s installation test passes some Neo2s at 500.\n\nThe data sheet says 5 amol “typical.” BioTek’s manual specifies “≤ 50 amol/well, 10 amol typical,” at 10 seconds per well on the “standard low-noise PMT.” If the reader was built with the red-shifted tube instead, the installation test passes it at “≤ 500 amol”: ten times the specification, fifty times the manual’s typical, and a hundred times the data-sheet figure (which is for a different plate). Which tube reads luminescence is a build code, and an owner who doesn’t know is told to “please contact BioTek TAC.”\n\n\n\nFigure. Synergy Neo2 ATP luminescence detection limits in Agilent BioTek’s own documents: 5 amol typical on the 2026 data sheet (384-well low-volume plate); 10 amol typical and 50 amol specified in the manual (96-well, 10 seconds per well, low-noise PMT); 500 amol accepted by the installation test for a Neo2 built with the red-shifted PMT. 500 amol is 100 times the data-sheet figure.\n\nRevvity’s spec sheet says the Nexus detects 0.001 pM. Revvity’s own note measured 8.29 pM.\n\nSpecification sheet 947574 gives ultrasensitive luminescence as under 0.001 pM of ATP at default settings. Revvity’s technical note ran the same kit, plate and volume with bright and dim wells side by side and ten times the read time, and measured 8.29 pM: 8,290 times the sheet. Revvity’s words: “where bright samples are adjacent to dim samples, similar to realistic scenarios, there is increased crosstalk and reduced sensitivity.”\n\n\n\nFigure. Revvity EnVision Nexus ATP luminescence detection limits, specification sheet 947574 against Revvity’s own technical note (same ATPlite 1step kit, 384 shallow-well AlphaPlate, 15 µL; the note used 1 s integration and a layout with bright wells beside dim ones). Ultra-sensitive mode: under 0.001 pM on the sheet, 8.29 pM measured (8,290 times). Enhanced: under 0.025 pM on the sheet, 85.99 pM measured. Standard: under 0.25 pM on the sheet, 138.77 pM measured.\n\nQuestions to put to any vendor\n\n\nWhich figure will the installation test hold this unit to?\nWhat plate, volume, flash count and read time are behind the printed figure?\nIs the printed figure typical, optimized or guaranteed?\n\n\nWhy two close-looking figures can be far apart · All nine readers on one page\n\nAbout the sources\n\nVendor wording is quoted from the vendor’s own documents and is never edited. Figures marked calculated or estimated are worked from the vendor’s printed numbers and say so beside the figure. Field reports, field experience and user reports are accounts from individual sites; each describes one site. Counts of published papers measure what labs publish, which undercounts screening readers.\n\nSource documents linked on this page\n\n\nRevvity EnVision Nexus specification sheet 947574\n\n\nEach link goes to the publisher’s own site. Other documents named on this page are not linked because no public address on the publisher’s site is on record.",
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Short answer. A plate reader brochure and the same reader’s manual often print different numbers for the same measurement. The brochure figure may be a typical or optimized value, and the manual or installation test holds the reader to a looser one. Before comparing two readers, find out which kind of number each vendor printed, with what plate, volume and read time, and ask which figure the unit will be checked against when it is installed.",
+          "html": "<p><strong>Short answer.</strong> A plate reader brochure and the same reader’s manual often print different numbers for the same measurement. The brochure figure may be a typical or optimized value, and the manual or installation test holds the reader to a looser one. Before comparing two readers, find out which kind of number each vendor printed, with what plate, volume and read time, and ask which figure the unit will be checked against when it is installed.</p>"
+        },
+        {
+          "type": "p",
+          "text": "As of 10 December 2026. Terms used here: “plate reader” and “microplate reader” mean the same instrument. TR-FRET covers HTRF, LANCE and LanthaScreen. Alpha covers AlphaScreen, AlphaLISA and AlphaPlex. BRET covers NanoBRET. FP is fluorescence polarization. FI is fluorescence intensity.",
+          "html": "<p><em>As of 10 December 2026. Terms used here: “plate reader” and “microplate reader” mean the same instrument. TR-FRET covers HTRF, LANCE and LanthaScreen. Alpha covers AlphaScreen, AlphaLISA and AlphaPlex. BRET covers NanoBRET. FP is fluorescence polarization. FI is fluorescence intensity.</em></p>"
+        }
+      ]
+    },
+    {
+      "id": "questions-and-answers-printed-and-guaranteed-plate-reader-specifications",
+      "heading": "Questions and answers: printed and guaranteed plate reader specifications",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Questions and answers: printed and guaranteed plate reader specifications",
+          "html": "<h2 id=\"questions-and-answers-printed-and-guaranteed-plate-reader-specifications\">Questions and answers: printed and guaranteed plate reader specifications</h2>"
+        },
+        {
+          "type": "p",
+          "text": "Why do plate reader brochures and manuals give different sensitivity numbers? The brochure figure may be a typical or optimized value, measured under the vendor’s best conditions. The manual or the installation test holds the reader to a looser one, and the two can differ several-fold on the same reader.",
+          "html": "<p><strong>Why do plate reader brochures and manuals give different sensitivity numbers?</strong> The brochure figure may be a typical or optimized value, measured under the vendor’s best conditions. The manual or the installation test holds the reader to a looser one, and the two can differ several-fold on the same reader.</p>"
+        },
+        {
+          "type": "p",
+          "text": "What does “typical” mean on a plate reader data sheet? A typical figure describes what the vendor expects from the design. A delivered unit is tested against the guaranteed figure, which is usually looser, so ask which number the installation test uses.",
+          "html": "<p><strong>What does “typical” mean on a plate reader data sheet?</strong> A typical figure describes what the vendor expects from the design. A delivered unit is tested against the guaranteed figure, which is usually looser, so ask which number the installation test uses.</p>"
+        }
+      ]
+    },
+    {
+      "id": "typical-optimized-and-guaranteed-what-each-vendor-prints",
+      "heading": "Typical, optimized and guaranteed: what each vendor prints",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Typical, optimized and guaranteed: what each vendor prints",
+          "html": "<h2 id=\"typical-optimized-and-guaranteed-what-each-vendor-prints\">Typical, optimized and guaranteed: what each vendor prints</h2>"
+        },
+        {
+          "type": "table",
+          "text": "\n\n\nReader | \nHow the numbers are printed | \nUnits and conditions | \n\n\n\n\nAgilent BioTek Synergy Neo2 | \nAgilent’s Neo2 sheet prints BioTek’s “typical” values as its headline numbers. | \nBioTek specifies the Neo2’s speed and its sensitivity at different settings. | \n\n\nAgilent BioTek Synergy H1 | \nAgilent’s H1 data sheet prints best cases with no conditions; the manual’s guarantees are 2.5 to 40 times looser. | \nAgilent’s H1 sheet names a plate for fluorescence only; luminescence, TRF and FP carry none. | \n\n\nBMG LABTECH CLARIOstar Plus | \nBMG prints each CLARIOstar Plus sensitivity as a limit, with plate, volume, dye and the method. | \n— | \n\n\nBMG LABTECH PHERAstar FSX | \nBMG prints each PHERAstar FSX figure as a limit with its conditions, and read times at three flash counts. | \n— | \n\n\nBMG LABTECH VANTAstar | \nBMG prints each VANTAstar sensitivity as a limit, with its conditions and the method. | \nBMG prints plate, volume, dye and the detection-limit method beside every VANTAstar figure. | \n\n\nMolecular Devices SpectraMax iD3 and iD5 | \nMD prints guaranteed and optimized figures in its guides, and the optimized ones in its brochure. | \nMD’s 2025 brochure prints the iD5e’s “optimized” sensitivities with the word removed. | \n\n\nRevvity (formerly PerkinElmer) EnVision Nexus | \nRevvity’s measured Nexus values sit in a separate note, at ten times the sheet’s read time. | \nRevvity’s Nexus sheet states no flash count, read time or well layout for any figure. | \n\n\nTecan Spark | \nTecan’s brochure numbers are factory averages, and the manual’s specification is 40 times looser. | \nTecan’s enhanced fluorescence figure is three times better per well and three times worse as a concentration. | \n\n\nThermo Scientific Varioskan LUX | \nThermo’s chart shows seven decades of fluorescein; its product page commits to six. | \nThermo’s Varioskan figures give an amount and a plate, with no volume, flash count or read time. | \n\n\n",
+          "html": "<table>\n<thead>\n<tr>\n<th>Reader</th>\n<th>How the numbers are printed</th>\n<th>Units and conditions</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Agilent BioTek Synergy Neo2</td>\n<td>Agilent’s Neo2 sheet prints BioTek’s “typical” values as its headline numbers.</td>\n<td>BioTek specifies the Neo2’s speed and its sensitivity at different settings.</td>\n</tr>\n<tr>\n<td>Agilent BioTek Synergy H1</td>\n<td>Agilent’s H1 data sheet prints best cases with no conditions; the manual’s guarantees are 2.5 to 40 times looser.</td>\n<td>Agilent’s H1 sheet names a plate for fluorescence only; luminescence, TRF and FP carry none.</td>\n</tr>\n<tr>\n<td>BMG LABTECH CLARIOstar Plus</td>\n<td>BMG prints each CLARIOstar Plus sensitivity as a limit, with plate, volume, dye and the method.</td>\n<td>—</td>\n</tr>\n<tr>\n<td>BMG LABTECH PHERAstar FSX</td>\n<td>BMG prints each PHERAstar FSX figure as a limit with its conditions, and read times at three flash counts.</td>\n<td>—</td>\n</tr>\n<tr>\n<td>BMG LABTECH VANTAstar</td>\n<td>BMG prints each VANTAstar sensitivity as a limit, with its conditions and the method.</td>\n<td>BMG prints plate, volume, dye and the detection-limit method beside every VANTAstar figure.</td>\n</tr>\n<tr>\n<td>Molecular Devices SpectraMax iD3 and iD5</td>\n<td>MD prints guaranteed and optimized figures in its guides, and the optimized ones in its brochure.</td>\n<td>MD’s 2025 brochure prints the iD5e’s “optimized” sensitivities with the word removed.</td>\n</tr>\n<tr>\n<td>Revvity (formerly PerkinElmer) EnVision Nexus</td>\n<td>Revvity’s measured Nexus values sit in a separate note, at ten times the sheet’s read time.</td>\n<td>Revvity’s Nexus sheet states no flash count, read time or well layout for any figure.</td>\n</tr>\n<tr>\n<td>Tecan Spark</td>\n<td>Tecan’s brochure numbers are factory averages, and the manual’s specification is 40 times looser.</td>\n<td>Tecan’s enhanced fluorescence figure is three times better per well and three times worse as a concentration.</td>\n</tr>\n<tr>\n<td>Thermo Scientific Varioskan LUX</td>\n<td>Thermo’s chart shows seven decades of fluorescein; its product page commits to six.</td>\n<td>Thermo’s Varioskan figures give an amount and a plate, with no volume, flash count or read time.</td>\n</tr>\n</tbody>\n</table>"
+        }
+      ]
+    },
+    {
+      "id": "the-gaps-drawn",
+      "heading": "The gaps, drawn",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "The gaps, drawn",
+          "html": "<h2 id=\"the-gaps-drawn\">The gaps, drawn</h2>"
+        },
+        {
+          "type": "h3",
+          "text": "Agilent’s H1 data sheet prints 0.25 pM. Agilent’s own instructions guarantee 10 pM.",
+          "html": "<h3 id=\"agilents-h1-data-sheet-prints-025-pm-agilents-own-instructions-guarantee-10-pm\">Agilent’s H1 data sheet prints 0.25 pM. Agilent’s own instructions guarantee 10 pM.</h3>"
+        },
+        {
+          "type": "p",
+          "text": "The 2026 data sheet gives the H1’s fluorescein limit on filters as 0.25 pM and never says whether that figure is typical, average or guaranteed. Agilent’s Instructions for Use guarantee 10 pM and give 3 pM as typical. The same pattern runs through the sheet: luminescence 10 amol printed and 75 guaranteed, europium under 40 fM printed and 250 guaranteed, FP 2 mP printed and 5 guaranteed.",
+          "html": "<p>The 2026 data sheet gives the H1’s fluorescein limit on filters as 0.25 pM and never says whether that figure is typical, average or guaranteed. Agilent’s Instructions for Use guarantee 10 pM and give 3 pM as typical. The same pattern runs through the sheet: luminescence 10 amol printed and 75 guaranteed, europium under 40 fM printed and 250 guaranteed, FP 2 mP printed and 5 guaranteed.</p>"
+        },
+        {
+          "type": "p",
+          "text": "",
+          "html": "<p><img alt=\"Agilent BioTek Synergy H1 data-sheet figures against the guarantees in Agilent’s own manual and Instructions for Use. Fluorescein on filters: 0.25 pM on the 2026 data sheet, 3 pM typical and 10 pM guaranteed (40 times the sheet). ATP luminescence: 10 amol on the sheet, 30 typical, 75 guaranteed. Europium TRF: under 40 fM on the sheet, 250 fM guaranteed. FP precision: 2 mP on the sheet with no plate stated, 5 mP guaranteed in a 96-well plate.\" src=\"https://discoveryinpractice.com/assets/reader-comparisons/h1_spec.png\" loading=\"lazy\"></p>"
+        },
+        {
+          "type": "p",
+          "text": "Figure. Agilent BioTek Synergy H1 data-sheet figures against the guarantees in Agilent’s own manual and Instructions for Use. Fluorescein on filters: 0.25 pM on the 2026 data sheet, 3 pM typical and 10 pM guaranteed (40 times the sheet). ATP luminescence: 10 amol on the sheet, 30 typical, 75 guaranteed. Europium TRF: under 40 fM on the sheet, 250 fM guaranteed. FP precision: 2 mP on the sheet with no plate stated, 5 mP guaranteed in a 96-well plate.",
+          "html": "<p><em>Figure. Agilent BioTek Synergy H1 data-sheet figures against the guarantees in Agilent’s own manual and Instructions for Use. Fluorescein on filters: 0.25 pM on the 2026 data sheet, 3 pM typical and 10 pM guaranteed (40 times the sheet). ATP luminescence: 10 amol on the sheet, 30 typical, 75 guaranteed. Europium TRF: under 40 fM on the sheet, 250 fM guaranteed. FP precision: 2 mP on the sheet with no plate stated, 5 mP guaranteed in a 96-well plate.</em></p>"
+        },
+        {
+          "type": "h3",
+          "text": "MD’s 2025 brochure prints the iD5e’s “optimized” sensitivities with the word removed.",
+          "html": "<h3 id=\"mds-2025-brochure-prints-the-id5es-optimized-sensitivities-with-the-word-removed\">MD’s 2025 brochure prints the iD5e’s “optimized” sensitivities with the word removed.</h3>"
+        },
+        {
+          "type": "p",
+          "text": "MD’s user guide gives two figures for every mode, “Guaranteed” and “Optimized.” For fluorescein in 384 wells they are 6 pM and 1 pM; for flash ATP, 50 amol and 20. The 2017 brochure printed the better figures and labeled the rows “Optimized.” The 2025 brochure prints the same figures with no label.",
+          "html": "<p>MD’s user guide gives two figures for every mode, “Guaranteed” and “Optimized.” For fluorescein in 384 wells they are 6 pM and 1 pM; for flash ATP, 50 amol and 20. The 2017 brochure printed the better figures and labeled the rows “Optimized.” The 2025 brochure prints the same figures with no label.</p>"
+        },
+        {
+          "type": "p",
+          "text": "",
+          "html": "<p><img alt=\"SpectraMax iD5e sensitivity in Molecular Devices’ 2025 brochure against the guaranteed values in MD’s 2025 user guide. Fluorescein, top read, 384-well: 1 pM in the brochure, 6 pM guaranteed. Flash ATP luminescence: 20 amol in the brochure, 50 amol guaranteed. TRF europium: 30 fM in the brochure, 150 fM guaranteed. The 2017 brochure labeled the lower figures “Optimized”; the 2025 brochure prints them without a label. MD’s validation plate passes an iD at 6 pM fluorescein.\" src=\"https://discoveryinpractice.com/assets/reader-comparisons/id_optimized.png\" loading=\"lazy\"></p>"
+        },
+        {
+          "type": "p",
+          "text": "Figure. SpectraMax iD5e sensitivity in Molecular Devices’ 2025 brochure against the guaranteed values in MD’s 2025 user guide. Fluorescein, top read, 384-well: 1 pM in the brochure, 6 pM guaranteed. Flash ATP luminescence: 20 amol in the brochure, 50 amol guaranteed. TRF europium: 30 fM in the brochure, 150 fM guaranteed. The 2017 brochure labeled the lower figures “Optimized”; the 2025 brochure prints them without a label. MD’s validation plate passes an iD at 6 pM fluorescein.",
+          "html": "<p><em>Figure. SpectraMax iD5e sensitivity in Molecular Devices’ 2025 brochure against the guaranteed values in MD’s 2025 user guide. Fluorescein, top read, 384-well: 1 pM in the brochure, 6 pM guaranteed. Flash ATP luminescence: 20 amol in the brochure, 50 amol guaranteed. TRF europium: 30 fM in the brochure, 150 fM guaranteed. The 2017 brochure labeled the lower figures “Optimized”; the 2025 brochure prints them without a label. MD’s validation plate passes an iD at 6 pM fluorescein.</em></p>"
+        },
+        {
+          "type": "h3",
+          "text": "The Spark brochure describes the enhanced modules. The quote may carry the standard ones.",
+          "html": "<h3 id=\"the-spark-brochure-describes-the-enhanced-modules-the-quote-may-carry-the-standard-ones\">The Spark brochure describes the enhanced modules. The quote may carry the standard ones.</h3>"
+        },
+        {
+          "type": "p",
+          "text": "Most Spark detection modes are sold in two grades, standard and enhanced, with different specifications. The fluorescence monochromator is the clearest case: the standard module’s bandwidth is fixed at 20 nm and the enhanced one adjusts from 5 to 50; the standard carries one dichroic and the enhanced three. In 2023 a university reviewing a Spark quote found standard modules in five places (absorbance, crosstalk aperture, bottom reading, luminescence and FP) while holding the enhanced specification sheet.",
+          "html": "<p>Most Spark detection modes are sold in two grades, standard and enhanced, with different specifications. The fluorescence monochromator is the clearest case: the standard module’s bandwidth is fixed at 20 nm and the enhanced one adjusts from 5 to 50; the standard carries one dichroic and the enhanced three. In 2023 a university reviewing a Spark quote found standard modules in five places (absorbance, crosstalk aperture, bottom reading, luminescence and FP) while holding the enhanced specification sheet.</p>"
+        },
+        {
+          "type": "p",
+          "text": "",
+          "html": "<p><img alt=\"Tecan Spark brochure figures against the Spark manual’s specifications. Fluorescein, standard monochromator: 0.5 pM in the brochure, under 20 pM in the manual (40 times looser). FP precision: 1.5 mP on the specification sheet, under 5 mP in the manual (3.3 times). Alpha: under 2.5 ng/mL Omnibeads in the brochure, under 12.5 ng/mL in the manual (5 times). Tecan’s brochure states that its values are factory averages and refers to the manual for specifications.\" src=\"https://discoveryinpractice.com/assets/reader-comparisons/spark_quote.png\" loading=\"lazy\"></p>"
+        },
+        {
+          "type": "p",
+          "text": "Figure. Tecan Spark brochure figures against the Spark manual’s specifications. Fluorescein, standard monochromator: 0.5 pM in the brochure, under 20 pM in the manual (40 times looser). FP precision: 1.5 mP on the specification sheet, under 5 mP in the manual (3.3 times). Alpha: under 2.5 ng/mL Omnibeads in the brochure, under 12.5 ng/mL in the manual (5 times). Tecan’s brochure states that its values are factory averages and refers to the manual for specifications.",
+          "html": "<p><em>Figure. Tecan Spark brochure figures against the Spark manual’s specifications. Fluorescein, standard monochromator: 0.5 pM in the brochure, under 20 pM in the manual (40 times looser). FP precision: 1.5 mP on the specification sheet, under 5 mP in the manual (3.3 times). Alpha: under 2.5 ng/mL Omnibeads in the brochure, under 12.5 ng/mL in the manual (5 times). Tecan’s brochure states that its values are factory averages and refers to the manual for specifications.</em></p>"
+        },
+        {
+          "type": "h3",
+          "text": "Agilent prints 5 amol of ATP for the Neo2. BioTek’s installation test passes some Neo2s at 500.",
+          "html": "<h3 id=\"agilent-prints-5-amol-of-atp-for-the-neo2-bioteks-installation-test-passes-some-neo2s-at-500\">Agilent prints 5 amol of ATP for the Neo2. BioTek’s installation test passes some Neo2s at 500.</h3>"
+        },
+        {
+          "type": "p",
+          "text": "The data sheet says 5 amol “typical.” BioTek’s manual specifies “≤ 50 amol/well, 10 amol typical,” at 10 seconds per well on the “standard low-noise PMT.” If the reader was built with the red-shifted tube instead, the installation test passes it at “≤ 500 amol”: ten times the specification, fifty times the manual’s typical, and a hundred times the data-sheet figure (which is for a different plate). Which tube reads luminescence is a build code, and an owner who doesn’t know is told to “please contact BioTek TAC.”",
+          "html": "<p>The data sheet says 5 amol “typical.” BioTek’s manual specifies “≤ 50 amol/well, 10 amol typical,” at 10 seconds per well on the “standard low-noise PMT.” If the reader was built with the red-shifted tube instead, the installation test passes it at “≤ 500 amol”: ten times the specification, fifty times the manual’s typical, and a hundred times the data-sheet figure (which is for a different plate). Which tube reads luminescence is a build code, and an owner who doesn’t know is told to “please contact BioTek TAC.”</p>"
+        },
+        {
+          "type": "p",
+          "text": "",
+          "html": "<p><img alt=\"Synergy Neo2 ATP luminescence detection limits in Agilent BioTek’s own documents: 5 amol typical on the 2026 data sheet (384-well low-volume plate); 10 amol typical and 50 amol specified in the manual (96-well, 10 seconds per well, low-noise PMT); 500 amol accepted by the installation test for a Neo2 built with the red-shifted PMT. 500 amol is 100 times the data-sheet figure.\" src=\"https://discoveryinpractice.com/assets/reader-comparisons/neo2_lumi.png\" loading=\"lazy\"></p>"
+        },
+        {
+          "type": "p",
+          "text": "Figure. Synergy Neo2 ATP luminescence detection limits in Agilent BioTek’s own documents: 5 amol typical on the 2026 data sheet (384-well low-volume plate); 10 amol typical and 50 amol specified in the manual (96-well, 10 seconds per well, low-noise PMT); 500 amol accepted by the installation test for a Neo2 built with the red-shifted PMT. 500 amol is 100 times the data-sheet figure.",
+          "html": "<p><em>Figure. Synergy Neo2 ATP luminescence detection limits in Agilent BioTek’s own documents: 5 amol typical on the 2026 data sheet (384-well low-volume plate); 10 amol typical and 50 amol specified in the manual (96-well, 10 seconds per well, low-noise PMT); 500 amol accepted by the installation test for a Neo2 built with the red-shifted PMT. 500 amol is 100 times the data-sheet figure.</em></p>"
+        },
+        {
+          "type": "h3",
+          "text": "Revvity’s spec sheet says the Nexus detects 0.001 pM. Revvity’s own note measured 8.29 pM.",
+          "html": "<h3 id=\"revvitys-spec-sheet-says-the-nexus-detects-0001-pm-revvitys-own-note-measured-829-pm\">Revvity’s spec sheet says the Nexus detects 0.001 pM. Revvity’s own note measured 8.29 pM.</h3>"
+        },
+        {
+          "type": "p",
+          "text": "Specification sheet 947574 gives ultrasensitive luminescence as under 0.001 pM of ATP at default settings. Revvity’s technical note ran the same kit, plate and volume with bright and dim wells side by side and ten times the read time, and measured 8.29 pM: 8,290 times the sheet. Revvity’s words: “where bright samples are adjacent to dim samples, similar to realistic scenarios, there is increased crosstalk and reduced sensitivity.”",
+          "html": "<p>Specification sheet <a href=\"https://resources.revvity.com/pdfs/spc-new-envision-nexus-npi.pdf\">947574</a> gives ultrasensitive luminescence as under 0.001 pM of ATP at default settings. Revvity’s technical note ran the same kit, plate and volume with bright and dim wells side by side and ten times the read time, and measured 8.29 pM: 8,290 times the sheet. Revvity’s words: “where bright samples are adjacent to dim samples, similar to realistic scenarios, there is increased crosstalk and reduced sensitivity.”</p>"
+        },
+        {
+          "type": "p",
+          "text": "",
+          "html": "<p><img alt=\"Revvity EnVision Nexus ATP luminescence detection limits, specification sheet 947574 against Revvity’s own technical note (same ATPlite 1step kit, 384 shallow-well AlphaPlate, 15 µL; the note used 1 s integration and a layout with bright wells beside dim ones). Ultra-sensitive mode: under 0.001 pM on the sheet, 8.29 pM measured (8,290 times). Enhanced: under 0.025 pM on the sheet, 85.99 pM measured. Standard: under 0.25 pM on the sheet, 138.77 pM measured.\" src=\"https://discoveryinpractice.com/assets/reader-comparisons/nexus_lumispec.png\" loading=\"lazy\"></p>"
+        },
+        {
+          "type": "p",
+          "text": "Figure. Revvity EnVision Nexus ATP luminescence detection limits, specification sheet 947574 against Revvity’s own technical note (same ATPlite 1step kit, 384 shallow-well AlphaPlate, 15 µL; the note used 1 s integration and a layout with bright wells beside dim ones). Ultra-sensitive mode: under 0.001 pM on the sheet, 8.29 pM measured (8,290 times). Enhanced: under 0.025 pM on the sheet, 85.99 pM measured. Standard: under 0.25 pM on the sheet, 138.77 pM measured.",
+          "html": "<p><em>Figure. Revvity EnVision Nexus ATP luminescence detection limits, specification sheet <a href=\"https://resources.revvity.com/pdfs/spc-new-envision-nexus-npi.pdf\">947574</a> against Revvity’s own technical note (same ATPlite 1step kit, 384 shallow-well AlphaPlate, 15 µL; the note used 1 s integration and a layout with bright wells beside dim ones). Ultra-sensitive mode: under 0.001 pM on the sheet, 8.29 pM measured (8,290 times). Enhanced: under 0.025 pM on the sheet, 85.99 pM measured. Standard: under 0.25 pM on the sheet, 138.77 pM measured.</em></p>"
+        }
+      ]
+    },
+    {
+      "id": "questions-to-put-to-any-vendor",
+      "heading": "Questions to put to any vendor",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Questions to put to any vendor",
+          "html": "<h2 id=\"questions-to-put-to-any-vendor\">Questions to put to any vendor</h2>"
+        },
+        {
+          "type": "ul",
+          "text": "\nWhich figure will the installation test hold this unit to?\nWhat plate, volume, flash count and read time are behind the printed figure?\nIs the printed figure typical, optimized or guaranteed?\n",
+          "html": "<ul>\n<li>Which figure will the installation test hold this unit to?</li>\n<li>What plate, volume, flash count and read time are behind the printed figure?</li>\n<li>Is the printed figure typical, optimized or guaranteed?</li>\n</ul>"
+        },
+        {
+          "type": "p",
+          "text": "Why two close-looking figures can be far apart · All nine readers on one page",
+          "html": "<p><a href=\"https://discoveryinpractice.com/compare/plate-reader-precision-replicate-wells/\">Why two close-looking figures can be far apart</a> · <a href=\"https://discoveryinpractice.com/compare/plate-reader-comparison/\">All nine readers on one page</a></p>"
+        }
+      ]
+    },
+    {
+      "id": "about-the-sources",
+      "heading": "About the sources",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "About the sources",
+          "html": "<h2 id=\"about-the-sources\">About the sources</h2>"
+        },
+        {
+          "type": "p",
+          "text": "Vendor wording is quoted from the vendor’s own documents and is never edited. Figures marked calculated or estimated are worked from the vendor’s printed numbers and say so beside the figure. Field reports, field experience and user reports are accounts from individual sites; each describes one site. Counts of published papers measure what labs publish, which undercounts screening readers.",
+          "html": "<p>Vendor wording is quoted from the vendor’s own documents and is never edited. Figures marked calculated or estimated are worked from the vendor’s printed numbers and say so beside the figure. Field reports, field experience and user reports are accounts from individual sites; each describes one site. Counts of published papers measure what labs publish, which undercounts screening readers.</p>"
+        },
+        {
+          "type": "h3",
+          "text": "Source documents linked on this page",
+          "html": "<h3 id=\"source-documents-linked-on-this-page\">Source documents linked on this page</h3>"
+        },
+        {
+          "type": "ul",
+          "text": "\nRevvity EnVision Nexus specification sheet 947574\n",
+          "html": "<ul>\n<li><a href=\"https://resources.revvity.com/pdfs/spc-new-envision-nexus-npi.pdf\">Revvity EnVision Nexus specification sheet 947574</a></li>\n</ul>"
+        },
+        {
+          "type": "p",
+          "text": "Each link goes to the publisher’s own site. Other documents named on this page are not linked because no public address on the publisher’s site is on record.",
+          "html": "<p>Each link goes to the publisher’s own site. Other documents named on this page are not linked because no public address on the publisher’s site is on record.</p>"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "source-link-1",
+      "citation": "https://resources.revvity.com/pdfs/spc-new-envision-nexus-npi.pdf",
+      "urls": [
+        "https://resources.revvity.com/pdfs/spc-new-envision-nexus-npi.pdf"
+      ]
+    }
+  ],
+  "equations": [],
+  "tables": [
+    {
+      "caption": "Typical, optimized or guaranteed? Printed plate reader specifications and which number goes on the acceptance test",
+      "rows": [
+        [
+          "Reader",
+          "How the numbers are printed",
+          "Units and conditions"
+        ],
+        [
+          "Agilent BioTek Synergy Neo2",
+          "Agilent’s Neo2 sheet prints BioTek’s “typical” values as its headline numbers.",
+          "BioTek specifies the Neo2’s speed and its sensitivity at different settings."
+        ],
+        [
+          "Agilent BioTek Synergy H1",
+          "Agilent’s H1 data sheet prints best cases with no conditions; the manual’s guarantees are 2.5 to 40 times looser.",
+          "Agilent’s H1 sheet names a plate for fluorescence only; luminescence, TRF and FP carry none."
+        ],
+        [
+          "BMG LABTECH CLARIOstar Plus",
+          "BMG prints each CLARIOstar Plus sensitivity as a limit, with plate, volume, dye and the method.",
+          "—"
+        ],
+        [
+          "BMG LABTECH PHERAstar FSX",
+          "BMG prints each PHERAstar FSX figure as a limit with its conditions, and read times at three flash counts.",
+          "—"
+        ],
+        [
+          "BMG LABTECH VANTAstar",
+          "BMG prints each VANTAstar sensitivity as a limit, with its conditions and the method.",
+          "BMG prints plate, volume, dye and the detection-limit method beside every VANTAstar figure."
+        ],
+        [
+          "Molecular Devices SpectraMax iD3 and iD5",
+          "MD prints guaranteed and optimized figures in its guides, and the optimized ones in its brochure.",
+          "MD’s 2025 brochure prints the iD5e’s “optimized” sensitivities with the word removed."
+        ],
+        [
+          "Revvity (formerly PerkinElmer) EnVision Nexus",
+          "Revvity’s measured Nexus values sit in a separate note, at ten times the sheet’s read time.",
+          "Revvity’s Nexus sheet states no flash count, read time or well layout for any figure."
+        ],
+        [
+          "Tecan Spark",
+          "Tecan’s brochure numbers are factory averages, and the manual’s specification is 40 times looser.",
+          "Tecan’s enhanced fluorescence figure is three times better per well and three times worse as a concentration."
+        ],
+        [
+          "Thermo Scientific Varioskan LUX",
+          "Thermo’s chart shows seven decades of fluorescein; its product page commits to six.",
+          "Thermo’s Varioskan figures give an amount and a plate, with no volume, flash count or read time."
+        ]
+      ],
+      "data_kind": "source comparison and stated illustrative calculations"
+    }
+  ],
+  "display_additions": {},
+  "content_sha256": "fd4f04f4067c33e3838798271a9c8289b1b1f5f46f369cb029acf3cddc2ea6c1"
+}

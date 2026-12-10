@@ -177,7 +177,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus gives luminescence and Alpha their own low-noise detector, and fluorescence a red-sensitive one. The Neo2’s two top detectors are different kinds of tube, and the bottom has one.</strong></td>
 <td><strong>A dedicated low-noise PMT for luminescence and Alpha, and a red-sensitive PMT for fluorescence</strong>, sensitive to 900 nm. Both are in the standard configuration; the red PMT can be left out of a build that doesn’t need it. A <strong>CCD spectrometer</strong> for absorbance.</td>
 <td>Up to three PMTs (the launch Neo was sold as four). <strong>The two top detectors are different types:</strong> one extended into the red, the other lower-noise but, in 2012 field correspondence, <strong>“isn’t responsive above 700nm.”</strong> Bottom filter reads use one detector: BioTek’s own error-code table lists a single <strong>“Bottom filter optics PMT.”</strong> The cube’s barcode tells the software which detector to use (“PMT location”). BioTek’s own schematic sends the TR-FRET acceptor at 665 nm to the <strong>red-shifted</strong> tube and the donor at 620 nm to the <strong>low-noise</strong> tube. Red-shifted tubes carry <strong>about 100× the dark counts</strong> (bench data), and BioTek’s own installation test allows them <strong>ten times the luminescence detection limit: “≤ 500 amol”</strong> against <strong>“≤ 50 amol”</strong> for the low-noise tube. Which tube reads luminescence is part of the build, <strong>“#49984 = low-noise PMT; #49721 = red-shifted PMT,”</strong> and an owner who doesn’t know is told to <strong>“please contact BioTek TAC.”</strong> Alpha reads on the same detector: <strong>“functionally and optically identical to the luminescence system.”</strong> Choose two blue tubes and TR-FRET suffers; two red ones and BRET is ruined; one of each and neither is good.</td>
-<td>Agilent has more detectors; they are unlike each other. Two detectors let a reader measure both colors of a ratio at the same instant, which only helps if the two respond alike. On the Neo2 one tube is extended into the red and the other is lower-noise and doesn’t respond above 700 nm. The buyer chooses which assay suffers: with two blue tubes the 665 nm TR-FRET channel is weak, with two red tubes BRET and luminescence carry about a hundred times the dark counts, and with one of each the ratio compares unlike detectors. From below there is one detector, so nothing is read simultaneously. A red-sensitive tube is noisier in the dark, and a low-noise tube is weak in the red. One detector for every mode gives up one or the other. Two detectors let each mode have the right one.</td>
+<td>Both have two kinds of detector. The CLARIOstar Plus gives each the job it suits; the Neo2 puts the two halves of one ratio on tubes that don’t match. Two detectors let a reader measure both colors of a ratio at the same instant, which only helps if the two respond alike. On the Neo2 one tube is extended into the red and the other is lower-noise and doesn’t respond above 700 nm. The buyer chooses which assay suffers: with two blue tubes the 665 nm TR-FRET channel is weak, with two red tubes BRET and luminescence carry about a hundred times the dark counts, and with one of each the ratio compares unlike detectors. From below there is one detector, so nothing is read simultaneously. A red-sensitive tube is noisier in the dark, and a low-noise tube is weak in the red. One detector for every mode gives up one or the other. Two detectors let each mode have the right one.</td>
 <td>BMG specification page; Field experience; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), pp. 2, 37, 86, 106, 161; BioTek distributor, 2013; Field correspondence (2012); Field report; Bench data on red-extended PMTs (2015); BioTek Synergy NEO application note, Figure 1 (dual filter cubes); Presentation.</td>
 </tr>
 <tr>
@@ -185,7 +185,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>Agilent’s sheet prints 5 amol of ATP for the Neo2; BioTek’s installation test passes a red-tube Neo2 at 500.</strong></td>
 <td><strong>★ Most sensitive flash luminescence published on any reader in this series</strong> <strong>&lt;8 amol / &lt;0.4 pM ATP, flash (384sv, 20 µL).</strong> Glow: <strong>&lt;150 amol</strong> ATP in a 384-well plate (BMG evaluation data, 2018). Read through filters (240–740 nm) or the LVF monochromator (320–740 nm).</td>
 <td>Agilent’s data sheet: <strong>5 amol ATP “typical”</strong> (384-well low-volume plate; no read time, no detector named). BioTek’s manual: <strong>“≤ 50 amol/well, 10 amol typical,”</strong> 96-well, 200 µL, <strong>10 seconds per well,</strong> on the <strong>“standard low-noise PMT.”</strong> Its installation test passes a Neo2 at <strong>“≤ 500 amol”</strong> if it has the red-shifted tube. <strong>500 amol is 10× the manual’s spec, 50× the manual’s typical, and 100× the data-sheet headline</strong> (a different plate; calculated). Read through the cube’s <strong>“empty filter position,”</strong> with <strong>no aperture between the plate and the optics.</strong></td>
-<td>The CLARIOstar Plus prints a limit; Agilent prints a typical. Which detector reads luminescence on a Neo2 depends on the build. With the red-shifted tube, the one TR-FRET and far-red work want, BioTek’s own test accepts a limit of 500 amol: ten times the manual’s specification, fifty times its typical and a hundred times the data-sheet figure, which is for a different plate. An owner who doesn’t know which tube is fitted is told to contact BioTek. The manual’s figure is a 10-second read per well.</td>
+<td>The CLARIOstar Plus prints a limit, under 8 amol in flash. Agilent prints 5 amol as a typical figure and passes a red-tube Neo2 at 500. Which detector reads luminescence on a Neo2 depends on the build. With the red-shifted tube, the one TR-FRET and far-red work want, BioTek’s own test accepts a limit of 500 amol: ten times the manual’s specification, fifty times its typical and a hundred times the data-sheet figure, which is for a different plate. An owner who doesn’t know which tube is fitted is told to contact BioTek. The manual’s figure is a 10-second read per well.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; BMG evaluation data (2018); Agilent Neo2 data sheet 5994-3578EN (2026); BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), pp. 2, 86, 156; Field report.</td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus reads the whole absorbance spectrum from every flash, in under a second a well. On the Neo2 a reference wavelength is a second read of the plate, and a full spectrum takes about a minute a well.</strong></td>
 <td><strong>★ Fastest full-spectrum absorbance published on any reader in this series</strong> <strong>CCD spectrometer, 220–1000 nm</strong>: it captures every wavelength at once. <strong>Full spectrum in &lt;1 s per well</strong>, or eight wavelengths from one flash. Wavelength precision ≤0.5 nm. 0–4 OD at 0.001 OD resolution. Spectral resolution is selectable: 1, 2, 5 or 10 nm.</td>
 <td>Monochromator, 230–999 nm in 1 nm steps; a field report gives <strong>4 nm</strong> resolution. An ELISA with a reference wavelength is <strong>read twice.</strong> BioTek’s own fix for bubbles in 384-well plates is a dual-wavelength read. Full spectrum: <strong>~60 s per well</strong> (estimate). Field timing on the original Neo: <strong>6 s for one wavelength across a 96-well plate</strong>, so a full 96-well spectrum at 10 nm steps (78 wavelengths) takes <strong>about 8 minutes</strong> (calculated), and 1 nm steps across 230–999 nm take over an hour (770 wavelengths, calculated).</td>
-<td>The CLARIOstar Plus wins. An ELISA read at 450 nm with a 570 nm reference is two passes on the Neo2, so the two wavelengths are measured at different moments, and BioTek’s own remedy for bubbles in 384-well plates is that same double read. A spectrometer captures 220 to 1000 nm at once, so each point of a kinetic can be a full spectrum. A compound that absorbs near the assay wavelength, or a precipitate lifting the baseline, is already in the file. A reference wavelength comes from the same flash as the measurement, so a bubble or a shifting meniscus hits both at the same instant and cancels.</td>
+<td>The CLARIOstar Plus wins. A spectrum takes under a second a well and the reference wavelength comes from the same flash; on the Neo2 each is a slower, second pass. An ELISA read at 450 nm with a 570 nm reference is two passes on the Neo2, so the two wavelengths are measured at different moments, and BioTek’s own remedy for bubbles in 384-well plates is that same double read. A spectrometer captures 220 to 1000 nm at once, so each point of a kinetic can be a full spectrum. A compound that absorbs near the assay wavelength, or a precipitate lifting the baseline, is already in the file. A reference wavelength comes from the same flash as the measurement, so a bubble or a shifting meniscus hits both at the same instant and cancels.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), pp. 2, 52; Field reports; Field experience.</td>
 </tr>
 <tr>
@@ -201,7 +201,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>BMG prints the CLARIOstar Plus’s monochromator at under 0.35 pM of fluorescein, within about 2.3 times its own filters. Agilent prints the Neo2’s filters at 0.2 pM of fluorescein and its monochromator at 2 pM.</strong></td>
 <td><strong>★ Most sensitive monochromator published on any reader in this series</strong> Monochromator: <strong>&lt;7 amol / &lt;0.35 pM</strong> fluorescein (384sv, 20 µL). Filters: <strong>&lt;3 amol / &lt;0.15 pM</strong>, same plate and volume. BMG prints plate, volume and dye beside each figure.</td>
 <td>Agilent’s data sheet, filters: <strong>0.2 pM fluorescein (4 amol/well, 20 µL, 384-well low-volume)</strong>; 1536-well, <strong>1 pM (10 amol/well, 10 µL).</strong> Monochromator: <strong>2 pM (40 amol/well), ten times less sensitive, in Agilent’s own figures.</strong> BioTek’s 2012 newsletter: <strong>“Filters are more optically efficient and will give you the best performance.”</strong></td>
-<td>A monochromator this close to the same reader’s filters is a working path as well as a flexible one: the user doesn’t fall back to filters for a dim sample. BMG prints the plate, the volume and the dye beside the figure.</td>
+<td>Agilent’s own sheet puts the monochromator ten times behind the filters, so sensitive work runs on cubes and the flexible path is the weak one. A monochromator this close to the same reader’s filters is a working path as well as a flexible one: the user doesn’t fall back to filters for a dim sample. BMG prints the plate, the volume and the dye beside the figure.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Agilent Neo2 data sheet 5994-3578EN (2026); BioTek TekTalk newsletter (Summer 2012).</td>
 </tr>
 <tr>
@@ -209,7 +209,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus’s tunable dichroic also works from below. From the bottom the Neo2 has a fixed focus, its own set of cubes and one detector.</strong></td>
 <td>Monochromator: <strong>&lt;150 amol / &lt;3.0 pM</strong> fluorescein (384g, 50 µL). Filters: &lt;50 amol / &lt;1.0 pM, same plate and volume.</td>
 <td>Agilent: <strong>1 pM</strong> fluorescein from the bottom with filters, <strong>2.5 pM</strong> with the monochromator (100 µL, 384-well). <strong>Fixed bottom focus.</strong> Bottom reads need <strong>their own cubes; the top cube won’t do.</strong> One bottom detector, by BioTek’s own error-code table. BioTek’s 2012 guide: bottom sensitivity <strong>“not demonstrated.”</strong></td>
-<td>A lidded plate or a layer of adherent cells is read from below through the same matched mirror the top read uses.</td>
+<td>Reading from below means a second set of cubes, a focus that can’t be adjusted and one detector. A lidded plate or a layer of adherent cells is read from below through the same matched mirror the top read uses.</td>
 <td>BMG CLARIOstar Plus brochure; Agilent Neo2 data sheet 5994-3578EN (2026); BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), p. 161; field reports; BioTek Synergy Neo Application Guide (2012).</td>
 </tr>
 <tr>
@@ -217,7 +217,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus sets bandwidth from 8 to 100 nm on each side, with no slit. The Neo2’s monochromator bandwidth adjusts from 3 to 50 nm.</strong></td>
 <td><strong>★ Widest bandwidth published on any reader in this series</strong> <strong>8–100 nm, continuously, in 1 nm steps</strong>, set separately for excitation and emission. There is no slit: each monochromator is two linear variable filters (filters whose color changes along their length), and the bandwidth is the overlap between them. A wide band lets more light through from a dim dye; a narrow one separates close colors.</td>
 <td><strong>3–50 nm, “wavelength dependent,”</strong> in 1 nm steps (BioTek manual, 2016). Agilent’s 2026 data sheet: <strong>“Variable, from 3 to 50 nm in 1 nm increments.”</strong></td>
-<td>The CLARIOstar Plus wins: wider, with no slit. Fifty nanometers is the ceiling. Fluorescent proteins and luciferases emit across 60 to 100 nm, so the widest setting still leaves part of the emission uncollected (inferred). Each CLARIOstar Plus monochromator is a pair of filters whose pass color changes along their length; they slide past each other and the bandwidth is their overlap. Opening the band to 100 nm collects more light from a dim dye or a broad luciferase, narrowing it separates close colors, and no slit is involved in either.</td>
+<td>The CLARIOstar Plus wins: 8 to 100 nm with no slit, against 3 to 50 nm on a monochromator Agilent itself rates ten times behind its filters. Fifty nanometers is the ceiling. Fluorescent proteins and luciferases emit across 60 to 100 nm, so the widest setting still leaves part of the emission uncollected (inferred). Each CLARIOstar Plus monochromator is a pair of filters whose pass color changes along their length; they slide past each other and the bandwidth is their overlap. Opening the band to 100 nm collects more light from a dim dye or a broad luciferase, narrowing it separates close colors, and no slit is involved in either.</td>
 <td>BMG CLARIOstar Plus brochure; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), p. 154; Agilent Neo2 data sheet 5994-3578EN (2026).</td>
 </tr>
 <tr>
@@ -225,7 +225,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The Neo2’s 1 mP headline is BioTek’s “typical”; the installation test passes at 5.</strong></td>
 <td><strong>★ Best FP precision published on any reader in this series</strong> <strong>&lt;0.5 mP SD at 1 nM fluorescein (384sv, 20 µL)</strong>; a smaller mP number is tighter precision. The polarizers switch instantly between the two planes. FP-UV option to 240 nm, for FP with UV dyes.</td>
 <td>Data sheet: <strong>1 mP</strong> at 1 nM fluorescein, <strong>no plate format</strong> (the only spec without one). BioTek’s manual: <strong>“&lt; 5 mP standard deviation at 1 nM Sodium Fluorescein (1 mP typical),”</strong> listed for the two-detector top only, and the installation test passes at <strong>“&lt; 5.”</strong> <strong>The headline is the typical; a unit can ship at five times it.</strong> On Single Filter Top builds the two polarization planes are read one after the other.</td>
-<td>The CLARIOstar Plus wins.</td>
+<td>The CLARIOstar Plus wins. The 1 mP on the sheet is a typical value. A unit that reads 4.9 mP passes its installation test: 25 wells to one.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Agilent Neo2 data sheet 5994-3578EN (2026); BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), pp. 39, 87, 102, 155.</td>
 </tr>
 <tr>
@@ -257,7 +257,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus covers eight decades of luminescence in one read. BioTek’s own tips say extended range is “simply not possible” in flash assays on the Neo2.</strong></td>
 <td><strong>8 decades in a single measurement</strong> (a hundred-million-fold spread of signal) with Enhanced Dynamic Range (EDR), so bright and dim wells read on one plate without a second read at another gain.</td>
 <td>Agilent: <strong>“&gt; 6 decades.”</strong> With flash assays, extended range is <strong>“simply not possible,”</strong> in BioTek’s own tips.</td>
-<td></td>
+<td>Flash assays, where the range matters most, are the ones BioTek’s tips rule out of extended range.</td>
 <td>BMG CLARIOstar Plus brochure; Agilent Neo2 data sheet 5994-3578EN (2026); BioTek luminescence tips PDF as quoted in a field report.</td>
 </tr>
 <tr>
@@ -265,7 +265,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The Neo2 has no cooling, and in Alpha mode its range is 3 °C above the room up to 30 °C.</strong></td>
 <td><strong>Not offered.</strong> The lowest incubation setting is ambient +3 °C.</td>
 <td><strong>No cooling.</strong> Floor is ambient +4 °C, ambient +3 °C in Alpha mode, where the ceiling is <strong>30 °C.</strong></td>
-<td></td>
+<td>Nothing cools. In Alpha mode the plate sits at least 3 °C above the room, and the range stops at 30 °C.</td>
 <td>BMG specification page; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), p. 2.</td>
 </tr>
 <tr>
@@ -273,7 +273,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus shakes the plate where it reads it. The Neo2 shakes in three patterns at six speeds.</strong></td>
 <td>Linear, orbital and double orbital, <strong>100–700 rpm.</strong> The orbit scales with speed, and the user sets the time. Shaking happens at the read position. A long-term shaking option serves growth curves and aggregation work. BMG certified CLARIOstar Plus readers after <strong>180 days of continuous shaking</strong>.</td>
 <td>Linear, orbital and double orbital. <strong>1–6 mm</strong>, six speeds each.</td>
-<td></td>
+<td>Shaking is well covered.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; BMG long-term shaking certificate (2019); BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), pp. 46–48.</td>
 </tr>
 <tr>
@@ -281,7 +281,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus regulates O₂ and CO₂ from 0.1 to 20% in the chamber where the plate is read. The Neo2 has no gas control inside the reader; Agilent sells it as an external add-on.</strong></td>
 <td><strong>ACU (Atmospheric Control Unit): O₂ and CO₂, 0.1–20%</strong>, regulated in the chamber where the plate sits under the optics, so cells stay at their gas setpoint while they are read.</td>
 <td><strong>Not offered</strong> inside the reader in any Neo2 document reviewed. Agilent sells gas control as an external add-on; nothing inside the reader.</td>
-<td></td>
+<td>Hypoxia and CO₂ work means a second box beside the reader.</td>
 <td>BMG specification page; Neo2 manual (sections read).</td>
 </tr>
 <tr>
@@ -310,7 +310,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus’s dichroic tunes with the monochromator, at every wavelength from 340 to 740 nm. The Neo2’s monochromator is ten times less sensitive than its own filters, in Agilent’s data sheet, and no mirror in the reader tunes.</strong></td>
 <td><strong>Linear Variable Dichroic, 340–740 nm</strong> (340–760 nm with the red-shifted PMT). A dichroic mirror sends excitation light down to the plate and lets the emitted light back up to the detector. This one changes color along its length, and the reader slides it to match whatever wavelength the user sets: it moves with the wavelength, on every read, with nothing to buy or fit. Patented by BMG.</td>
 <td><strong>The monochromator runs on its own light path and is ten times less sensitive than the filters</strong> in Agilent’s own data sheet (40 against 4 amol/well). The filter path uses fixed mirrors inside removable filter cubes, one set of optics per assay. No tunable dichroic (the mirror that splits excitation light from emission light) anywhere in the reader. BioTek’s manual says the same about TRF: <strong>“The filter-based fluorescence system is more sensitive for TRF and is the better choice.”</strong> In Agilent’s own Neo2 application note the monochromator settings keep about 23 nm between the edges of the excitation and emission bands; with the bands 8 nm apart at fluorescein’s peaks the detection limit is about 100 times worse (estimated from the note’s tables).</td>
-<td>The CLARIOstar Plus wins. The Neo2 is two light paths in one case: a monochromator for flexibility and filters for sensitivity. Agilent’s own sheet puts ten-fold between them, and BioTek’s manual tells TRF users which to choose. So the assays that need sensitivity go to filter cubes, each cube carries its own fixed mirror, and a new assay means a new cube. On the CLARIOstar Plus the mirror is a strip whose color changes along its length, and the reader slides it to the wavelength the user sets. Every dye gets a matched mirror, including the next one the lab adopts, with nothing bought, fitted, stored or logged.</td>
+<td>The CLARIOstar Plus wins. Its mirror tunes with the monochromator and the path stays close to its filters; the Neo2’s monochromator is ten times behind its own filters and nothing tunes. The Neo2 is two light paths in one case: a monochromator for flexibility and filters for sensitivity. Agilent’s own sheet puts ten-fold between them, and BioTek’s manual tells TRF users which to choose. So the assays that need sensitivity go to filter cubes, each cube carries its own fixed mirror, and a new assay means a new cube. On the CLARIOstar Plus the mirror is a strip whose color changes along its length, and the reader slides it to the wavelength the user sets. Every dye gets a matched mirror, including the next one the lab adopts, with nothing bought, fitted, stored or logged.</td>
 <td>BMG CLARIOstar Plus brochure (2019) and specification page (Sept 2026); BioTek Filter, Mirror and LED List Rev. 06/19/13 (original Neo; the Neo2 inherits the cubes), p. 8; Agilent Neo2 data sheet 5994-3578EN (2026). BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), p. 53; Agilent application note <a href="https://www.agilent.com/cs/library/applications/utility-of-variable-bandwidth-monochromators-5994-3360EN-agilent.pdf">5994-3360EN</a>.</td>
 </tr>
 <tr>
@@ -318,7 +318,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>On the CLARIOstar Plus a new dye is a name picked in software. On the Neo2 a new dye means a new filter cube, or the monochromator at a tenth of the sensitivity.</strong></td>
 <td><strong>A new dye color is a new number in the software.</strong> The user types the excitation and emission wavelengths in 1 nm steps, or picks the dye by name in the Fluorophore Toolbox, and both LVF monochromators and the Linear Variable Dichroic move to match. No part to buy, no mirror to fit. Across 340–740 nm (340–760 nm with the red-shifted PMT) the dichroic is matched to the dye at every setting, and the bandwidth can be set anywhere from 8 to 100 nm: wide for more light from a dim dye, narrow to separate close colors. For filter reads, filters and their dichroics sit in slides the software identifies.</td>
 <td><strong>A new dye color means a new filter cube</strong>, or a move to the monochromator, ten times less sensitive than the filters in Agilent’s own data sheet (40 against 4 amol/well). Custom filters carry a <strong>“typical lead time of 6 weeks,”</strong> in bold, in both the 2009 and 2013 BioTek catalogs. Every custom cube reads as <strong>ID 255</strong>, so the software can’t tell one from another: <strong>“It is the user’s responsibility to ensure that the correct custom filter cube is installed.”</strong></td>
-<td>The CLARIOstar Plus wins. Buying the cube is the simple part. Custom filters have carried a six-week lead time in BioTek’s catalogs, and every custom cube reports the same ID to the software, 255, so Gen5 can’t tell which one is fitted. The manual leaves that check to the user. On the CLARIOstar Plus the user picks the dye or types the wavelengths, and both monochromators and the mirror move to match. A four-dye assay is four settings in one protocol.</td>
+<td>The CLARIOstar Plus wins. A new dye is a software choice; on the Neo2 it is a cube to order or a tenfold loss of sensitivity. Buying the cube is the simple part. Custom filters have carried a six-week lead time in BioTek’s catalogs, and every custom cube reports the same ID to the software, 255, so Gen5 can’t tell which one is fitted. The manual leaves that check to the user. On the CLARIOstar Plus the user picks the dye or types the wavelengths, and both monochromators and the mirror move to match. A four-dye assay is four settings in one protocol.</td>
 <td>BMG CLARIOstar Plus brochure (2019) and specification page (Sept 2026); BioTek filter catalogs (2009, 2013); BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), pp. 36, 39; Agilent Neo2 data sheet 5994-3578EN (2026).</td>
 </tr>
 <tr>
@@ -326,7 +326,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus sets the gain for each well as it reads, with nothing for the user to choose. On the Neo2 the standard range tops out at 99,999 counts, and the gain is set from the brightest well before the run.</strong></td>
 <td><strong>Enhanced Dynamic Range (EDR):</strong> before each measurement, a test flash reads the well and the reader picks one of several factory-calibrated gains, inside the delay the read already has. The user never sets a gain, and no time is added. <strong>“8 decades in a single measurement,”</strong> in fluorescence and luminescence, through filters or the monochromator. Works in kinetics, with injectors and with a stacker.</td>
 <td>“Auto-ranging” runs a gain check on every well, which <strong>adds minutes per plate</strong>; ceiling <strong>10 million counts.</strong> BioTek support recommends manual gain <strong>“for kinetic tests, rapid reads or for tests that require high sensitivity.”</strong> For flash luminescence, BioTek’s tips say extended range is <strong>“simply not possible.”</strong> The 2026 Neo2 protocol sets <strong>“Gain to 100”</strong> by hand for its kinetic read. BioTek’s own error table puts the ceiling of the standard range at 99,999: <strong>“Detector saturated (too much light). Relative Fluorescing Units (RFU) reached (99999).”</strong> Every fluorescence qualification protocol in the manual runs <strong>“Dynamic Range: Standard”</strong> with the gain scaled to the brightest well. BioTek’s 2007 Gen5 guide says what the extended range is for: to <strong>“reduce the risk of over-ranging in kinetic mode (when the signal grows over time).”</strong> A kit maker’s validated 2025 recipes for the Neo2 still run <strong>“Standard (0 to 99,999)”</strong> and add: <strong>“we recommend readjusting the gain if overflow wells are observed.”</strong></td>
-<td>The CLARIOstar Plus wins. The gain on a Neo2 is scaled to the brightest well as the plate stands at the start. A kinetic that grows past that well overflows, and BioTek’s own guide says the extended range exists to reduce that risk. Extended range has limits of its own: BioTek support recommends manual gain for kinetics and rapid reads, and BioTek’s tips call extended range in flash luminescence “simply not possible.” So someone picks a gain, by hand in a 2026 published protocol, and the plate is read again when wells overflow. On the CLARIOstar Plus a test flash reads each well and the reader picks a factory-calibrated gain for it inside the pause the read already takes. Bright and dim wells land on one scale at every timepoint of a kinetic, and one run compares with the next because nobody chose a gain.</td>
+<td>The CLARIOstar Plus wins. It sets the gain per well inside the read; the Neo2’s range stops at 99,999 with the gain taken from the brightest well. The gain on a Neo2 is scaled to the brightest well as the plate stands at the start. A kinetic that grows past that well overflows, and BioTek’s own guide says the extended range exists to reduce that risk. Extended range has limits of its own: BioTek support recommends manual gain for kinetics and rapid reads, and BioTek’s tips call extended range in flash luminescence “simply not possible.” So someone picks a gain, by hand in a 2026 published protocol, and the plate is read again when wells overflow. On the CLARIOstar Plus a test flash reads each well and the reader picks a factory-calibrated gain for it inside the pause the read already takes. Bright and dim wells land on one scale at every timepoint of a kinetic, and one run compares with the next because nobody chose a gain.</td>
 <td>BMG CLARIOstar Plus brochure; Neo2 tech support and BioTek luminescence tips PDF, as quoted in a field report; Field reports (2021); STAR Protocols (2026), Neo2 mitochondrial-respiration protocol, Emory University; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), pp. 89, 161; BioTek Gen5 User’s Guide Rev C (2007), p. 165; BellBrook Labs Transcreener validation notes for Agilent BioTek readers (2025).</td>
 </tr>
 <tr>
@@ -334,7 +334,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus has the only kind of monochromator in this series that works for luminescence assays, so BRET needs no filters. The Neo2 can read BRET in one pass, and BioTek advises its users not to; the alternatives are a longer read or two passes.</strong></td>
 <td><strong>BRET and dual-color luminescence without filters</strong>, read through the LVF monochromator at bandwidths up to 100 nm, with the wavelength set in 1 nm steps across 320–740 nm. A new luciferase pair is a software setting. Custom luminescence filters are also accepted. Promega dual-luciferase certified.</td>
 <td><strong>Reading donor and acceptor at once puts them on two different kinds of detector</strong>, one extended into the red and one lower-noise. A field report: <strong>“the red-PMT performs poorly”</strong> for dual-emission BRET. <strong>No simultaneous BRET from the bottom</strong> (field note on NanoBRET, 2018: “Can’t do it from the bottom”). The two-color cube is special order: <strong>“please contact BioTek.”</strong> Promega’s NanoBRET instrument lists (2016, 2025) name no BioTek or Agilent reader. Scope: BioTek’s 2013 app note did read two luciferase colors at once on the original Neo, top only. <strong>One-pass BRET is fast and poor on the Neo2:</strong> one color lands on the red-extended tube, which is noisy and insensitive, and BioTek advises its users against that read (field experience). The two ways around it each give something up. A longer read gives up the speed. Reading each color in turn on the low-noise tube takes <strong>two passes</strong> and leaves the second detector unused.</td>
-<td>The second detector is the reason to buy a Neo2 for ratio assays, and BRET is where it helps least. One pass puts a color on the red-extended tube, which is noisy and insensitive, and BioTek advises its users against that read. Reading longer recovers some of the signal and gives up the speed. Two passes on the low-noise tube give the better data, and then the second detector was bought for nothing. Cell assays are usually read from below, and the Neo2 reads luminescence only from the top. The two-color cube is a special order. A lab buying for BRET does better with a reader built to read it well. Luciferase light is dim and its peak is 60 to 100 nm wide. A grating monochromator passes 12 to 25 nm on most builds in this series and 50 nm at the most, so it can trace a luminescence spectrum and loses too much light to run the assay. At 100 nm the CLARIOstar Plus’s monochromator takes in most of a luciferase peak, which is why a BRET pair or a multi-color luciferase assay is set up on it by wavelength, with no filter pair to buy for each new luciferase.</td>
+<td>The CLARIOstar Plus wins for BRET that has to be good. Colors are set by wavelength on the low-noise detector; BioTek advises Neo2 users against the one-pass read its second detector exists for. The second detector is the reason to buy a Neo2 for ratio assays, and BRET is where it helps least. One pass puts a color on the red-extended tube, which is noisy and insensitive, and BioTek advises its users against that read. Reading longer recovers some of the signal and gives up the speed. Two passes on the low-noise tube give the better data, and then the second detector was bought for nothing. Cell assays are usually read from below, and the Neo2 reads luminescence only from the top. The two-color cube is a special order. A lab buying for BRET does better with a reader built to read it well. Luciferase light is dim and its peak is 60 to 100 nm wide. A grating monochromator passes 12 to 25 nm on most builds in this series and 50 nm at the most, so it can trace a luminescence spectrum and loses too much light to run the assay. At 100 nm the CLARIOstar Plus’s monochromator takes in most of a luciferase peak, which is why a BRET pair or a multi-color luciferase assay is set up on it by wavelength, with no filter pair to buy for each new luciferase.</td>
 <td>BMG CLARIOstar Plus brochure; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), p. 39; Field report; Field notes (2018); Promega <a href="https://www.promega.com/-/media/files/resources/protocols/technical-manuals/101/nanobret-target-engagement-intracellular-hdac-assay-protocol.pdf">TM483</a> (2016), <a href="https://www.promega.com/-/media/files/resources/protocols/technical-manuals/500/nanobret-target-engagement-intracellular-kinase-assay-adherent-format-protocol.pdf?la=en">TM598</a> (2025); Thermo/Pierce–BioTek AN101613 (2013); Field experience.</td>
 </tr>
 <tr>
@@ -342,7 +342,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus routes light through free air, with no light guides. The Neo2’s monochromator reads through light guides and is ten times less sensitive than its filters, by Agilent’s data sheet.</strong></td>
 <td><strong>No light guides.</strong> The linear variable dichroic blocks the excitation light and routes the emission to the detector through free air (field experience).</td>
 <td>The monochromator path reads through <strong>light guides</strong> (field experience). Agilent’s own data sheet puts the monochromator ten times behind the filters (40 against 4 amol per well), and BioTek’s manual calls the filters <strong>“the better choice”</strong> for TRF.</td>
-<td>Every fiber and half-silvered mirror in a light path takes a share of the light. A free-air path with a mirror matched to the dye is why this monochromator stays close to its own filters.</td>
+<td>The CLARIOstar Plus sends light through free air. The Neo2’s monochromator path runs through light guides, the path Agilent rates ten times behind its filters. The flexible path is the lossy one: through light guides, and ten times behind the filters on Agilent’s own sheet. Every fiber and half-silvered mirror in a light path takes a share of the light. A free-air path with a mirror matched to the dye is why this monochromator stays close to its own filters.</td>
 <td>BMG CLARIOstar Plus brochure; field experience; Field experience; Agilent Neo2 data sheet 5994-3578EN (2026); BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016).</td>
 </tr>
 <tr>
@@ -350,7 +350,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus heats the plate at the position where it reads it. The Neo2 heats at the read position, to 65 °C.</strong></td>
 <td>Heated at the read position, <strong>ambient +3 °C to 45 °C, or to 65 °C</strong> with the option, so the plate is read at the temperature it was held at. BMG’s measured plate gradient at 37 °C: <strong>0.38 °C across an INHECO plate</strong> after three hours. BMG publishes ±0.5 °C accuracy and uniformity at that setpoint.</td>
 <td>Four-zone heating <strong>at the read position</strong>, ambient +4 to <strong>65 °C.</strong> In Alpha mode: <strong>ambient +3 to 30 °C.</strong></td>
-<td>On the CLARIOstar Plus a kinetic read every 20 seconds is at the set temperature for the whole run, because the plate never leaves the heated position. Shaking between reads happens there too.</td>
+<td>Both heat the plate where they read it, which keeps a frequently read plate at temperature. Heating at the read position is a point in the Neo2’s favor: a plate read often stays at temperature. On the CLARIOstar Plus a kinetic read every 20 seconds is at the set temperature for the whole run, because the plate never leaves the heated position. Shaking between reads happens there too.</td>
 <td>BMG specification page; BMG evaluation data (2015); BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), p. 2.</td>
 </tr>
 <tr>
@@ -358,7 +358,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus applies a crosstalk aperture automatically. The Neo2 has no crosstalk aperture over the well; “high sensitivity” and “low cross talk” are separate cubes for the same assay.</strong></td>
 <td>Crosstalk figure: <strong>not published</strong> in the brochure or on the spec page. A crosstalk aperture is applied automatically (field experience).</td>
 <td><strong>No crosstalk aperture between the plate and the optics</strong> (the mask that stops light from neighboring wells). The aperture sits <strong>inside the cube, after the collecting lens</strong>, where light from the neighbors has already been gathered (inferred). Crosstalk is bought as cube variants, <strong>“high sensitivity” and “low cross talk”</strong> versions of the same assay. Field experience judges it insufficient for 1536 and sub-10 µL 384. An AstraZeneca SLAS poster, as cited in a field report, showed low-signal error bars <strong>“significantly higher on the Neo2.”</strong> The “low cross talk” cube gives up much of the signal. <strong>Three BRET assays (BRET1, BRET2, NanoBRET) can mean six cubes</strong>, one of each kind per assay. BioTek’s own luminescence crosstalk spec: <strong>“&lt; 0.1% in 96-well plate; &lt; 0.25% in low-volume 384-well plate,”</strong> and none for 1536.</td>
-<td>On the Neo2 the choice between sensitivity and clean neighbors is made by swapping cubes. Three BRET assays can mean six cubes, and the low-crosstalk version gives up much of the signal. Field experience judges the result insufficient for 1536-well and small-volume 384-well plates, and BioTek prints no luminescence crosstalk figure for 1536.</td>
+<td>The CLARIOstar Plus applies an aperture automatically. On the Neo2, low crosstalk is a different cube from high sensitivity, so the user picks one. On the Neo2 the choice between sensitivity and clean neighbors is made by swapping cubes. Three BRET assays can mean six cubes, and the low-crosstalk version gives up much of the signal. Field experience judges the result insufficient for 1536-well and small-volume 384-well plates, and BioTek prints no luminescence crosstalk figure for 1536.</td>
 <td>BMG CLARIOstar Plus brochure; Field experience; Field report; Field report citing an AstraZeneca SLAS poster; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), p. 156.</td>
 </tr>
 <tr>
@@ -366,7 +366,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus autofocuses to 0.1 mm, top and bottom, up to 1536 wells. A Neo2 cube that reads from the top doesn’t read from the bottom.</strong></td>
 <td>Top or bottom reading is picked in software. <strong>Autofocus to 0.1 mm</strong>, top and bottom, up to 1536 wells: the reader finds the best read height for each plate. Bottom reading is a module.</td>
 <td>Switching is done by hand. <strong>The cube that reads from the top does not read from the bottom:</strong> separate parts, bought twice. The reader holds <strong>one bottom cube at a time.</strong> <strong>Fixed bottom focus.</strong> <strong>Luminescence reads from the top only</strong>, in BioTek’s words <strong>“from the top of 6- to 384-well plates,”</strong> so no BRET, GeneBLAzer or any other two-color read from the bottom, where most cell assays want to be read.</td>
-<td>The CLARIOstar Plus wins. Trying an assay from below on a Neo2 starts with a purchase. The bottom takes its own cubes, one at a time, at a fixed focus, so a lab that owns the top GFP cube buys a second to read the same dye through the plate bottom. Luminescence can’t be read from below at all, which rules out BRET and every other two-color luminescence assay in the position most cell assays are read from.</td>
+<td>The CLARIOstar Plus wins. The same optics read from above and below with autofocus; a Neo2 needs a second set of cubes for the bottom and can’t focus there. Trying an assay from below on a Neo2 starts with a purchase. The bottom takes its own cubes, one at a time, at a fixed focus, so a lab that owns the top GFP cube buys a second to read the same dye through the plate bottom. Luminescence can’t be read from below at all, which rules out BRET and every other two-color luminescence assay in the position most cell assays are read from.</td>
 <td>BMG CLARIOstar Plus brochure; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), p. 156; Field reports; Field experience.</td>
 </tr>
 <tr>
@@ -382,7 +382,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus identifies its filter slides, and its monochromators need nothing fitted. Every custom Neo2 cube reports the same ID, so the software can’t confirm the right one is in.</strong></td>
 <td>Filters and their dichroics load in slides <strong>the software identifies.</strong> The monochromators and the dichroic need nothing fitted.</td>
 <td>Standard cubes are identified, and Gen5 prompts for a cube change at runtime. <strong>Every custom cube reports the same ID, 255</strong>: <strong>“It is the user’s responsibility to ensure that the correct custom filter cube is installed.”</strong></td>
-<td></td>
+<td>The software can tell standard cubes apart. Custom cubes all answer with the same ID, so the check falls to the user.</td>
 <td>BMG CLARIOstar Plus brochure; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), pp. 36–39.</td>
 </tr>
 <tr>
@@ -406,7 +406,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>Most CLARIOstar Plus options can be added after purchase. A Neo2’s single-color or two-color top is fixed at purchase, and the laser comes only with the two-color top.</strong></td>
 <td>Alpha, Ultra HTRF/TRF, LVis, stacker and barcode can be bought with the reader <strong>or added later</strong>, one grade each. Bottom reading and luminescence are modules.</td>
 <td>Whether the top reads one emission color at a time or two (<strong>Single or Dual Filter Top</strong>) is <strong>fixed at purchase;</strong> no part number has both. The TRF laser comes only with the dual top, so a Single Filter Top reader never gets it. The manual still sells it as <strong>“upgrade later.”</strong></td>
-<td></td>
+<td>The order form decides: a single-color top never gets the laser or two-color reads, whatever the manual says about upgrading later.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), p. 32; Agilent Synergy Neo2 configuration table, 19 part numbers (edition unidentified).</td>
 </tr>
 <tr>
@@ -414,7 +414,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus’s monochromators have no grating and no slit. BioTek’s manual calls the Neo2’s filters “the better choice” over its monochromator for TRF.</strong></td>
 <td><strong>No grating, no slit.</strong> Each monochromator is two linear variable filter slides (filters whose color changes along their length); wavelength and bandwidth are set by sliding them past each other. At any bandwidth, light outside the band has to get past two overlapping filters, each blocking its own side. Widening the band moves the filter edges apart; no slit opens.</td>
 <td>Grating monochromator. Blocking figure: Not confirmed. BioTek’s own manual rates the filter path above it for TRF: <strong>“the better choice.”</strong></td>
-<td></td>
+<td>BioTek’s own manual sends TRF to the filters.</td>
 <td>BMG CLARIOstar Plus brochure; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), p. 53.</td>
 </tr>
 <tr>
@@ -430,7 +430,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The Neo2 runs from a PC, and a USB key authorizes each PC.</strong></td>
 <td>No embedded computer. Runs from a PC.</td>
 <td>No embedded computer. Runs from a PC with Gen5, and <strong>a USB key authorizes each PC.</strong></td>
-<td></td>
+<td>Each PC that runs the reader needs its own USB key.</td>
 <td>BMG specification page; Neo2 manual; Presentation.</td>
 </tr>
 <tr>
@@ -446,7 +446,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The Neo2 has no imaging.</strong></td>
 <td>Imaging: <strong>not offered.</strong> Footprint 45 × 51 × 40 cm; weight <strong>32 kg.</strong></td>
 <td><strong>Not offered.</strong></td>
-<td></td>
+<td>No camera.</td>
 <td>BMG specification page; Neo2 manual; Agilent configuration table.</td>
 </tr>
 <tr>
@@ -454,7 +454,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The Neo2 has no cooling for its chamber or its detectors.</strong></td>
 <td><strong>No cooling</strong>; the reader heats only, from 3 °C above the room. A reference channel corrects every flash for lamp drift.</td>
 <td><strong>No cooling</strong> of the chamber or the detectors. In Alpha mode the chamber works only from 3 °C above the room up to 30 °C. No detector drift figure is published.</td>
-<td></td>
+<td>Nothing is cooled, and no drift figure is published.</td>
 <td>BMG specification page; field experience; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016).</td>
 </tr>
 </tbody>
@@ -475,7 +475,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus injects at the measurement position, through clear tubing. The Neo2 injects from an external module, to 384 wells only, and reads luminescence through an empty filter position.</strong></td>
 <td>Up to two injectors, <strong>3–500 µL per well at up to 420 µL/s.</strong> <strong>Injection is at the measurement position</strong>, so a flash signal is read where it is triggered. The user fits the injection needle made for that position, a no-cost part. Tubing is internal, <strong>clear and user-replaceable.</strong> After a back-flush to the bottle, the dead volume left in the line is <strong>&lt;30 µL</strong>.</td>
 <td>Injectors to 384 only, one well at a time, from an <strong>external</strong> module. BioTek’s own tips: extended range with flash assays is <strong>“simply not possible.”</strong> Luminescence runs through the cube’s <strong>“empty filter position”</strong> (a gap in a fluorescence cube), with no crosstalk aperture between plate and optics. Injection is away from the read position (field experience).</td>
-<td>On the CLARIOstar Plus a flash is read where it starts. The tubing is clear, so a bubble is seen before it reaches a well, and the reagent left in the line is pumped back to the bottle.</td>
+<td>The CLARIOstar Plus wins. It injects where it measures; the Neo2 injects from an outside module, away from the read position, in plates up to 384 wells. Flash assays stop at 384 wells, inject away from the read position and can’t use extended range. On the CLARIOstar Plus a flash is read where it starts. The tubing is clear, so a bubble is seen before it reaches a well, and the reagent left in the line is pumped back to the bottle.</td>
 <td>BMG CLARIOstar Plus specification page; BioTek luminescence tips PDF as quoted in a field report; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), pp. 2, 45; Field reports; Field experience.</td>
 </tr>
 <tr>
@@ -491,7 +491,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>By field analysis, the Neo2 moves a filter cube twice for every Alpha well: 768 moves for a 384-well plate.</strong></td>
 <td>Alpha is excited by a <strong>680 nm laser module: &lt;5 pM / &lt;100 amol P-Tyr-100 (384sv, 20 µL).</strong> It can be bought with the reader or added later.</td>
 <td><strong>The optic moves twice per well: 768 moves per 384-well plate.</strong> The detector Alpha needs is not in line with the laser path, so for each well the Neo2 fires the laser, <strong>moves a quarter-pound cube</strong>, reads, and moves it back. <strong>The move sets the Alpha read speed</strong>, shakes the reader during detection, and wears the mechanism. BioTek ran Alpha this way in 2010, before the laser: <strong>“Filter Switching per Well: Enabled.”</strong> Alpha takes both cube slots. <strong>No AlphaPLEX</strong> (one Alpha color only). 1536-well Alpha takes a different excitation cube. Agilent’s data sheet: <strong>30 s per 96-well plate, 1 min 50 s per 384, 7 min 20 s per 1536</strong>, about 0.29 s per well at every density. The Alpha detector is the luminescence detector: <strong>“functionally and optically identical.”</strong></td>
-<td>The detector Alpha needs is not in line with the Neo2’s laser path. For each well the reader fires the laser, moves the cube, reads, and moves it back, so the mechanism’s travel sets the read time and parts are in motion around every measurement. BioTek ran Alpha the same way on its 2010 lamp-based reader, with “Filter Switching per Well: Enabled.” Alpha also takes both cube slots, and the Neo2 reads one Alpha color, so AlphaPlex is out.</td>
+<td>The CLARIOstar Plus reads Alpha with a laser. By field analysis the Neo2 moves a filter cube twice for every well. The detector Alpha needs is not in line with the Neo2’s laser path. For each well the reader fires the laser, moves the cube, reads, and moves it back, so the mechanism’s travel sets the read time and parts are in motion around every measurement. BioTek ran Alpha the same way on its 2010 lamp-based reader, with “Filter Switching per Well: Enabled.” Alpha also takes both cube slots, and the Neo2 reads one Alpha color, so AlphaPlex is out.</td>
 <td>BMG CLARIOstar Plus brochure; Field analysis and cube schematic (2021); Field report and presentation; BioTek AN031810 (Synergy H4, 2010); BioTek Filter, Mirror and LED List Rev. 06/19/13 (original Neo; the Neo2 inherits the cubes), p. 10; Field experience; Agilent Neo2 data sheet 5994-3578EN (2026); BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), p. 106.</td>
 </tr>
 <tr>
@@ -499,7 +499,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>Reading both FP planes at once on the Neo2 takes a special-order cube that can’t serve any other assay.</strong></td>
 <td>Standard, with instant polarizer switching. FP-UV option to 240 nm.</td>
 <td>The cube for reading both FP planes at once is special order: <strong>“please contact BioTek.”</strong> FP needs a full-size mirror, and a cube fits <strong>“two half-size mirrors or one full-size mirror,”</strong> so <strong>an FP cube can’t double as a two-color or Alpha cube.</strong> Dual FP also needs cube #4, <strong>“REQUIRED to use cubes 61 to 70.”</strong> Red FP puts the two planes on two different kinds of detector; a field report calls the lower-noise one <strong>“a disadvantage”</strong> there, and it <strong>“isn’t responsive above 700nm.”</strong></td>
-<td></td>
+<td>Reading both FP planes at once starts with a special order, and that cube then serves FP and nothing else, in one of two slots.</td>
 <td>BMG CLARIOstar Plus brochure; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), p. 39; BioTek Filter, Mirror and LED List Rev. 06/19/13 (original Neo; the Neo2 inherits the cubes), pp. 8, 11; Field report; Field correspondence (2012); Field experience.</td>
 </tr>
 <tr>
@@ -515,7 +515,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus scans fluorescence, luminescence and TRF spectra through its monochromators and takes absorbance spectra in one flash. An absorbance spectrum on the Neo2 takes about a minute a well (estimated).</strong></td>
 <td>Absorbance: the full spectrum from every flash. Fluorescence, luminescence and TRF spectra through the LVF monochromators, in 1 nm steps, at any bandwidth.</td>
 <td>Absorbance, FI and luminescence spectra, all on the monochromator, the path BioTek’s manual steers TRF away from. Absorbance spectrum: <strong>~60 s per well</strong> (estimate).</td>
-<td></td>
+<td>A spectrum of a full 96-well plate is about an hour and a half (estimated), on the path BioTek rates lower.</td>
 <td>BMG CLARIOstar Plus brochure; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), pp. 2, 53; Field reports.</td>
 </tr>
 <tr>
@@ -523,7 +523,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus reads 16 two-microliter samples with a full spectrum for each. The Neo2 reads micro-volume samples on Take3 plates.</strong></td>
 <td><strong>LVis plate: 16 spots, 2 µL</strong>, full 220–1000 nm spectrum per spot, plus a cuvette port.</td>
 <td>Take3 and Take3 Trio plates.</td>
-<td></td>
+<td>Micro-volume DNA and RNA reads are covered, on BioTek’s own plates.</td>
 <td>BMG specification page; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), p. 2.</td>
 </tr>
 <tr>
@@ -531,7 +531,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The Neo2 has no decay-curve tool, so the best TRF delay is found by trial.</strong></td>
 <td>Not confirmed for the CLARIOstar; BMG applications can confirm.</td>
 <td><strong>No.</strong> In Alpha, a cube move sets the timing. No decay-curve tool, so the best integration delay for terbium against europium, or laser against flash lamp, is found by trial. Field tests on a reader that has one found the best start differs: <strong>50 µs</strong> for Tb–D2 on a laser, <strong>80 µs</strong> on a flash lamp.</td>
-<td></td>
+<td>Finding the right TRF delay for a new fluorophore is trial and error, plate by plate.</td>
 <td>BMG CLARIOstar Plus brochure; Field report; Field narrative (2021); Field experience.</td>
 </tr>
 </tbody>
@@ -552,7 +552,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus’s monochromator path needs no parts, and its filters load in slides the software identifies. The Neo2 has two cube slots on top, one assay’s optics can fill both, and the software stops a run to ask for a cube.</strong></td>
 <td>Filters and their dichroics load in slides the software identifies, so the software knows what is fitted. The LVF monochromators (320–740 nm) and the Linear Variable Dichroic (340–740 nm) need nothing fitted at all.</td>
 <td><strong>Not enough room for the optics, and the software is written around it.</strong> BioTek’s manual: <strong>“Gen5 also uses the filter cube information to prompt for filter cube installation at runtime, if necessary.”</strong> The cube doors stay shut during a read <strong>“(unless Gen5 prompts you to install a particular filter cube).”</strong> <strong>A run that needs a different cube stops and waits for a person.</strong> The Neo2 has two cube slots on top, and <strong>every filter read uses two cubes</strong>, so one assay’s optics fill the reader. BioTek’s own tables pair every cube and mark one <strong>“REQUIRED for top measurements.”</strong> Alpha, TR-FRET and dual FP each take both slots, so <strong>changing assay means taking cubes out and putting others in.</strong> Top and bottom reads need different cubes: <strong>“Users may need to purchase two GFP modules.”</strong> One bottom cube fits at a time. Cubes come in top and bottom halves that <strong>must match</strong> for TR-FRET. TR-FRET and BRET can’t sit in the reader together, so <strong>switching between them is a manual cube change</strong>, which is hard to automate. A 2026 published protocol written for the Neo2 makes it step one: <strong>“Install filter cube,”</strong> then type the cube’s name into Gen5’s optics library so the protocol can select it. Software setup is timed at <strong>30 min</strong>. A university core facility bills FP, TRF and Alpha reads on its Neo2 at a higher per-minute rate, <strong>“because they need special operations such as changing filters”</strong> (translated).</td>
-<td>The CLARIOstar Plus wins. There is not enough room in the Neo2 for the optics a lab uses in a week. Alpha, TR-FRET and two-channel FP each take both top slots, so going from one to another means opening the reader, taking cubes out and putting others in. BioTek wrote the software around it: Gen5 prompts for a cube at runtime, and a run that needs a different one stops and waits for a person. On a stacker or a robot, that wait lasts until someone notices.</td>
+<td>The CLARIOstar Plus wins. Its monochromator needs no parts and its filters stay loaded; a Neo2 has two cube slots, and one assay can fill both. There is not enough room in the Neo2 for the optics a lab uses in a week. Alpha, TR-FRET and two-channel FP each take both top slots, so going from one to another means opening the reader, taking cubes out and putting others in. BioTek wrote the software around it: Gen5 prompts for a cube at runtime, and a run that needs a different one stops and waits for a person. On a stacker or a robot, that wait lasts until someone notices.</td>
 <td>BMG CLARIOstar Plus brochure; BioTek Filter, Mirror and LED List Rev. 06/19/13 (original Neo; the Neo2 inherits the cubes), pp. 10–11; Field reports; Field experience; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), pp. 38–39; STAR Protocols (2026), Neo2 mitochondrial-respiration protocol, Emory University; university core-facility rate page.</td>
 </tr>
 <tr>
@@ -568,7 +568,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>BMG’s software has no license and installs on any number of PCs. Gen5 is licensed for five installations, and a USB key authorizes each PC that runs the reader.</strong></td>
 <td><strong>License-free:</strong> the control and analysis software installs on any number of PCs, so every analyst can have a copy. <strong>21 CFR Part 11 compliance is available</strong> with no per-seat or per-run fee. Multi-user control software for shared labs.</td>
 <td>Gen5: <strong>five installations, and a USB dongle authorizes each PC</strong> that runs the instrument. A field note: “It isn’t clear what happens if the USB key is lost.” Additional licenses and 21 CFR Part 11 are <strong>options.</strong> Gen5 itself draws user complaints: plate-map limits at Regeneron (2018), and an H1 user who lost data through its report handling (2021).</td>
-<td>The CLARIOstar Plus wins. Gen5 authorizes each PC that runs the Neo2 with a USB key. With BMG’s software every analyst can have a copy at a desk, a replacement PC is an install, and nobody counts seats.</td>
+<td>The CLARIOstar Plus wins. No license and no key; each PC that runs a Neo2 needs a USB key. Gen5 authorizes each PC that runs the Neo2 with a USB key. With BMG’s software every analyst can have a copy at a desk, a replacement PC is an install, and nobody counts seats.</td>
 <td>BMG specification page; Field reports; Field report; BioTek Gen5 registration FAQ (2010); SelectScience reader reviews, captured October 2026.</td>
 </tr>
 <tr>
@@ -576,7 +576,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The Neo2 reads a reference-wavelength ELISA and any bottom ratio in two passes, and BRET too when the data has to be good.</strong></td>
 <td>Two-color ratios are read one after the other (one detector at a time). Absorbance takes its reference wavelength from the same flash, and the gain is set per well inside the read.</td>
 <td><strong>BRET read well takes two passes:</strong> the one-pass read puts a color on the noisy red-extended tube, so each color is read in turn on the low-noise tube (field experience). An ELISA with a reference wavelength is <strong>read twice.</strong> From below there is one detector, so a two-color ratio is two reads. Extended range adds a gain check on every well and minutes to a plate.</td>
-<td></td>
+<td>The Neo2’s second detector doesn’t spare it a second pass for a reference wavelength, a bottom ratio or BRET that has to be good. The second detector doesn’t help from below, for a reference wavelength, or for BRET that has to be good.</td>
 <td>BMG CLARIOstar Plus brochure; Field experience; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016); BioTek Gen5 User’s Guide Rev C (2007).</td>
 </tr>
 <tr>
@@ -584,7 +584,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>BMG says no BMG reader has ever been phased out of service support. One account has support for a sibling BioTek reader ending about five and a half years after purchase.</strong></td>
 <td>By BMG’s own account, <strong>no BMG reader has ever been phased out of service support.</strong></td>
 <td>Agilent’s written policy: Not confirmed. One account has support for the sibling Synergy Mx ending ~5.5 years after purchase. Field experience: labs are replacing BioTek readers that BioTek stopped supporting. The public user record stops too: the newest SelectScience review of a Neo2 is from <strong>March 2020</strong>.</td>
-<td></td>
+<td>Ask Agilent in writing how long the Neo2 will be serviced after it leaves the catalog. One account of a sibling reader says about five and a half years from purchase.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Field correspondence (2018, 2020); Memo on the Synergy Mx; Field experience; SelectScience reader reviews, captured October 2026.</td>
 </tr>
 <tr>
@@ -600,7 +600,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>Field experience finds almost no high-volume Alpha labs on the Neo2.</strong></td>
 <td>SelectScience: <strong>4.7 of 5 from 126 reviews</strong>, with a Gold Seal of Quality. Its users score BMG’s after-sales service the same as the reader’s ease of use.</td>
 <td><strong>Almost no high-volume Alpha labs,</strong> which field experience ties to the 768-move design. NanoBRET, field note 2018: <strong>“Can’t do it from the bottom.”</strong> Caution: in a 2013 top-read TR-FRET demo the original Neo held its own. SelectScience: <strong>no Neo2 review since March 2020.</strong> 36 of its 61 reviews were posted on two days in May 2016, the pattern of a vendor review campaign. A Moscow cancer center: start a read during the 4–5 minute warm-up and the software errors and has to be restarted (2018).</td>
-<td></td>
+<td>Labs that run Alpha all day are almost absent from the Neo2’s user base, by field experience. The newest public user review is from March 2020.</td>
 <td>SelectScience CLARIOstar Plus page, captured October 2026; BMG LABTECH news, SelectScience Seals of Quality; Presentation; Field reports (2013, 2018, 2023); SelectScience reader reviews, captured October 2026.</td>
 </tr>
 <tr>
@@ -608,7 +608,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>On the Neo2 a wrong custom cube and an unfinished warm-up both go unreported.</strong></td>
 <td>Nothing of this kind was found in the documents reviewed.</td>
 <td>A read through the wrong custom cube leaves no trace, because every custom cube reports ID 255. One 2018 user: the reader takes <strong>4–5 minutes to warm up, “but it is not reflected in the software.”</strong></td>
-<td>The run completes and the numbers go into the file. Whoever reviews them later has no flag to look for.</td>
+<td>Two things a Neo2 doesn’t report: the wrong custom cube, and a warm-up that hasn’t finished. The run completes and the numbers go into the file. Whoever reviews them later has no flag to look for.</td>
 <td>BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016); user review (2018).</td>
 </tr>
 <tr>
@@ -616,7 +616,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The Neo2 moves a filter cube twice for every Alpha well: 768 moves per 384-well plate.</strong></td>
 <td>Nothing of this kind was found in the documents reviewed.</td>
 <td>In Alpha the reader fires the laser, moves a filter cube, reads, and moves the cube back, for every well: <strong>768 moves per 384-well plate</strong> (field analysis of BioTek’s cube layout). BioTek’s 2010 lamp-based protocol reads <strong>“Filter Switching per Well: Enabled.”</strong></td>
-<td>The move sets the pace of the read and puts a mechanism in motion on every well of every plate, which is where wear comes from.</td>
+<td>The Neo2 moves a filter cube twice for every Alpha well: 768 moves for one 384-well plate. The move sets the pace of the read and puts a mechanism in motion on every well of every plate, which is where wear comes from.</td>
 <td>Field analysis and cube schematic (2021); BioTek AN033110 (Synergy H4, 2010).</td>
 </tr>
 <tr>
@@ -624,7 +624,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The Neo2 runs on a USB key per PC, and its injectors need a daily flush.</strong></td>
 <td>None found in the documents reviewed. The software has no license or seat count, and the injectors are syringe-driven with clear, user-replaceable tubing.</td>
 <td>Gen5: five installations, and <strong>a USB key authorizes each PC.</strong> The injector module needs a <strong>daily flush and overnight soak.</strong> Both flash lamps are <strong>“(not user-changeable).”</strong> Custom filters: <strong>“typical lead time of 6 weeks.”</strong></td>
-<td></td>
+<td>A USB key for each PC, injectors flushed daily and soaked overnight, lamps only service can change.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016); BioTek filter catalogs (2009, 2013).</td>
 </tr>
 <tr>
@@ -632,7 +632,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus needs no warm-up before the first read. The Neo2 takes four to five minutes to warm up, by one user’s account.</strong></td>
 <td><strong>None.</strong> No warm-up or settling time is needed before the first read (field experience).</td>
 <td>One 2018 user: <strong>4–5 minutes</strong> to warm up. BioTek’s minimum prime before the first injected well is <strong>2,000 µL.</strong></td>
-<td></td>
+<td>A few minutes of warm-up, and 2 mL of reagent through the line before the first injected well.</td>
 <td>Field experience; User review (2018); BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016).</td>
 </tr>
 <tr>
@@ -640,7 +640,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>A 384-well Alpha plate costs the Neo2 768 cube moves, and neither flash lamp can be changed by the user.</strong></td>
 <td>Not confirmed. Ask BMG service for the validation interval, turnaround and loaner policy in writing.</td>
 <td>Neo2 terms: Not confirmed. Wear to plan for: <strong>768 cube moves per 384-well Alpha plate</strong>, and an injector module that needs a <strong>daily flush and overnight soak.</strong> Two xenon flash lamps, <strong>20 W</strong> for the monochromator and <strong>5 W</strong> for the filters, both <strong>“(not user-changeable).”</strong></td>
-<td></td>
+<td>The parts that wear are the ones the design works hardest: 768 cube moves for every 384-well Alpha plate, and lamps only a technician can change.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Field narrative (2021); BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), p. 56; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), p. 150.</td>
 </tr>
 <tr>
@@ -648,7 +648,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The Neo2 is the Synergy H1 platform with cubes, lasers and detectors added, and it inherits the H1’s lack of crosstalk optics.</strong></td>
 <td>Same optical approach as BMG’s PHERAstar FSX, with near-identical software, so a method built on one runs on the other.</td>
 <td>Synergy H1 platform plus cubes, lasers and PMTs. A field analysis: the H1 <strong>“does not have a crosstalk correction capable optic system so these optics are not available in the Neo2 either.”</strong> The Alpha cube move descends from BioTek’s 2010 lamp-based Alpha, which switched filters <strong>per well.</strong> <strong>Two flash lamps</strong>, one for the monochromator and one for the filters, by field report: two wear parts where one would do, consistent with a reader built up from the H1.</td>
-<td></td>
+<td>Underneath it is an H1, and the H1 had no optics for crosstalk, so the Neo2 has none either.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Field analyses (2020, 2021); BioTek AN031810 (2010); Field experience.</td>
 </tr>
 <tr>
@@ -701,7 +701,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus takes a stacker and barcode readers. A Neo2 run that needs another cube stops and waits for a person.</strong></td>
 <td>Stacker; up to two barcode readers; robot-compatible.</td>
 <td>Laser TRF, Alpha, dual top PMTs and 1536 in one chassis, with stacker support. The catch for automation: <strong>two cube slots,</strong> Alpha and dual-emission assays take both, and a field report says <strong>“manual changes are necessary, making full automation difficult.”</strong> The manual has Gen5 <strong>“prompt for filter cube installation at runtime,”</strong> so an unattended run that needs another cube <strong>waits for someone to fit it.</strong></td>
-<td></td>
+<td>Laser TRF, Alpha and 1536 in one chassis is the Neo2’s case for automation. With two cube slots, an overnight run that needs a third cube waits for a person.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016); Field report; Field reports (2013, 2021); BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), p. 38.</td>
 </tr>
 <tr>
@@ -709,7 +709,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus controls gas at the read position and incubates to 65 °C. The Neo2 has one bottom detector, a fixed bottom focus and no cooling.</strong></td>
 <td>Gas control (ACU) at the read position, a 65 °C incubation option and long-term shaking. No humidity control or imaging. BMG’s brochure shows a 48-hour multiplexed apoptosis/necrosis run under 5% CO₂.</td>
 <td>Not its ground. <strong>No simultaneous dual emission from the bottom</strong> (one bottom detector, in BioTek’s own error-code table), separate bottom cubes, fixed bottom focus, no cooling. BioTek’s 2012 guide: bottom sensitivity <strong>“not demonstrated.”</strong></td>
-<td></td>
+<td>Cell work from below gets one detector, a fixed focus, its own cubes and no cooling.</td>
 <td>BMG CLARIOstar Plus brochure; BioTek Synergy Neo Application Guide (2012); Neo2 manual; Field reports.</td>
 </tr>
 <tr>
@@ -717,7 +717,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus scans up to 900 points per well. The Neo2’s bottom focus is fixed.</strong></td>
 <td>Autofocus to 0.1 mm. Orbital, spiral and matrix well scans read <strong>up to 900 points per well</strong>, which maps cells that sit unevenly in the well.</td>
 <td><strong>Fixed bottom focus.</strong> Bottom reads need <strong>their own cubes.</strong> Well-scan grid: Not confirmed.</td>
-<td>Bacteria settle and cells clump. An orbital, spiral or grid scan of up to 900 points averages across the well.</td>
+<td>From below the focus is where BioTek set it, whatever plate is in the reader. Bacteria settle and cells clump. An orbital, spiral or grid scan of up to 900 points averages across the well.</td>
 <td>BMG CLARIOstar Plus brochure; Field reports.</td>
 </tr>
 <tr>
@@ -725,7 +725,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus sets its monochromators from the dye’s name. The Neo2 takes four to five minutes to warm up and, by one user’s account, the software doesn’t show it.</strong></td>
 <td>PC only. Multi-user control software. The Fluorophore Toolbox sets the monochromators from the dye name, so a walk-up user only needs the dye name.</td>
 <td>PC only. The user seats the right cubes, and for custom cubes the manual says it is <strong>“the user’s responsibility.”</strong> A 2018 user at a Moscow cancer center, otherwise full marks: the Neo2 takes <strong>4–5 minutes to warm up, “but it is not reflected in the software.”</strong> Start a read during warm-up and <strong>“the software displays an error message and you have to restart it.”</strong> Gen5 handled this on BioTek’s older readers: its Synergy HT and Synergy 2 manual describes a countdown message while the lamp warms up, then a prompt to load the plate.</td>
-<td></td>
+<td>The user seats the right cubes, and by one user’s account the four-to-five-minute warm-up doesn’t show in the software.</td>
 <td>BMG CLARIOstar Plus brochure; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), pp. 36, 39; SelectScience reader reviews, captured October 2026; BioTek Gen5 software manual (Synergy HT, Synergy 2).</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus has a 65 °C option, at the read position. The Neo2 heats to 65 °C, and to 30 °C in Alpha mode.</strong></td>
 <td><strong>65 °C</strong> option, at the read position.</td>
 <td><strong>65 °C</strong>, at the read position. <strong>30 °C</strong> in Alpha mode.</td>
-<td></td>
+<td>65 °C at the read position; Alpha is capped at 30.</td>
 <td>BMG specification page; BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), p. 2.</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus combines detection modes in one protocol and reads up to eight absorbance wavelengths per flash. On the Neo2 every change of assay type is a cube change, with two slots to work in.</strong></td>
 <td>Multiple detection modes in one protocol; up to eight absorbance wavelengths per flash; luminescence and fluorescence multiplexed in one kinetic.</td>
 <td>Every change of assay type is a cube change, with <strong>two slots</strong> to work in. BioTek’s 2013 app note did read two luciferase colors in one read on the original Neo, top only. Regeneron, 2018, otherwise full marks: Gen5 limits <strong>“the number of standard curves and types of samples you are able to assign to the plate map, making some plate maps difficult to design.”</strong> A University of Chicago user, 2016: <strong>“inflexible software that makes it hard to set up experiments exactly how I want them.”</strong></td>
-<td></td>
+<td>A protocol that mixes assay types runs into the two cube slots.</td>
 <td>BMG CLARIOstar Plus brochure; BioTek Filter, Mirror and LED List Rev. 06/19/13 (original Neo; the Neo2 inherits the cubes), pp. 10–11; Field reports; Thermo/Pierce–BioTek AN101613 (2013); SelectScience reader reviews, captured October 2026.</td>
 </tr>
 </tbody>
@@ -762,7 +762,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>BMG prints each CLARIOstar Plus sensitivity as a limit, with plate, volume, dye and the method. Agilent’s Neo2 sheet prints BioTek’s “typical” values as its headline numbers.</strong></td>
 <td>Every sensitivity spec is a <strong>“&lt;”</strong> figure with plate, volume and dye, and the LOD method is printed: 3 × SD of blank over slope.</td>
 <td>The 11 s read is a sweep-mode figure; the sensitivity figures are qualified at <strong>Normal</strong> speed with <strong>50 measurements per point</strong> (BioTek manual). FP is the only data-sheet spec with <strong>no plate format</strong>, and its 1 mP is the manual’s <strong>“typical.”</strong></td>
-<td>A figure printed as a limit, with its conditions, is one a buyer can write into an acceptance test.</td>
+<td>Headline speed and headline sensitivity come from different settings, and the FP headline is the manual’s “typical.” A figure printed as a limit, with its conditions, is one a buyer can write into an acceptance test.</td>
 <td>BMG CLARIOstar Plus brochure; Agilent Neo2 data sheet 5994-3578EN (2026); BioTek Synergy Neo2 Operator’s Manual PN 1351000 Rev B (2016), pp. 89–98, 155.</td>
 </tr>
 <tr>
@@ -770,7 +770,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>BioTek launched the Neo with “matched PMTs”; its own application guide says “dual PMTs,” and the two tubes were different kinds.</strong></td>
 <td>This is the instrument a 2023 Tecan sales slide argued against, saying LVFs give “less defined peaks.” Its LVF edges slide continuously, and the bandwidth is whatever the user sets, 8 to 100 nm.</td>
 <td>At launch BioTek called the Neo’s top pair <strong>“matched PMTs.”</strong> Its own 2012 application guide says only <strong>“dual PMTs,”</strong> and the pair was two different kinds of tube: one red-extended, one not.</td>
-<td></td>
+<td>“Matched” became “dual” in BioTek’s own guide. The two tubes are different kinds, which is the whole issue for ratio assays.</td>
 <td>BMG CLARIOstar Plus brochure. Tecan presentation slide forwarded by a customer (April 2023); Field correspondence (2013) reviewing BioTek launch materials; BioTek Synergy Neo Application Guide (2012).</td>
 </tr>
 <tr>
@@ -778,7 +778,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus is one chassis with options at a single grade. Six Neo2 models have no monochromator for fluorescence or luminescence, and the laser doesn’t ship with the single-filter top.</strong></td>
 <td>One chassis. Detection modes and accessories are line items, each at one grade, most of them add-later.</td>
 <td>No laser with Single Filter Top. One part number (N2MON) has no filters. <strong>Six models have no monochromator for fluorescence or luminescence.</strong></td>
-<td></td>
+<td>Nineteen part numbers hide large differences: some have no monochromator for fluorescence, one has no filters, and the laser needs the two-color top.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Agilent Synergy Neo2 configuration table, 19 part numbers (edition unidentified).</td>
 </tr>
 <tr>
@@ -786,7 +786,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparis
 <td><strong>The CLARIOstar Plus is certified for HTRF in black and in white plates. BioTek’s documentation for the original Neo shows twice the scatter in black plates as in white for TR-FRET, and HTRF is certified in white plates only.</strong></td>
 <td>HTRF certified in <strong>black and white</strong> plates. Sensitivity plates named on every line (384sv or 384g).</td>
 <td>BioTek documentation for the original Neo, LanthaScreen: <strong>14% CV in black plates, 7% in white</strong>, both at 10 flashes. HTRF certified <strong>white plates only.</strong></td>
-<td></td>
+<td>HTRF in black plates is outside the certification, and BioTek’s own TR-FRET data shows twice the scatter there.</td>
 <td>BMG CLARIOstar Plus brochure; BioTek documentation (2012); Field report.</td>
 </tr>
 </tbody>

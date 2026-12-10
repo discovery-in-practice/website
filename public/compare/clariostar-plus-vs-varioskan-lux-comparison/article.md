@@ -183,7 +183,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>BMG prints the CLARIOstar Plus’s monochromator at under 0.35 pM of fluorescein, within about 2.3 times its own filters. The Varioskan’s fluorescein limit is 400 amol per well, through a monochromator with no filter alternative.</strong></td>
 <td><strong>★ Most sensitive monochromator published on any reader in this series</strong> Monochromator: <strong>&lt;7 amol / &lt;0.35 pM</strong> fluorescein (384sv, 20 µL). Filters: <strong>&lt;3 amol / &lt;0.15 pM</strong>, same plate and volume. BMG prints plate, volume and dye beside each figure.</td>
 <td><strong>&lt;0.4 fmol (400 amol)</strong> fluorescein per well, black 384-well plate; volume not stated. Fluorescence intensity is <strong>monochromator only</strong>; the Varioskan’s filters serve luminescence, Alpha, BRET and TRF and none serves fluorescence intensity, so there is no filter path to switch to for more light, and the emission slit (the opening that sets how wide a band of color reaches the detector) is <strong>fixed at 12 nm.</strong> In one lab's own DNA QC test with PicoGreen at low concentration, the Varioskan came out <strong>above the lab's 20% CV limit</strong>, a fail by the lab's own rule. Whole assays live between <strong>3 and 400 amol per well</strong>. In a field comparison a fluorescein dilution series across that range read <strong>flat at about 400 amol</strong> on the Varioskan: six or seven two-fold dilutions of the standard curve were invisible to it.</td>
-<td>The CLARIOstar Plus prints the lower limit, with its volume. Many fluorescence assays live between 3 and 400 amol per well. In a field comparison a fluorescein dilution series across that range read flat on the Varioskan: six or seven two-fold dilutions of the standard curve were invisible to it. One genomics lab’s DNA QC test put it over the lab’s own 20% CV limit at low concentration. A monochromator this close to the same reader’s filters is a working path as well as a flexible one: the user doesn’t fall back to filters for a dim sample. BMG prints the plate, the volume and the dye beside the figure.</td>
+<td>The CLARIOstar Plus prints the lower limit and says in what volume. The Varioskan’s 400 amol comes with no volume and no filter path to improve on it. Many fluorescence assays live between 3 and 400 amol per well. In a field comparison a fluorescein dilution series across that range read flat on the Varioskan: six or seven two-fold dilutions of the standard curve were invisible to it. One genomics lab’s DNA QC test put it over the lab’s own 20% CV limit at low concentration. A monochromator this close to the same reader’s filters is a working path as well as a flexible one: the user doesn’t fall back to filters for a dim sample. BMG prints the plate, the volume and the dye beside the figure.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), p. 51; customer-authored slides (2025); Field comparison charts.</td>
 </tr>
 <tr>
@@ -191,7 +191,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus’s tunable dichroic also works from below. From below the Varioskan is ten times less sensitive, and nothing refocuses.</strong></td>
 <td>Monochromator: <strong>&lt;150 amol / &lt;3.0 pM</strong> fluorescein (384g, 50 µL). Filters: &lt;50 amol / &lt;1.0 pM, same plate and volume.</td>
 <td><strong>&lt;4 fmol</strong> per well from the bottom against &lt;0.4 fmol from the top, same plate format: <strong>bottom reading is ten times less sensitive.</strong> The optics are fixed and nothing refocuses. The plate's height comes from the adapter (a loose insert that sits in the plate tray under the plate and sets its height): <strong>“Adapters lift the plates to the optimum height for measuring and dispensing.”</strong> Field experience: the wrong adapter puts the plate at the wrong height and the reads come out <strong>misfocused.</strong></td>
-<td>The CLARIOstar Plus wins from below. The Varioskan’s optics are fixed. The plate’s height comes from whichever adapter is under it, so a bottom read of cells is taken at a focus nobody set, ten times less sensitive than the top read. A lidded plate or a layer of adherent cells is read from below through the same matched mirror the top read uses.</td>
+<td>The CLARIOstar Plus wins from below: its mirror and its focus work there too. The Varioskan loses a factor of ten and can’t refocus. The Varioskan’s optics are fixed. The plate’s height comes from whichever adapter is under it, so a bottom read of cells is taken at a focus nobody set, ten times less sensitive than the top read. A lidded plate or a layer of adherent cells is read from below through the same matched mirror the top read uses.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), p. 20; Varioskan LUX teardown analysis (undated); Field experience.</td>
 </tr>
 <tr>
@@ -199,7 +199,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The Varioskan has no FP, and it can never be added.</strong></td>
 <td><strong>★ Best FP precision published on any reader in this series</strong> <strong>&lt;0.5 mP SD at 1 nM fluorescein (384sv, 20 µL)</strong>; a smaller mP number is tighter precision. The polarizers switch instantly between the two planes. FP-UV option to 240 nm, for FP with UV dyes.</td>
 <td><strong>Not offered.</strong> FP is absent from Thermo's list of technologies, and by user reports it <strong>can never be added.</strong></td>
-<td>The CLARIOstar Plus wins; the Varioskan has no FP. A lab that buys a Varioskan and later needs a binding assay by FP buys another reader.</td>
+<td>The CLARIOstar Plus wins outright: the best FP figure in this series against a reader that has no FP and can never add it. A lab that buys a Varioskan and later needs a binding assay by FP buys another reader.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Thermo brochure COL32288; Varioskan LUX teardown analysis (undated).</td>
 </tr>
 <tr>
@@ -207,7 +207,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus gives luminescence and Alpha their own low-noise detector, and fluorescence a red-sensitive one. The Varioskan has one detector for every mode, checked for drift by a calibration that expires every ten minutes.</strong></td>
 <td><strong>A dedicated low-noise PMT for luminescence and Alpha, and a red-sensitive PMT for fluorescence</strong>, sensitive to 900 nm. Both are in the standard configuration; the red PMT can be left out of a build that doesn’t need it. A <strong>CCD spectrometer</strong> for absorbance.</td>
 <td><strong>One PMT (photomultiplier tube, the light detector) for every mode</strong>, so two colors are always read one after the other. Luminescence calibration includes a dark-level check (a reading with no light) <strong>“to compensate for possible electronic component and photomultiplier signal level drift,”</strong> and the calibration expires every <strong>10 minutes.</strong></td>
-<td>The CLARIOstar Plus wins. A red-sensitive tube is noisier in the dark, and a low-noise tube is weak in the red. One detector for every mode gives up one or the other. Two detectors let each mode have the right one.</td>
+<td>The CLARIOstar Plus wins. Two detectors, each matched to its job, against one detector that has to be re-checked for drift every ten minutes. One detector does everything, so no two colors are ever read at the same moment, and its drift is managed by stopping to recalibrate. A red-sensitive tube is noisier in the dark, and a low-noise tube is weak in the red. One detector for every mode gives up one or the other. Two detectors let each mode have the right one.</td>
 <td>BMG specification page; Field experience; Thermo Varioskan LUX Technical Manual N16045 Rev 2.3 (2023), p. 50.</td>
 </tr>
 <tr>
@@ -215,7 +215,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>Thermo prints 7 amol of ATP for the Varioskan with no assay or volume, and its crosstalk remedy is a smaller aperture that cuts the signal.</strong></td>
 <td><strong>★ Most sensitive flash luminescence published on any reader in this series</strong> <strong>&lt;8 amol / &lt;0.4 pM ATP, flash (384sv, 20 µL).</strong> Glow: <strong>&lt;150 amol</strong> ATP in a 384-well plate (BMG evaluation data, 2018). Read through filters (240–740 nm) or the LVF monochromator (320–740 nm).</td>
 <td><strong>&lt;7 amol ATP</strong> per well, white 384-well plate; assay and volume <strong>not published.</strong> Detects 360–670 nm. Bottom luminescence <strong>not offered</strong>, by user reports. Crosstalk (light from neighboring wells counted in this one) has a SkanIt fix that costs signal: a smaller aperture, which works <strong>“by decreasing luminescense signals.”</strong> The luminescence calibration expires every <strong>10 minutes</strong>, so a longer run has to leave time to recalibrate.</td>
-<td>Close on paper. Thermo states no assay or volume, so ask for the figure in your plate.</td>
+<td>Close on paper. Thermo states no assay or volume, so ask for the figure in your plate. 7 amol reads well until someone asks which assay and what volume. Thermo doesn’t say, and the one remedy for crosstalk gives signal back.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; BMG evaluation data (2018); Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), pp. 55–56; Thermo Varioskan LUX Technical Manual N16045 Rev 2.3 (2023), p. 50; Varioskan LUX teardown analysis (undated).</td>
 </tr>
 <tr>
@@ -223,7 +223,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus reads the whole absorbance spectrum from every flash, in under a second a well. Thermo’s printed spectrum speed covers 100 nm at 2 nm steps, and the Varioskan reads no absorbance in 1536-well plates.</strong></td>
 <td><strong>★ Fastest full-spectrum absorbance published on any reader in this series</strong> <strong>CCD spectrometer, 220–1000 nm</strong>: it captures every wavelength at once. <strong>Full spectrum in &lt;1 s per well</strong>, or eight wavelengths from one flash. Wavelength precision ≤0.5 nm. 0–4 OD at 0.001 OD resolution. Spectral resolution is selectable: 1, 2, 5 or 10 nm.</td>
 <td>Monochromator, 200–1000 nm. Spectrum: <strong>“&lt;2.2 sec/well, 400 to 500 nm, 1 flash, 2 nm step.”</strong> Linear to 4 Abs at 450 nm. Plates from 6- to 384-well only: <strong>no absorbance in 1536.</strong> The fast mode costs range, in SkanIt's words: <strong>“a slightly narrower linear absorbance range.”</strong> The absorbance runtime calibration expires every hour, so a longer run has to recalibrate partway.</td>
-<td>The CLARIOstar Plus has the spectrum. At that rate a full 200 to 1000 nm spectrum is about 18 seconds a well, and about 35 at 1 nm steps (calculated). The absorbance calibration expires every hour, so a long run recalibrates partway. A spectrometer captures 220 to 1000 nm at once, so each point of a kinetic can be a full spectrum. A compound that absorbs near the assay wavelength, or a precipitate lifting the baseline, is already in the file. A reference wavelength comes from the same flash as the measurement, so a bubble or a shifting meniscus hits both at the same instant and cancels.</td>
+<td>The CLARIOstar Plus has the spectrum: every wavelength from every flash. The Varioskan steps through them, and stops reading absorbance at 384 wells. At that rate a full 200 to 1000 nm spectrum is about 18 seconds a well, and about 35 at 1 nm steps (calculated). The absorbance calibration expires every hour, so a long run recalibrates partway. A spectrometer captures 220 to 1000 nm at once, so each point of a kinetic can be a full spectrum. A compound that absorbs near the assay wavelength, or a precipitate lifting the baseline, is already in the file. A reference wavelength comes from the same flash as the measurement, so a bubble or a shifting meniscus hits both at the same instant and cancels.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), pp. 49–50; Thermo Varioskan LUX Technical Manual N16045 Rev 2.3 (2023), p. 50.</td>
 </tr>
 <tr>
@@ -231,7 +231,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus shakes the plate where it reads it. The Varioskan shakes in an orbit only, at a speed and orbit Thermo doesn’t publish.</strong></td>
 <td>Linear, orbital and double orbital, <strong>100–700 rpm.</strong> The orbit scales with speed, and the user sets the time. Shaking happens at the read position. A long-term shaking option serves growth curves and aggregation work. BMG certified CLARIOstar Plus readers after <strong>180 days of continuous shaking</strong>.</td>
 <td><strong>Orbital only</strong>; no linear or double-orbital shaking, by user reports. Speed and orbit size <strong>not published.</strong> SkanIt: when shaking, fill to no more than 50% of well volume, and <strong>“Do not use shaking with the Thermo Scientific μDrop plate.”</strong></td>
-<td>The CLARIOstar Plus wins.</td>
+<td>The CLARIOstar Plus wins. One kind of shaking, at a speed nobody can write into a method, in wells filled no more than half.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; BMG long-term shaking certificate (2019); Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), p. 62; Varioskan LUX teardown analysis (undated).</td>
 </tr>
 <tr>
@@ -239,7 +239,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>Thermo’s Varioskan figures give an amount and a plate, with no volume, flash count or read time.</strong></td>
 <td>Every sensitivity spec names the plate format, the volume and the fluorophore or substrate, and gives the figure in pM and in amol per well. The detection-limit method is printed: <strong>IUPAC, 3 × SD of blank over slope.</strong></td>
 <td>Sensitivity specs give an amount per well and a plate format, and nothing else: <strong>no volume, flashes or integration time</strong>, so a customer can't repeat the test or line it up against another spec. The 15-second plate read and the “seven orders” chart carry no conditions either.</td>
-<td></td>
+<td>Nobody can repeat Thermo’s test or line it up against another reader’s, because the volume, flash count and read time are missing. Ask for all three in writing.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo note AN_MRAutoRange (2015).</td>
 </tr>
 <tr>
@@ -247,7 +247,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus covers eight decades of luminescence in one read. The Varioskan’s luminescence calibration expires every 10 minutes.</strong></td>
 <td><strong>8 decades in a single measurement</strong> (a hundred-million-fold spread of signal) with Enhanced Dynamic Range (EDR), so bright and dim wells read on one plate without a second read at another gain.</td>
 <td><strong>&gt;7 decades.</strong> Thermo builds in a correction for detector drift: every luminescence calibration adds a dark-level check (a reading with no light) <strong>“to compensate for possible electronic component and photomultiplier signal level drift,”</strong> and that calibration expires every <strong>10 minutes.</strong></td>
-<td></td>
+<td>Seven decades, on a detector Thermo re-checks for drift every ten minutes. A long glow kinetic has to leave gaps for it.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo Varioskan LUX Technical Manual N16045 Rev 2.3 (2023), p. 50.</td>
 </tr>
 <tr>
@@ -255,7 +255,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The Varioskan can’t dispense into a plate held in a lidded-plate adapter, and a tip or syringe change has to be matched by hand in the software.</strong></td>
 <td>Up to two. 3–500 µL (to 2 mL optional), up to 420 µL/s, &lt;30 µL dead volume, clear replaceable tubing. <strong>Injection at the measurement position</strong>, with the needle for that position fitted (a no-cost part), so the signal is read where it is triggered.</td>
 <td>None, one or two dispensers. 1 mL syringe dispensing 2–5,000 µL; 5 mL syringe optional. Accuracy &lt;1 µL at 50 µL. Dead volume &lt;100 µL. Two tip sizes; change the tip or syringe and the user must change the software settings to match. <strong>No dispensing with lidded-plate adapters</strong> (the inserts that hold a plate with a lid at the right height) <strong>or in 1536.</strong> Priming needs an empty plate <strong>“of the same height as the assay plate,”</strong> so the lab keeps a spare empty plate of every type it dispenses into.</td>
-<td></td>
+<td>Dispensing rules out a lid and 1536-well plates. Change a tip or a syringe and the software has to be told by hand.</td>
 <td>BMG specification page; Thermo brochure COL32288; Thermo SkanIt Software 4.1 Technical Manual (2015), pp. 17–18, 20.</td>
 </tr>
 <tr>
@@ -263,7 +263,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus reads 6- to 1536-well plates, with luminescence in every format. Each plate format on the Varioskan takes its own adapter, and a second one if the plate has a lid.</strong></td>
 <td>6- to 1536-well, and any other plate can be defined by the user. LVis plate for 2 µL samples. Luminescence is read in every format.</td>
 <td>6- to 1536-well, and <strong>each plate format takes its own adapter</strong> (a loose insert that sets the plate's height), <strong>and a second one if the plate has a lid.</strong> 1536 has one adapter (10 mm): no lid, no dispensing. Absorbance and spectra stop at 384-well.</td>
-<td>Both reach 1536 wells; the Varioskan needs an adapter for each format.</td>
+<td>Both reach 1536 wells; the Varioskan needs an adapter for each format. A lab that runs six plate types keeps six adapters, more with lids, and the right one has to be under the plate every time.</td>
 <td>BMG specification page; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), p. 20.</td>
 </tr>
 <tr>
@@ -271,7 +271,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus prints TRF as a concentration with its volume: under 20 fM of europium in 80 µL. The Varioskan excites TRF from a xenon lamp through a fixed 334 nm filter.</strong></td>
 <td><strong>&lt;20 fM europium (384-well, 80 µL; &lt;1.6 amol per well)</strong> with the Ultra HTRF/TRF module. HTRF certified in black and in white plates.</td>
 <td><strong>&lt;1 amol europium (Eu)</strong> per well, white low-volume 384-well plate. Xenon lamp through a <strong>fixed 334 nm</strong> excitation filter, so TRF excitation can't be tuned. TRF spectra are read through the emission slit (the opening that sets how wide a band of color reaches the detector), <strong>fixed at 12 nm.</strong> The TRF calibration expires every <strong>10 minutes</strong>, so a longer run has to leave time to recalibrate.</td>
-<td></td>
+<td>The excitation color for TRF is whatever passes a fixed 334 nm filter, and the read runs on the ten-minute calibration clock.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), p. 59; Thermo Varioskan LUX Technical Manual N16045 Rev 2.3 (2023), p. 50.</td>
 </tr>
 <tr>
@@ -279,7 +279,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The Varioskan can’t hold a plate below 4 °C above the room.</strong></td>
 <td><strong>Not offered.</strong> The lowest incubation setting is ambient +3 °C.</td>
 <td><strong>No cooling.</strong> The lowest temperature it can hold is 4 °C above room temperature (ambient +4 °C).</td>
-<td></td>
+<td>In a 22 °C lab the coolest plate is 26 °C. Room-temperature assays warm up inside the reader.</td>
 <td>BMG specification page; Thermo product page (fetched Sept 2026).</td>
 </tr>
 <tr>
@@ -287,7 +287,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus regulates O₂ and CO₂ from 0.1 to 20% in the chamber where the plate is read. The Varioskan’s gas module goes no lower than 1% O₂.</strong></td>
 <td><strong>ACU (Atmospheric Control Unit): O₂ and CO₂, 0.1–20%</strong>, regulated in the chamber where the plate sits under the optics, so cells stay at their gas setpoint while they are read.</td>
 <td>Optional module. <strong>CO₂ 0.1–15%, O₂ 1–21%.</strong> Nothing below 1% O₂, so hypoxia work that needs less oxygen than that can't run here.</td>
-<td></td>
+<td>Hypoxia work below 1% oxygen can’t run here.</td>
 <td>BMG specification page; Thermo brochure COL32288.</td>
 </tr>
 </tbody>
@@ -308,7 +308,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus’s dichroic tunes with the monochromator, at every wavelength from 340 to 740 nm. The Varioskan reads fluorescence through monochromators only, with no dichroic and no filters to fall back on.</strong></td>
 <td><strong>Linear Variable Dichroic, 340–740 nm</strong> (340–760 nm with the red-shifted PMT). A dichroic mirror sends excitation light down to the plate and lets the emitted light back up to the detector. This one changes color along its length, and the reader slides it to match whatever wavelength the user sets: it moves with the wavelength, on every read, with nothing to buy or fit. Patented by BMG.</td>
 <td><strong>No dichroic mirror</strong> (the mirror that sends excitation light down to the plate and lets the emitted light back up to the detector). Gratings and slits pick the colors, and light guides carry the light to and from the well; no part of that path adjusts to the dye. <strong>Fluorescence intensity is monochromator only.</strong> The Varioskan does have filters, for luminescence, Alpha, BRET and TRF, but they sit in the LAT module and each change is a tool job (see Optics handling), and none of them serves fluorescence intensity, so there is nothing to switch to when a fluorescence assay needs more light. Light is lost at the excitation slit, in the optics carrying it to the well, in the emission light guide and at the emission slit.</td>
-<td>The CLARIOstar Plus wins. On the Varioskan a dim fluorescence assay has nowhere to go for more light: the filters serve other modes, and no part of the fluorescence path adjusts to the dye. On the CLARIOstar Plus the mirror is a strip whose color changes along its length, and the reader slides it to the wavelength the user sets. Every dye gets a matched mirror, including the next one the lab adopts, with nothing bought, fitted, stored or logged.</td>
+<td>The CLARIOstar Plus wins. Both read fluorescence through monochromators; only one has a mirror that follows the dye and filters to fall back on. On the Varioskan a dim fluorescence assay has nowhere to go for more light: the filters serve other modes, and no part of the fluorescence path adjusts to the dye. On the CLARIOstar Plus the mirror is a strip whose color changes along its length, and the reader slides it to the wavelength the user sets. Every dye gets a matched mirror, including the next one the lab adopts, with nothing bought, fitted, stored or logged.</td>
 <td>BMG CLARIOstar Plus brochure (2019) and specification page (Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), pp. 51–59; Varioskan LUX teardown analysis (undated).</td>
 </tr>
 <tr>
@@ -316,7 +316,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>On the CLARIOstar Plus a new dye is a name picked in software. On the Varioskan a new fluorescence color is a setting, read through an emission slit that can’t be widened.</strong></td>
 <td><strong>A new dye color is a new number in the software.</strong> The user types the excitation and emission wavelengths in 1 nm steps, or picks the dye by name in the Fluorophore Toolbox, and both LVF monochromators and the Linear Variable Dichroic move to match. No part to buy, no mirror to fit. Across 340–740 nm (340–760 nm with the red-shifted PMT) the dichroic is matched to the dye at every setting, and the bandwidth can be set anywhere from 8 to 100 nm: wide for more light from a dim dye, narrow to separate close colors. For filter reads, filters and their dichroics sit in slides the software identifies.</td>
 <td><strong>Fluorescence changes color in software, with nothing to buy or fit:</strong> the monochromator, the only fluorescence path, is set to the new excitation and emission wavelengths. The cost is light. Emission is read through a slit <strong>“permanently set to 12 nm and cannot be changed,”</strong> so a dye that emits over a wider band loses the rest: GFP emits over about 30 nm, which leaves about 18 nm undetected, by field analysis (“Those photons are wasted, being undetected.”). Excitation and emission must also sit <strong>at least 17 nm apart</strong> (24 nm with both at 12 nm). Luminescence, BRET, Alpha and TRF are different: <strong>a new color there means an emission filter bought separately</strong> and fitted by hand with a pick-up tool inside the LAT module (the Luminescence, AlphaScreen and TRF unit). TRF excitation is a fixed 334 nm filter.</td>
-<td>The CLARIOstar Plus wins. A new dye on the Varioskan costs nothing to set up and can cost most of its light: GFP emits over about 30 nm and the slit passes 12. In luminescence, BRET, Alpha and TRF a new color is a filter bought separately and fitted with the pick-up tool. On the CLARIOstar Plus the user picks the dye or types the wavelengths, and both monochromators and the mirror move to match. A four-dye assay is four settings in one protocol.</td>
+<td>The CLARIOstar Plus wins. A new dye is a setting on both, but the CLARIOstar Plus can open the band to 100 nm for a dim one and the Varioskan is held at 12. A new dye on the Varioskan costs nothing to set up and can cost most of its light: GFP emits over about 30 nm and the slit passes 12. In luminescence, BRET, Alpha and TRF a new color is a filter bought separately and fitted with the pick-up tool. On the CLARIOstar Plus the user picks the dye or types the wavelengths, and both monochromators and the mirror move to match. A four-dye assay is four settings in one protocol.</td>
 <td>BMG CLARIOstar Plus brochure (2019) and specification page (Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), pp. 21–22, 51–59; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Varioskan LUX teardown analysis (undated).</td>
 </tr>
 <tr>
@@ -324,7 +324,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus sets the gain for each well as it reads, with nothing for the user to choose. The Varioskan picks one of four gains from a trial flash before each well is read.</strong></td>
 <td><strong>Enhanced Dynamic Range (EDR):</strong> before each measurement, a test flash reads the well and the reader picks one of several factory-calibrated gains, inside the delay the read already has. The user never sets a gain, and no time is added. <strong>“8 decades in a single measurement,”</strong> in fluorescence and luminescence, through filters or the monochromator. Works in kinetics, with injectors and with a stacker.</td>
 <td>Auto gain: before each well is measured, a trial flash picks one of <strong>four</strong> calibrated gains (Thermo's Figure 2). SkanIt's default: “Is based on signal intensity in the well.” Inferred: the gain is set before the signal moves, so a signal that changes during the read has already had its gain chosen. Whether auto gain runs in kinetic reads: <strong>not published.</strong> Thermo's tech note shows “seven orders of magnitude” on fluorescein; the product page commits to FI <strong>&gt;6 decades</strong>, one decade less.</td>
-<td>The CLARIOstar Plus wins, and the difference shows most in kinetics. On the CLARIOstar Plus a test flash reads each well and the reader picks a factory-calibrated gain for it inside the pause the read already takes. Bright and dim wells land on one scale at every timepoint of a kinetic, and one run compares with the next because nobody chose a gain.</td>
+<td>The CLARIOstar Plus wins, and the difference shows most in kinetics. The gain is chosen from a flash before the read. That suits an endpoint; Thermo doesn’t say what happens when the signal grows through a kinetic. On the CLARIOstar Plus a test flash reads each well and the reader picks a factory-calibrated gain for it inside the pause the read already takes. Bright and dim wells land on one scale at every timepoint of a kinetic, and one run compares with the next because nobody chose a gain.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo note AN_MRAutoRange (2015), Figs. 2–3; Thermo SkanIt Software 4.1 Technical Manual (2015), p. 51; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026).</td>
 </tr>
 <tr>
@@ -332,7 +332,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus corrects every lamp flash against a reference channel, with no recalibration mid-run. The Varioskan recalibrates on a ten-minute clock during the run, and when the protocol leaves no room, accuracy “may have suffered.”</strong></td>
 <td>A reference channel measures <strong>every flash</strong> of the lamp and corrects each reading for flash-to-flash variation and warm-up drift, so nothing is recalibrated in the middle of a run (field experience).</td>
 <td>The reader recalibrates itself during the run. Technical manual: calibration <strong>expires after 10 minutes</strong> in FI, TRF, luminescence and Alpha, and the reader tries to recalibrate at 7.5 minutes. If the protocol leaves no gap for it: <strong>“a warning appears about calibration validity… the warning does not mean that the measurement failed, only that the accuracy of the results may have suffered.”</strong> So a kinetic read has to be spaced to leave room for calibration, or its data carry that warning. Absorbance: one hour. How long a calibration takes, and so the shortest safe kinetic interval: <strong>not published.</strong></td>
-<td>The CLARIOstar Plus wins. A kinetic on the Varioskan has to be spaced to leave gaps for recalibration, which the reader attempts every seven and a half minutes: up to 48 times in a six-hour run. If the protocol leaves no gap the data carry a warning, and Thermo doesn’t say how long a calibration takes, so the shortest safe interval is unknown.</td>
+<td>The CLARIOstar Plus wins. It corrects every flash as it goes; the Varioskan stops the run every ten minutes to do it. A kinetic on the Varioskan has to be spaced to leave gaps for recalibration, which the reader attempts every seven and a half minutes: up to 48 times in a six-hour run. If the protocol leaves no gap the data carry a warning, and Thermo doesn’t say how long a calibration takes, so the shortest safe interval is unknown.</td>
 <td>Field experience; Thermo Varioskan LUX Technical Manual N16045 Rev 2.3 (2023), p. 50.</td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus heats the plate at the position where it reads it. The Varioskan holds temperature only “for as long as the software is connected to the instrument.”</strong></td>
 <td>Heated at the read position, <strong>ambient +3 °C to 45 °C, or to 65 °C</strong> with the option, so the plate is read at the temperature it was held at. BMG’s measured plate gradient at 37 °C: <strong>0.38 °C across an INHECO plate</strong> after three hours. BMG publishes ±0.5 °C accuracy and uniformity at that setpoint.</td>
 <td>From 4 °C above room temperature (ambient +4) to 45 °C. SkanIt: the temperature holds <strong>“for as long as the software is connected to the instrument.”</strong> Inferred: the PC is part of the incubator, and a PC that sleeps or restarts mid-run takes the temperature control with it.</td>
-<td>The CLARIOstar Plus wins. On the Varioskan the PC is part of the incubator. A PC that sleeps or restarts during a run takes the temperature control with it. On the CLARIOstar Plus a kinetic read every 20 seconds is at the set temperature for the whole run, because the plate never leaves the heated position. Shaking between reads happens there too.</td>
+<td>The CLARIOstar Plus wins. It heats where it reads; the Varioskan’s temperature lasts only as long as the software connection. On the Varioskan the PC is part of the incubator. A PC that sleeps or restarts during a run takes the temperature control with it. On the CLARIOstar Plus a kinetic read every 20 seconds is at the set temperature for the whole run, because the plate never leaves the heated position. Shaking between reads happens there too.</td>
 <td>BMG specification page; BMG evaluation data (2015); Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), p. 16.</td>
 </tr>
 <tr>
@@ -348,7 +348,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus has the only kind of monochromator in this series that works for luminescence assays, so BRET needs no filters. BRET on the Varioskan needs filters bought separately and fitted by hand, and the two colors are read in sequence.</strong></td>
 <td><strong>BRET and dual-color luminescence without filters</strong>, read through the LVF monochromator at bandwidths up to 100 nm, with the wavelength set in 1 nm steps across 320–740 nm. A new luciferase pair is a software setting. Custom luminescence filters are also accepted. Promega dual-luciferase certified.</td>
 <td><strong>BRET needs emission filters bought separately</strong>, fitted by hand with a pick-up tool. One PMT (the light detector) reads the donor color and then the acceptor color: <strong>sequential reads</strong>, so the two halves of each BRET ratio are measured at different moments.</td>
-<td>The CLARIOstar Plus wins. Luciferase light is dim and its peak is 60 to 100 nm wide. A grating monochromator passes 12 to 25 nm on most builds in this series and 50 nm at the most, so it can trace a luminescence spectrum and loses too much light to run the assay. At 100 nm the CLARIOstar Plus’s monochromator takes in most of a luciferase peak, which is why a BRET pair or a multi-color luciferase assay is set up on it by wavelength, with no filter pair to buy for each new luciferase.</td>
+<td>The CLARIOstar Plus wins. BRET is a pair of wavelengths typed in; on the Varioskan it is a pair of filters bought and fitted with a tool. Each BRET pair is a purchase and a job with a pick-up tool, and the donor and acceptor are still read at different moments. Luciferase light is dim and its peak is 60 to 100 nm wide. A grating monochromator passes 12 to 25 nm on most builds in this series and 50 nm at the most, so it can trace a luminescence spectrum and loses too much light to run the assay. At 100 nm the CLARIOstar Plus’s monochromator takes in most of a luciferase peak, which is why a BRET pair or a multi-color luciferase assay is set up on it by wavelength, with no filter pair to buy for each new luciferase.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), p. 21; Varioskan LUX teardown analysis (undated).</td>
 </tr>
 <tr>
@@ -356,7 +356,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus routes light through free air, with no light guides. The Varioskan carries light to and from the well through light guides.</strong></td>
 <td><strong>No light guides.</strong> The linear variable dichroic blocks the excitation light and routes the emission to the detector through free air (field experience).</td>
 <td><strong>Light guides</strong> carry the light to and from the well. Light is lost at the excitation slit, in the optics to the well, in the emission light guide and at the emission slit, and no part of that path adjusts to the dye.</td>
-<td>Every fiber and half-silvered mirror in a light path takes a share of the light. A free-air path with a mirror matched to the dye is why this monochromator stays close to its own filters.</td>
+<td>The CLARIOstar Plus sends light through free air; the Varioskan carries it both ways through light guides, and loses some at each end. Light guides carry the light both ways, and nothing in the path adjusts to the dye, so every dye pays the same losses. Every fiber and half-silvered mirror in a light path takes a share of the light. A free-air path with a mirror matched to the dye is why this monochromator stays close to its own filters.</td>
 <td>BMG CLARIOstar Plus brochure; field experience; Thermo Varioskan LUX Technical Manual N16045 Rev 2.3 (2023); field analysis.</td>
 </tr>
 <tr>
@@ -364,7 +364,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus applies a crosstalk aperture automatically. Thermo’s own paper shows Varioskan luminescence crosstalk still measurable several wells from a bright well.</strong></td>
 <td>Crosstalk figure: <strong>not published</strong> in the brochure or on the spec page. A crosstalk aperture is applied automatically (field experience).</td>
 <td>Crosstalk (light from neighboring wells counted in this one): spec <strong>not published.</strong> Thermo's “crosstalk shield”, by field analysis, sits in the light path after the light has been collected, which limits what it can block, and it works from one detection position only. Thermo's own fixes: a smaller aperture, which works <strong>“by decreasing luminescense signals,”</strong> and re-aligning the LAT module (the Luminescence, AlphaScreen and TRF unit) “to minimize crosstalk from adjacent wells” after cleaning or service. <strong>Thermo published its own crosstalk data.</strong> Its paper’s Figure 5, <strong>“Crosstalk behavior of the luminescence signal with 384-well plate,”</strong> plots crosstalk on a log scale outward from one bright well, and light is still measurable <strong>several wells away</strong>, above 0.01% across much of the plate. Field analysis of the paper puts the worst of it at <strong>“several percent.”</strong> Fixed optics can’t focus into the well to cut it.</td>
-<td>The CLARIOstar Plus wins. On the Varioskan a bright well lifts its neighbors and their neighbors. Thermo’s remedies are a smaller aperture, which works “by decreasing luminescense signals,” and re-aligning the module. With fixed optics the reader can’t focus into the well to cut it.</td>
+<td>The CLARIOstar Plus wins. Its aperture is applied automatically; Thermo’s own paper shows the Varioskan’s crosstalk reaching several wells. On the Varioskan a bright well lifts its neighbors and their neighbors. Thermo’s remedies are a smaller aperture, which works “by decreasing luminescense signals,” and re-aligning the module. With fixed optics the reader can’t focus into the well to cut it.</td>
 <td>BMG CLARIOstar Plus brochure; Field experience; Varioskan LUX teardown analysis (undated), citing Thermo paper D10893 (not held); Thermo SkanIt Software 4.1 Technical Manual (2015), pp. 55–56, 117; Thermo paper D10893, Figure 5 (as reproduced in field analysis).</td>
 </tr>
 <tr>
@@ -380,7 +380,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus identifies its filter slides, and its monochromators need nothing fitted. Varioskan filters are entered into the software by hand.</strong></td>
 <td>Filters and their dichroics load in slides <strong>the software identifies.</strong> The monochromators and the dichroic need nothing fitted.</td>
 <td>Filters are fitted with a pick-up tool and <strong>typed into SkanIt’s filter table</strong> by the user. Change a dispenser tip or syringe and the software settings have to be changed to match.</td>
-<td></td>
+<td>The software knows only what the user typed in, for filters and for dispenser tips.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo Varioskan LUX Technical Manual N16045 Rev 2.3 (2023).</td>
 </tr>
 <tr>
@@ -388,7 +388,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus’s monochromators have no grating and no slit. By field analysis the Varioskan loses light at four points between lamp and detector.</strong></td>
 <td><strong>No grating, no slit.</strong> Each monochromator is two linear variable filter slides (filters whose color changes along their length); wavelength and bandwidth are set by sliding them past each other. At any bandwidth, light outside the band has to get past two overlapping filters, each blocking its own side. Widening the band moves the filter edges apart; no slit opens.</td>
 <td>Gratings and slits pick the colors, and light guides carry the light to and from the well. Field analysis: light is lost at four points, the excitation slit, the delivery optic, the emission light guide and the emission slit, and each loss dims the signal. To keep excitation light out of the reading, Thermo's rule is to set excitation and emission <strong>at least 17 nm apart</strong> (24 nm with both at 12 nm): <strong>“To prevent any stray light from the excitation light from interfering with the emission light.”</strong> A dye whose emission sits closer to its excitation than that has to be read away from its peaks.</td>
-<td></td>
+<td>Every loss between lamp and detector comes out of the signal, and dyes whose excitation and emission sit closer than 17 nm fall outside Thermo’s own rule.</td>
 <td>BMG CLARIOstar Plus brochure; Varioskan LUX teardown analysis (undated); Thermo SkanIt Software 4.1 Technical Manual (2015), p. 51.</td>
 </tr>
 <tr>
@@ -404,7 +404,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The Varioskan can’t cool, and its Alpha read runs on the ten-minute calibration clock.</strong></td>
 <td><strong>No cooling.</strong> The CLARIOstar Plus heats only, from ambient +3 °C, so its chamber also sits above the room, with no below-room option. It heats, shakes and reads the plate in one place (BMG measured <strong>0.38 °C</strong> across a plate at 37 °C). Alpha and luminescence are reported raw, with no software temperature correction. BMG’s cooled reader for Alpha is the PHERAstar FSX with its AAS option.</td>
 <td><strong>No cooling</strong>: the plate can't be held below 4 °C above room temperature (ambient +4 °C), and Alpha signal changes with temperature. Alpha runs on the <strong>10-minute</strong> calibration clock; when a protocol leaves no time to recalibrate, the read comes with a warning that accuracy <strong>“may have suffered.”</strong></td>
-<td></td>
+<td>Alpha signal moves with temperature, the plate sits at least 4 °C above the room, and a protocol with no room to recalibrate is flagged as possibly inaccurate.</td>
 <td>BMG specification page; BMG evaluation data (2015); Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo Varioskan LUX Technical Manual N16045 Rev 2.3 (2023), p. 50.</td>
 </tr>
 <tr>
@@ -412,7 +412,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>On the Varioskan a lid changes the hardware: a lidded plate takes a different adapter, and no lidded adapter supports dispensing.</strong></td>
 <td><strong>Not offered.</strong> Evaporation is managed with plate sealers and gas-permeable membranes, and BMG publishes guidance on which to use. With gas control fitted, a fan senses when humidity inside gets too high and vents the interior automatically, which matters in long assays as plates evaporate (field experience).</td>
 <td><strong>No humidity control</strong>, so a lid is the protection against evaporation, and <strong>a lid changes the hardware</strong>: a lidded plate takes <strong>a different adapter</strong> (the loose insert that sets the plate's height), and no lidded adapter <strong>supports dispensing.</strong> On the robotic tray the rule reverses: <strong>“Remove the plate adapter when using a plate with a lid on a robotic tray.”</strong></td>
-<td></td>
+<td>Evaporation control is a lid, the lid needs its own adapter, and the lidded adapter can’t take a dispenser. A long run with an injection has to pick one.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Field experience; Thermo SkanIt Software 4.1 Technical Manual (2015), p. 20; Varioskan LUX User Manual N16044 Rev 1.4 (2023).</td>
 </tr>
 <tr>
@@ -420,7 +420,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>Most CLARIOstar Plus options can be added after purchase. Thermo calls the Varioskan upgradeable; FP can never be added.</strong></td>
 <td>Alpha, Ultra HTRF/TRF, LVis, stacker and barcode can be bought with the reader <strong>or added later</strong>, one grade each. Bottom reading and luminescence are modules.</td>
 <td>Thermo sells it as “Modular, upgradeable.” <strong>FP can never be added</strong>, by user reports. A new LAT module (the Luminescence, AlphaScreen and TRF unit) arrives needing the user's own calibration: <strong>“You must run the calibration.”</strong></td>
-<td></td>
+<td>“Upgradeable” stops short of FP: a lab that needs it later needs another reader. A module added later also arrives uncalibrated.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), p. 117; Varioskan LUX teardown analysis (undated).</td>
 </tr>
 <tr>
@@ -428,7 +428,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The Varioskan’s luminescence filters are bought separately and fitted by hand, and its crosstalk remedy is a smaller aperture that cuts the signal.</strong></td>
 <td>Luminescence reads through filters (240–740 nm) or the LVF monochromator (320–740 nm). The monochromator can take spectral scans of luminophores, showing the full emission curve of a luciferase or other light-emitting reagent.</td>
 <td>Read direct (no filter) or through a filter, 360–670 nm. Filters are bought separately and fitted by hand. Spectral luminescence up to 384-well plates. The crosstalk remedy (crosstalk is light from neighboring wells counted in this one) is a smaller aperture, which cuts the signal.</td>
-<td></td>
+<td>A colored luminescence read starts with buying a filter and fitting it by hand.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), pp. 21, 55.</td>
 </tr>
 <tr>
@@ -436,7 +436,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The Varioskan has one detector, so every ratio is two reads in sequence.</strong></td>
 <td><strong>Not offered.</strong> One PMT reads at a time, so the two colors of a ratio assay are read one after the other.</td>
 <td><strong>Not offered.</strong> One PMT (the light detector), so every two-color ratio is two reads in sequence, and the two colors are measured at different moments.</td>
-<td></td>
+<td>Every ratio is two reads at two moments, in every mode.</td>
 <td>BMG specification page; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Varioskan LUX teardown analysis (undated).</td>
 </tr>
 <tr>
@@ -444,7 +444,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The Varioskan has no imaging and weighs 54 to 59 kg.</strong></td>
 <td>Imaging: <strong>not offered.</strong> Footprint 45 × 51 × 40 cm; weight <strong>32 kg.</strong></td>
 <td>Imaging <strong>not offered.</strong> Weight 54–59 kg; 58 × 53 × 51 cm.</td>
-<td></td>
+<td>No camera, and close to 60 kg on the bench.</td>
 <td>BMG specification page; Thermo brochure COL32288.</td>
 </tr>
 <tr>
@@ -452,7 +452,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The Varioskan corrects detector drift by recalibrating; nothing is cooled.</strong></td>
 <td><strong>No cooling</strong>; the reader heats only, from 3 °C above the room. A reference channel corrects every flash for lamp drift.</td>
 <td><strong>No cooling</strong>; the floor is 4 °C above the room. Detector drift is handled by recalibration: every luminescence calibration adds a dark-level check <strong>“to compensate for possible electronic component and photomultiplier signal level drift.”</strong></td>
-<td></td>
+<td>Drift is handled by measuring it, on a clock, during the run.</td>
 <td>BMG specification page; field experience; Thermo SkanIt Software 4.1 Technical Manual (2015); Thermo Varioskan LUX Technical Manual N16045 Rev 2.3 (2023).</td>
 </tr>
 </tbody>
@@ -473,7 +473,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus injects at the measurement position, through clear tubing. The Varioskan has two dispensing positions, and with the head in the wrong one the plate moves between dispensing and reading.</strong></td>
 <td>Up to two injectors, <strong>3–500 µL per well at up to 420 µL/s.</strong> <strong>Injection is at the measurement position</strong>, so a flash signal is read where it is triggered. The user fits the injection needle made for that position, a no-cost part. Tubing is internal, <strong>clear and user-replaceable.</strong> After a back-flush to the bottle, the dead volume left in the line is <strong>&lt;30 µL</strong>.</td>
 <td>One or two dispensers and <strong>two dispensing positions</strong>, F and L; the user places the dispensing head in one of them, and luminescence reads need L. With the head in the wrong position the reader dispenses, then moves the plate before it reads: <strong>“an extra plate movement… This may cause minor time delays between dispensing and measurement.”</strong> Flash light fades within seconds, so the delay lands on the brightest part of the signal. <strong>No dispensing with a lidded-plate adapter</strong> (the insert that holds a plate with a lid at the right height) <strong>or in 1536.</strong> Dead volume &lt;100 µL.</td>
-<td>The CLARIOstar Plus wins. On the Varioskan the user places the dispensing head for the read mode. Get it wrong and the reader dispenses, moves the plate, then reads, and the delay lands on the brightest part of a flash. On the CLARIOstar Plus a flash is read where it starts. The tubing is clear, so a bubble is seen before it reaches a well, and the reagent left in the line is pumped back to the bottle.</td>
+<td>The CLARIOstar Plus wins. It injects at the measurement position; on the Varioskan a dispensing head in the wrong place means the plate travels before it is read. On the Varioskan the user places the dispensing head for the read mode. Get it wrong and the reader dispenses, moves the plate, then reads, and the delay lands on the brightest part of a flash. On the CLARIOstar Plus a flash is read where it starts. The tubing is clear, so a bubble is seen before it reaches a well, and the reagent left in the line is pumped back to the bottle.</td>
 <td>BMG CLARIOstar Plus specification page; Thermo SkanIt Software 4.1 Technical Manual (2015), pp. 18, 20; Thermo brochure COL32288.</td>
 </tr>
 <tr>
@@ -481,7 +481,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus is certified for HTRF in black and in white plates. The Varioskan reads TR-FRET from a lamp through a fixed 334 nm filter, the two colors in sequence.</strong></td>
 <td>Ultra HTRF/TRF module. <strong>Certified for HTRF in black and in white plates.</strong> BMG’s brochure: <strong>“The ability to measure HTRF in black plates is only prerogative of the most sensitive readers.”</strong> Delta F &gt;880% on the Cisbio control kit (384sv, 20 µL). Xenon flash lamp; the two emission colors are read one after the other.</td>
 <td>Xenon lamp through a <strong>fixed 334 nm</strong> excitation filter. Donor and acceptor are read <strong>one after the other</strong> (sequential reads) through one PMT (the light detector), so the two halves of the ratio come from different moments. TR-FRET and HTRF listed. Certification: Not confirmed. The TRF calibration expires every <strong>10 minutes.</strong></td>
-<td>The CLARIOstar Plus wins.</td>
+<td>The CLARIOstar Plus wins. A lamp, one fixed excitation filter, and donor and acceptor read at different moments.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo Varioskan LUX Technical Manual N16045 Rev 2.3 (2023), p. 50.</td>
 </tr>
 <tr>
@@ -489,7 +489,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The Varioskan excites Alpha with an LED; it has no laser and no cooling.</strong></td>
 <td>Alpha is excited by a <strong>680 nm laser module: &lt;5 pM / &lt;100 amol P-Tyr-100 (384sv, 20 µL).</strong> It can be bought with the reader or added later.</td>
 <td>LED excitation at 680 nm; no laser. Emission filters 400–660 nm. Sensitivity spec <strong>&lt;100 amol.</strong> <strong>No cooling</strong>, and the Alpha calibration expires every <strong>10 minutes</strong>, so a longer run has to leave time to recalibrate.</td>
-<td>The CLARIOstar Plus has the laser.</td>
+<td>The CLARIOstar Plus has the laser. Alpha here runs from an LED, at whatever temperature the chamber reaches, on a calibration that expires every ten minutes.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo Varioskan LUX Technical Manual N16045 Rev 2.3 (2023), p. 50.</td>
 </tr>
 <tr>
@@ -497,7 +497,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The Varioskan has no FP.</strong></td>
 <td>Standard, with instant polarizer switching. FP-UV option to 240 nm.</td>
 <td><strong>Not offered</strong>, and by user reports <strong>never can be.</strong></td>
-<td>The CLARIOstar Plus wins; the Varioskan has no FP.</td>
+<td>The CLARIOstar Plus wins; the Varioskan has no FP. A lab that adds a binding assay later buys a second reader.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo brochure COL32288; Varioskan LUX teardown analysis (undated).</td>
 </tr>
 <tr>
@@ -505,7 +505,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus scans fluorescence, luminescence and TRF spectra through its monochromators and takes absorbance spectra in one flash. The Varioskan reads fluorescence spectra through an emission slit fixed at 12 nm.</strong></td>
 <td>Absorbance: the full spectrum from every flash. Fluorescence, luminescence and TRF spectra through the LVF monochromators, in 1 nm steps, at any bandwidth.</td>
 <td>Scans absorbance, fluorescence, luminescence and TRF, including “kinetic spectra.” Absorbance spectrum: &lt;2.2 s per well per 100 nm at 2 nm steps. Fluorescence and TRF spectra are read through the emission slit <strong>fixed at 12 nm</strong> wide, so spectral detail narrower than that blurs. Field notes from 2011 on the earlier Varioskan: very slow wavelength switching.</td>
-<td></td>
+<td>Spectra are available in four modes; in fluorescence, anything narrower than 12 nm blurs.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), pp. 53, 59; Competitive email thread (2011).</td>
 </tr>
 <tr>
@@ -513,7 +513,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The Varioskan reads far-red dyes through the monochromator only, with the emission slit fixed at 12 nm.</strong></td>
 <td>With the red-shifted PMT option: LVF monochromator to <strong>840 nm</strong>, filters to 900 nm, and the tunable dichroic follows the wavelength to 760 nm.</td>
 <td>Emission reads to 840 nm, <strong>monochromator only</strong> (its filters serve luminescence, Alpha, BRET and TRF; none serves fluorescence), through an emission slit <strong>fixed at 12 nm</strong> wide, so the reader can't open the band to gather more light from a dim far-red dye. Far-red sensitivity <strong>not published.</strong></td>
-<td></td>
+<td>A dim far-red dye gets a 12 nm window and no filter to fall back on.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), p. 51.</td>
 </tr>
 <tr>
@@ -521,7 +521,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus reads 16 two-microliter samples with a full spectrum for each. Thermo’s micro-volume plate can’t be shaken in the Varioskan.</strong></td>
 <td><strong>LVis plate: 16 spots, 2 µL</strong>, full 220–1000 nm spectrum per spot, plus a cuvette port.</td>
 <td>Reads small-volume samples on Thermo's µDrop plate. SkanIt: <strong>“Do not use shaking with the Thermo Scientific μDrop plate,”</strong> so samples on it can't be mixed in the reader.</td>
-<td></td>
+<td>Samples on the micro-volume plate can’t be mixed in the reader.</td>
 <td>BMG specification page; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), p. 62.</td>
 </tr>
 <tr>
@@ -550,7 +550,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus’s monochromator path needs no parts, and its filters load in slides the software identifies. Changing a Varioskan filter is a five-step job inside the instrument, with a special pick-up tool.</strong></td>
 <td>Filters and their dichroics load in slides the software identifies, so the software knows what is fitted. The LVF monochromators (320–740 nm) and the Linear Variable Dichroic (340–740 nm) need nothing fitted at all.</td>
 <td><strong>Changing a filter is a five-step job inside the instrument, with a special tool.</strong> Luminescence, Alpha and TRF filters sit in a nest inside the LAT module (the Luminescence, AlphaScreen and TRF unit). To change one: open the dispenser cover and the module cover, open the nest lid, loosen the screw, and <strong>“Use the filter pick-up tool to place the filter…”</strong> Fit a new LAT module and the user calibrates it: <strong>“You must run the calibration.”</strong> After cleaning or service the module needs a separate alignment “to minimize crosstalk from adjacent wells.” Thermo’s figure shows the tool: a pen-sized <strong>filter pick-up tool</strong> lowering the filter into the nest, then <strong>“Tighten the filter wheel screw.”</strong> BRET, luminescence and Alpha all depend on these filters.</td>
-<td>The CLARIOstar Plus wins. Open the dispenser cover and the module cover, open the nest lid, loosen the screw, lower the filter in with the pick-up tool, tighten the screw. BRET, luminescence and Alpha all depend on those filters. A new module then needs the user’s own calibration, and after cleaning or service a separate alignment to keep crosstalk down.</td>
+<td>The CLARIOstar Plus wins. Its filters slide in and are recognized; a Varioskan filter change is five steps inside the instrument with a special tool. Open the dispenser cover and the module cover, open the nest lid, loosen the screw, lower the filter in with the pick-up tool, tighten the screw. BRET, luminescence and Alpha all depend on those filters. A new module then needs the user’s own calibration, and after cleaning or service a separate alignment to keep crosstalk down.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo SkanIt Software 4.1 Technical Manual (2015), pp. 21–22, 117; Varioskan LUX teardown analysis (undated); Thermo Varioskan LUX User Manual N16044 Rev 1.4 (2023), Figure 25.</td>
 </tr>
 <tr>
@@ -558,7 +558,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>BMG’s software has no license and installs on any number of PCs. SkanIt has no license limit, but Part 11 is a separate edition and activation needs a code emailed from Thermo.</strong></td>
 <td><strong>License-free:</strong> the control and analysis software installs on any number of PCs, so every analyst can have a copy. <strong>21 CFR Part 11 compliance is available</strong> with no per-seat or per-run fee. Multi-user control software for shared labs.</td>
 <td><strong>“No annual fee”</strong> and <strong>“No limit on the number of licenses,”</strong> so every analysis PC in the lab can have a copy. <strong>Part 11 is a second product:</strong> electronic signature, audit trail and access control live only in the <strong>Drug Discovery Edition.</strong> Its login is the user's Windows account, so password policy is <strong>“the responsibility of the end user organization,”</strong> and so are validation and user training. Activation needs a code emailed from Thermo. SkanIt 4.0 and 4.1 <strong>“cannot be installed in parallel on the same computer,”</strong> so one PC can't run instruments on both versions.</td>
-<td>Even on installations. With BMG’s software every analyst can have a copy at a desk, a replacement PC is an install, and nobody counts seats.</td>
+<td>Even on installations. Free copies on every PC is the Varioskan’s best point. Regulated labs buy a different edition and own its validation, training and password policy. With BMG’s software every analyst can have a copy at a desk, a replacement PC is an install, and nobody counts seats.</td>
 <td>BMG specification page; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), pp. 1, 4, 6, 128–130; Varioskan LUX teardown analysis (undated).</td>
 </tr>
 <tr>
@@ -566,7 +566,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus needs no plate adapters. Every plate change on the Varioskan is a hardware change: ten adapters, chosen by plate and by lid.</strong></td>
 <td>No adapters needed: any plate’s geometry is defined in software.</td>
 <td><strong>Every plate change is a hardware change.</strong> An adapter is a loose insert that sits in the plate tray under the plate, and <strong>“Adapters lift the plates to the optimum height for measuring and dispensing.”</strong> <strong>“Always use a plate adapter with a universal tray.”</strong> SkanIt's adapter table runs to ten rows, by well count <strong>and by lid</strong>. The operator must <strong>“check that the correct plate adapter is in the plate tray”</strong> and <strong>“Ensure that the plate type, tray, adapter and the SkanIt Software plate template match.”</strong> Fitting one: “It may be a tight fit.” Thermo sells a <strong>“Storage Holder for Plate Adapters”</strong> (N16443) for the ones not in use. The software checks the chosen plate template against the fitted adapter; what happens on a mismatch isn't documented. Field experience: the wrong adapter puts the plate at the wrong height, so <strong>the plate hits the optics, or the read is misfocused</strong>, and every new user needs <strong>training.</strong> Thermo’s own Table 2 lists the ten: 96 with and without lid, 384 with and without lid, 96 PCR, 6–48 with and without lid, 1536, and the robotic tray with and without adapter. <strong>Only five support dispensing, and none of the lidded ones.</strong> Thermo’s Figure 2-18 shows the robotic adapter held down with <strong>washers and four retaining screws</strong>, so switching away from it is a tool job.</td>
-<td>The CLARIOstar Plus wins. What if a new student forgets to put the adapter in, or forgets to take the last one out? By field experience the plate strikes the optics or the read is misfocused. Thermo’s own table lists ten adapters, only five support dispensing, none of the lidded ones do, and the robotic one is held down with four screws. Thermo sells a holder to store the ones not in use.</td>
+<td>The CLARIOstar Plus wins. It takes any plate and focuses on it; the Varioskan needs the right one of ten adapters under every plate. What if a new student forgets to put the adapter in, or forgets to take the last one out? By field experience the plate strikes the optics or the read is misfocused. Thermo’s own table lists ten adapters, only five support dispensing, none of the lidded ones do, and the robotic one is held down with four screws. Thermo sells a holder to store the ones not in use.</td>
 <td>BMG specification page; Thermo SkanIt Software 4.1 Technical Manual (2015), pp. 20–21; Varioskan LUX User Manual N16044 Rev 1.4 (2023) and Technical Manual N16045 Rev 2.3 (2023); Varioskan LUX teardown analysis (undated); Field experience; Thermo Varioskan LUX User Manual N16044 Rev 1.4 (2023), Table 2 and Figure 2-18.</td>
 </tr>
 <tr>
@@ -574,7 +574,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>In one genomics lab’s own DNA QC test the Varioskan failed the lab’s 20% CV limit at low concentration.</strong></td>
 <td>SelectScience: <strong>4.7 of 5 from 126 reviews</strong>, with a Gold Seal of Quality. Its users score BMG’s after-sales service the same as the reader’s ease of use.</td>
 <td>In one genomics lab's own DNA QC test with PicoGreen, at matched 45 µL, signal over background at the lab's cutoff was <strong>14.5, 5.2 and 15.2</strong> on the Varioskan against 32.9, 29.7 and 31.8 on the reader the lab bought. The lab's summary put the Varioskan <strong>above their 20% CV limit.</strong> Its slide: <strong>“Varioskan does not like Picogreen at low conc.”</strong> Field experience: when an adapter swap leaves the wrong adapter in, <strong>the plate strikes the optics</strong> or the read is <strong>misfocused</strong>, and every new user needs <strong>training</strong> on the adapters.</td>
-<td></td>
+<td>126 public reviews average 4.7 for the CLARIOstar Plus. In one genomics lab’s own trial the Varioskan missed the lab’s precision limit. One lab’s account, in its own slide: the reader missed the lab’s precision limit at the low end of a DNA assay, and the lab bought something else.</td>
 <td>SelectScience CLARIOstar Plus page, captured October 2026; BMG LABTECH news, SelectScience Seals of Quality; Customer-authored slides and demo report (2025); Field experience.</td>
 </tr>
 <tr>
@@ -582,7 +582,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The Varioskan’s calibrations expire every ten minutes and every hour, in the middle of a run.</strong></td>
 <td>None found in the documents reviewed. The software has no license or seat count, and the injectors are syringe-driven with clear, user-replaceable tubing.</td>
 <td>The luminescence calibration <strong>expires every 10 minutes</strong> and the absorbance calibration every hour, so a longer run recalibrates partway. Software activation needs a code emailed from Thermo, and Part 11 is a separately sold edition.</td>
-<td>A kinetic longer than ten minutes has gaps where the reader is checking itself instead of the plate.</td>
+<td>Nothing on the CLARIOstar Plus counts down. The Varioskan’s calibrations run out every ten minutes and every hour, mid-run. A kinetic longer than ten minutes has gaps where the reader is checking itself instead of the plate.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Thermo SkanIt Software 4.1 Technical Manual (2015), pp. 49–50.</td>
 </tr>
 <tr>
@@ -590,7 +590,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus comes in one performance grade. A letter missing from a Varioskan catalog code is a mode the customer doesn’t get.</strong></td>
 <td>One specification sheet, and it describes what is quoted: each detection mode is a module, and each module comes at one performance grade.</td>
 <td>Each mode is a letter in the catalog code: L luminescence, A Alpha, T TRF, D dispensers, G gas. <strong>A letter missing from the quoted code is a mode the customer doesn't get.</strong> Part 11 needs the <strong>Drug Discovery Edition</strong>, a separate software line, so the quote has to name it. The storage holder for the loose plate adapters is its own part (N16443).</td>
-<td>The CLARIOstar Plus specification sheet describes the reader on the quote.</td>
+<td>Check the quoted code letter by letter, and check that the Part 11 software edition and the adapter holder are on it. The CLARIOstar Plus specification sheet describes the reader on the quote.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), p. 1; Varioskan LUX User Manual N16044 Rev 1.4 (2023).</td>
 </tr>
 <tr>
@@ -598,7 +598,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The Varioskan’s optics never move, and its manual and technical note date to 2015.</strong></td>
 <td>Same optical approach as BMG’s PHERAstar FSX, with near-identical software, so a method built on one runs on the other.</td>
 <td><strong>The optics never move; a loose adapter under the plate sets its height.</strong> The LUX tech note and the SkanIt 4.1 manual both date to 2015. A 2022 competitive view of Thermo: “They haven't released a new reader in years… Hard to stay in the game when you're out of practice.” A field manager in 2015: “we never see Thermo readers.”</td>
-<td></td>
+<td>The documents a buyer is handed in 2026 were written in 2015.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Thermo SkanIt Software 4.1 Technical Manual (2015), p. 20; Field correspondence (2015); Competitive analysis email (2022); Thermo note AN_MRAutoRange (2015).</td>
 </tr>
 <tr>
@@ -606,7 +606,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The Varioskan reads every ratio in two passes through one detector.</strong></td>
 <td>Two-color ratios are read one after the other (one detector at a time). Absorbance takes its reference wavelength from the same flash, and the gain is set per well inside the read.</td>
 <td>One PMT for every mode, so every two-color ratio is two reads in sequence, TR-FRET included.</td>
-<td></td>
+<td>Every ratio assay takes two trips across the plate, TR-FRET included.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo Varioskan LUX Technical Manual N16045 Rev 2.3 (2023).</td>
 </tr>
 <tr>
@@ -614,7 +614,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus needs no warm-up before the first read. A Varioskan kinetic has to leave room for a recalibration every ten minutes.</strong></td>
 <td><strong>None.</strong> No warm-up or settling time is needed before the first read (field experience).</td>
 <td>A long kinetic has to leave room for a recalibration every ten minutes. Warm-up time: not confirmed.</td>
-<td></td>
+<td>A kinetic point can’t fall where a recalibration is due, so the timing of a long run is planned around the reader.</td>
 <td>Field experience; Thermo SkanIt Software 4.1 Technical Manual (2015).</td>
 </tr>
 <tr>
@@ -622,7 +622,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>Thermo’s Part 11 table puts software validation and user training on the customer.</strong></td>
 <td>Not confirmed. Ask BMG service for the validation interval, turnaround and loaner policy in writing.</td>
 <td>Validation plates and service terms: Not confirmed. Thermo's Part 11 table puts validation and training on the customer: <strong>“the end user organization is always responsible for validating the software for his/her intended use,”</strong> and <strong>“The training of the users of the software is the responsibility of the end user organization.”</strong></td>
-<td></td>
+<td>Validating the software and training its users are the customer’s job, in Thermo’s own table.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Thermo SkanIt Software 4.1 Technical Manual (2015), pp. 128–130.</td>
 </tr>
 <tr>
@@ -630,7 +630,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>Fluorescence intensity on the Varioskan has no filter option.</strong></td>
 <td>Custom filters accepted, including for luminescence. Lead time: Not confirmed.</td>
 <td>Emission filters for luminescence, Alpha and TRF are “available for purchase,” fitted by the user with a pick-up tool and typed into SkanIt's filter table. <strong>Fluorescence intensity has no filter option</strong>, so a dye the monochromator reads poorly has no filter fallback. Lead time: Not confirmed.</td>
-<td></td>
+<td>A dye the monochromator reads poorly stays poorly read; no filter can be ordered for fluorescence.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), pp. 21–22, 119.</td>
 </tr>
 <tr>
@@ -654,7 +654,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>Varioskan filters sit in a nest inside the instrument and are changed with a pick-up tool.</strong></td>
 <td>No filter cubes.</td>
 <td>No filter cubes. Filters for luminescence, Alpha and TRF sit in a nest inside the LAT module and are changed with a pick-up tool.</td>
-<td></td>
+<td>No cubes to buy; filter changes happen inside the instrument with a tool.</td>
 <td>BMG CLARIOstar Plus brochure and specification page.</td>
 </tr>
 </tbody>
@@ -675,7 +675,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The Varioskan’s plate times are one flash per well on a moving carrier, with no detection limit given at that speed.</strong></td>
 <td>Flying mode (read without stopping at each well), 1 flash per well: <strong>8 s (96), 15 s (384), 28 s (1536).</strong> At 10 flashes per well: 19 s, 57 s, 3 min 4 s. Flying mode runs at a fixed gain; standard reads use EDR, which adds no time.</td>
 <td><strong>Fast plate reads:</strong> 96 in 15 s, 384 in 45 s, 1536 in 135 s, as “minimum times.” Those are one flash per well, where “the plate carrier does not stop at the measurement position.” Detection limit at that speed: <strong>not published.</strong> A long kinetic read has to leave room for the recalibration that comes due every <strong>10 minutes.</strong></td>
-<td></td>
+<td>The 15-second plate is one flash per well on a moving carrier. Thermo doesn’t say what the reader can detect at that speed.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo note AN_MRAutoRange (2015); Thermo Varioskan LUX Technical Manual N16045 Rev 2.3 (2023), p. 50.</td>
 </tr>
 <tr>
@@ -683,7 +683,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus takes a stacker and barcode readers. The Varioskan’s robotic adapter is screwed down, and swapping back to another adapter is a tool job.</strong></td>
 <td>Stacker; up to two barcode readers; robot-compatible.</td>
 <td>Five technologies in one chassis: absorbance, fluorescence, luminescence, TRF and Alpha from one instrument. Built-in safety checks on plate, prime, volume, position and shaker catch setup mistakes before they cost a run. Software on any number of PCs. Automation takes its own robotic-tray adapter, and a lidded plate there means <strong>“Remove the plate adapter when using a plate with a lid on a robotic tray.”</strong> User reports: the automation adapter means <strong>“you can't use any of the other adapters without a complicated process.”</strong></td>
-<td></td>
+<td>Five modes in one chassis suits a robot. The robotic adapter is screwed down, so going back to hand-loaded plates is a tool job.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Thermo brochure COL32288; Thermo SkanIt Software 4.1 Technical Manual (2015), p. 20; Varioskan LUX teardown analysis (undated).</td>
 </tr>
 <tr>
@@ -691,7 +691,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus sets its monochromators from the dye’s name. A walk-up Varioskan user picks the plate template and fits the matching adapter.</strong></td>
 <td>PC only. Multi-user control software. The Fluorophore Toolbox sets the monochromators from the dye name, so a walk-up user only needs the dye name.</td>
 <td><strong>Runs from a PC only; there is no screen on the instrument.</strong> A walk-up user has to pick the plate template in the software and fit the matching adapter (the loose insert that sets the plate's height) for that plate and lid. Field experience: new users need <strong>training</strong> to get it right, and a wrong adapter means <strong>the plate hits the optics</strong> or the read <strong>misfocuses.</strong></td>
-<td></td>
+<td>A new user has two chances to get it wrong before the read: the template and the adapter. The wrong adapter misfocuses the read or puts the plate into the optics.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo SkanIt Software 4.1 Technical Manual (2015), p. 20; Field experience.</td>
 </tr>
 <tr>
@@ -699,7 +699,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus controls gas at the read position and incubates to 65 °C. The Varioskan has no humidity control, and its temperature holds only while the software is connected.</strong></td>
 <td>Gas control (ACU) at the read position, a 65 °C incubation option and long-term shaking. No humidity control or imaging. BMG’s brochure shows a 48-hour multiplexed apoptosis/necrosis run under 5% CO₂.</td>
 <td>Optional gas module; oxygen can't go below 1% (O₂ floor 1%). <strong>No humidity control</strong>, so long live-cell runs rely on a lid against evaporation. Temperature holds only while the software is connected to the instrument.</td>
-<td></td>
+<td>A multi-day run depends on a lid for evaporation and on the PC staying connected for temperature.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo brochure COL32288; Thermo SkanIt Software 4.1 Technical Manual (2015), p. 16.</td>
 </tr>
 <tr>
@@ -707,7 +707,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus scans up to 900 points per well. The Varioskan reads multiple points per well only from below and only in 6- to 96-well plates.</strong></td>
 <td>Autofocus to 0.1 mm. Orbital, spiral and matrix well scans read <strong>up to 900 points per well</strong>, which maps cells that sit unevenly in the well.</td>
 <td>Multipoint reads several points across each well, which evens out a patchy cell layer, but only from below and only in larger wells: <strong>“The Multiple points per well option is for bottom reading 6 to 96 - well plates only.”</strong></td>
-<td>Bacteria settle and cells clump. An orbital, spiral or grid scan of up to 900 points averages across the well.</td>
+<td>Well scanning stops at 96 wells and works only from below. Bacteria settle and cells clump. An orbital, spiral or grid scan of up to 900 points averages across the well.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), p. 52.</td>
 </tr>
 <tr>
@@ -715,7 +715,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus has a 65 °C option, at the read position. The Varioskan heats to 45 °C.</strong></td>
 <td><strong>65 °C</strong> option, at the read position.</td>
 <td>Up to 45 °C.</td>
-<td></td>
+<td>Enough for 37 °C work; nothing above 45.</td>
 <td>BMG specification page; Thermo product page (fetched Sept 2026).</td>
 </tr>
 <tr>
@@ -723,7 +723,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus combines detection modes in one protocol and reads up to eight absorbance wavelengths per flash. The Varioskan reads each wavelength pair in turn through one detector.</strong></td>
 <td>Multiple detection modes in one protocol; up to eight absorbance wavelengths per flash; luminescence and fluorescence multiplexed in one kinetic.</td>
 <td>A protocol can read several wavelength pairs per well, one pair after another through one PMT (the light detector), so each color is measured at a different moment.</td>
-<td></td>
+<td>Several colors per well, each measured at a different moment.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo SkanIt Software 4.1 Technical Manual (2015), p. 51.</td>
 </tr>
 </tbody>
@@ -744,7 +744,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>BMG prints each CLARIOstar Plus sensitivity as a limit, with plate, volume, dye and the method. Thermo’s chart shows seven decades of fluorescein; its product page commits to six.</strong></td>
 <td>Every sensitivity spec is a <strong>“&lt;”</strong> figure with plate, volume and dye, and the LOD method is printed: 3 × SD of blank over slope.</td>
 <td>Thermo's tech note, Figure 3, shows fluorescein with “a continuous linear dynamic range over seven orders of magnitude.” The product page commits to FI <strong>“&gt; 6 decades.”</strong> The seven-decade figure on the product page belongs to luminescence, so the picture is one decade better than the fluorescence spec.</td>
-<td>A figure printed as a limit, with its conditions, is one a buyer can write into an acceptance test.</td>
+<td>The chart is one decade better than the specification. The seven-decade figure belongs to luminescence. A figure printed as a limit, with its conditions, is one a buyer can write into an acceptance test.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo note AN_MRAutoRange (2015); Thermo product page (fetched Sept 2026).</td>
 </tr>
 <tr>
@@ -752,7 +752,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>Thermo’s auto-range note compares the Varioskan’s automatic mode with an unnamed reader’s manual mode.</strong></td>
 <td>This is the instrument a 2023 Tecan sales slide argued against, saying LVFs give “less defined peaks.” Its LVF edges slide continuously, and the bandwidth is whatever the user sets, 8 to 100 nm.</td>
 <td>Tech note Figure 4 sets “Varioskan LUX – <strong>automatic</strong> dynamic range setting” against an unnamed <strong>“Reader X – manual setting”</strong>, drawn twice, one setting optimal for high concentrations and one for low. Reader X is never shown in an automatic mode. Annotation: “About 100 fold loss in sensitivity.” No plate, volume, wavelengths, flashes or error bars.</td>
-<td></td>
+<td>Thermo’s comparison sets its automatic mode against another reader’s manual one, with no plate, volume or error bars. The other reader is never shown in automatic.</td>
 <td>BMG CLARIOstar Plus brochure. Tecan presentation slide forwarded by a customer (April 2023); Thermo note AN_MRAutoRange (2015), still on Thermo's server in Sept 2026.</td>
 </tr>
 <tr>
@@ -760,7 +760,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus is one chassis with options at a single grade. The Varioskan’s modes are set by letters in its catalog code, and Part 11 needs a separately sold software edition.</strong></td>
 <td>One chassis. Detection modes and accessories are line items, each at one grade, most of them add-later.</td>
 <td>One chassis; the modes a unit has are set by letters in its catalog code. Part 11 needs the separately sold <strong>Drug Discovery Edition</strong> of the software. Below the LUX since 2024: the Varioskan ALF, which a first read called “Pretty low end.”</td>
-<td></td>
+<td>The catalog code decides what the unit can do, and regulated software is a separate purchase.</td>
 <td>BMG CLARIOstar Plus brochure and specification page; Thermo product page VLBL00D0 and brochure COL32288 (fetched Sept 2026); Thermo SkanIt Software 4.1 Technical Manual (2015), p. 1; Field email (Oct 2024).</td>
 </tr>
 <tr>
@@ -768,7 +768,7 @@ https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-compari
 <td><strong>The CLARIOstar Plus is certified for HTRF in black and in white plates. Thermo’s Varioskan figures carry no crosstalk, CV or volume.</strong></td>
 <td>HTRF certified in <strong>black and white</strong> plates. Sensitivity plates named on every line (384sv or 384g).</td>
 <td>Each sensitivity figure names a plate; <strong>nothing on crosstalk, CV or volume</strong>, so precision can't be judged from the spec.</td>
-<td></td>
+<td>A sensitivity figure with no CV says how little the reader can see and nothing about how repeatably.</td>
 <td>BMG CLARIOstar Plus brochure; Thermo product page (fetched Sept 2026).</td>
 </tr>
 </tbody>

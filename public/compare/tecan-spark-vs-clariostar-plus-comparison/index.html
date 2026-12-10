@@ -179,7 +179,7 @@
 <td data-label="The finding"><strong>From below, the Spark is 11 to 22 times less sensitive than from above. The CLARIOstar Plus’s tunable dichroic also works from below.</strong></td>
 <td data-label="Tecan Spark">Enhanced monochromator, same plate and volume: ≤20 amol top, <strong>≤220 bottom (11× worse).</strong> Standard monochromator: 50 against 800 amol (16× per well, 8× as a concentration; the two figures use different volumes). Filters lose more: 25 against 500 (standard), 8 against 180 (enhanced).</td>
 <td data-label="CLARIOstar Plus">Monochromator: <strong>&lt;150 amol / &lt;3.0 pM</strong> fluorescein (384g, 50 µL). Filters: &lt;50 amol / &lt;1.0 pM, same plate and volume.</td>
-<td data-label="What it means">The CLARIOstar Plus wins from below. Adherent cells, and any plate read with its lid on, are read from below. On the Spark that read gives up an order of magnitude: on the standard monochromator the limit goes from 50 amol of fluorescein per well to 800. User reports say the dichroic serves the top optics only. A lidded plate or a layer of adherent cells is read from below through the same matched mirror the top read uses.</td>
+<td data-label="What it means">The CLARIOstar Plus wins from below, where its tunable mirror still works. The Spark gives up a factor of 11 to 22. Adherent cells, and any plate read with its lid on, are read from below. On the Spark that read gives up an order of magnitude: on the standard monochromator the limit goes from 50 amol of fluorescein per well to 800. User reports say the dichroic serves the top optics only. A lidded plate or a layer of adherent cells is read from below through the same matched mirror the top read uses.</td>
 <td data-label="Source">Tecan Spark 10M spec sheet (2015); Tecan Spark Cyto brochure (2019), pp. 14–15; BMG CLARIOstar Plus brochure.</td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@
 <td data-label="The finding"><strong>The Spark has one fluorescence detector, so every two-color ratio is two reads. The CLARIOstar Plus gives luminescence and Alpha their own low-noise detector, and fluorescence a red-sensitive one.</strong></td>
 <td data-label="Tecan Spark"><strong>One fluorescence detector (PMT)</strong>, one luminescence PMT that does <strong>“single photon counting,”</strong> and a photodiode for absorbance. So every two-color fluorescence ratio is two reads, one after the other. Bright luminescence is handled with gray filters that dim the light 10× to 1,000× (OD1–OD3).</td>
 <td data-label="CLARIOstar Plus"><strong>A dedicated low-noise PMT for luminescence and Alpha, and a red-sensitive PMT for fluorescence</strong>, sensitive to 900 nm. Both are in the standard configuration; the red PMT can be left out of a build that doesn’t need it. A <strong>CCD spectrometer</strong> for absorbance.</td>
-<td data-label="What it means">A red-sensitive tube is noisier in the dark, and a low-noise tube is weak in the red. One detector for every mode gives up one or the other. Two detectors let each mode have the right one.</td>
+<td data-label="What it means">Both give luminescence its own low-noise detector; the CLARIOstar Plus’s also serves Alpha. Fluorescence ratios take two reads, and a bright luminescence well is handled by sliding a gray filter in front of it. A red-sensitive tube is noisier in the dark, and a low-noise tube is weak in the red. One detector for every mode gives up one or the other. Two detectors let each mode have the right one.</td>
 <td data-label="Source">Tecan Spark manual (2024); Tecan Application Note <a href="https://www.tecan.com/hubfs/HubDB/Te-DocDB/pdf/AN_Implementation-of-NanoBRET-Assay-Technology-in-the-Spark-multimode-reader_400820.pdf">400820</a> (2018); BMG specification page; Field experience.</td>
 </tr>
 <tr>
@@ -243,7 +243,7 @@
 <td data-label="The finding"><strong>The Spark shakes the plate at its incubation position, away from the optics. The CLARIOstar Plus shakes the plate where it reads it.</strong></td>
 <td data-label="Tecan Spark">Linear, orbital and double orbital, <strong>1–6 mm</strong> in 0.5 mm steps, up to an hour. Tecan’s manual: <strong>“the plate must be placed in incubation position while shaking or waiting.”</strong> Temperature uniformity is specified there and nowhere else.</td>
 <td data-label="CLARIOstar Plus">Linear, orbital and double orbital, <strong>100–700 rpm.</strong> The orbit scales with speed, and the user sets the time. Shaking happens at the read position. A long-term shaking option serves growth curves and aggregation work. BMG certified CLARIOstar Plus readers after <strong>180 days of continuous shaking</strong>.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">The plate can’t be shaken where it is read, so every shake is a trip away from the optics and back.</td>
 <td data-label="Source">Tecan Spark manual (2024), §4.3 and NOTE box; Tecan Spark 10M spec sheet (2015); BMG CLARIOstar Plus brochure and specification page; BMG long-term shaking certificate (2019).</td>
 </tr>
 <tr>
@@ -283,7 +283,7 @@
 <td data-label="The finding"><strong>The Spark reaches 1536 wells only with the enhanced modules, and its standard luminescence stops at 384. The CLARIOstar Plus reads 6- to 1536-well plates, with luminescence in every format.</strong></td>
 <td data-label="Tecan Spark">1- to 1536-well with the enhanced modules. <strong>Standard luminescence stops at 384.</strong> The Spark Cyto stops at 384 altogether, and the 2015 Spark 10M sheet lists 1- to 384-well.</td>
 <td data-label="CLARIOstar Plus">6- to 1536-well, and any other plate can be defined by the user. LVis plate for 2 µL samples. Luminescence is read in every format.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">1536-well work means the enhanced modules, and a Spark Cyto never gets there.</td>
 <td data-label="Source">Tecan Spark manual (2024); Tecan Spark 10M spec sheet (2015); Tecan Spark Cyto brochure (2019); BMG specification page.</td>
 </tr>
 </tbody>
@@ -304,7 +304,7 @@
 <td data-label="The finding"><strong>Tecan credits the Spark’s sensitivity to its dichroic mirrors, and the standard Spark has one, at fluorescein green. The CLARIOstar Plus’s dichroic tunes with the monochromator, at every wavelength from 340 to 740 nm.</strong></td>
 <td data-label="Tecan Spark">Tecan: <strong>“Combining QuadX Monochromators with dichroic mirrors gives the Spark reader industry-leading sensitivity.”</strong> Standard module: <strong>“50%; 510 nm dichroic”</strong> (brochure); <strong>“2 mirror positions: 50% mirror, 510 Dichroic”</strong> (manual). <strong>One dichroic, at fluorescein green.</strong> Enhanced: 510, 560 and 625 nm built in. Five more (410, 430, 458, 593, 660 nm) are <strong>“user-selectable” parts, shipped in “a metal box… (including Allen key for installation).”</strong> Away from the fitted colors the light goes through the 50% mirror, which PerkinElmer’s manual says collects <strong>“only 25% of the possible emission signal.”</strong></td>
 <td data-label="CLARIOstar Plus"><strong>Linear Variable Dichroic, 340–740 nm</strong> (340–760 nm with the red-shifted PMT). A dichroic mirror sends excitation light down to the plate and lets the emitted light back up to the detector. This one changes color along its length, and the reader slides it to match whatever wavelength the user sets: it moves with the wavelength, on every read, with nothing to buy or fit. Patented by BMG.</td>
-<td data-label="What it means">The CLARIOstar Plus wins. A dichroic mirror steers excitation light down to the sample and lets the emission back up to the detector. Tecan says that mirror is where the Spark’s sensitivity comes from, and its printed fluorescein figures are measured through it. A lab that reads fluorescein gets those figures. A lab that reads a red protein, a coumarin or a FRET pair on the standard module reads through the half-silvered mirror, at a quarter of the light or less, or buys a mirror for each dye, fits it with an Allen key and keeps a record of which one is in. Ask Tecan for the detection limit at your dye, and which mirror was fitted when it was measured. On the CLARIOstar Plus the mirror is a strip whose color changes along its length, and the reader slides it to the wavelength the user sets. Every dye gets a matched mirror, including the next one the lab adopts, with nothing bought, fitted, stored or logged.</td>
+<td data-label="What it means">The CLARIOstar Plus wins, on Tecan’s own argument: Tecan credits the Spark’s sensitivity to its dichroic, the standard Spark has one, and the CLARIOstar Plus has one for every wavelength. A dichroic mirror steers excitation light down to the sample and lets the emission back up to the detector. Tecan says that mirror is where the Spark’s sensitivity comes from, and its printed fluorescein figures are measured through it. A lab that reads fluorescein gets those figures. A lab that reads a red protein, a coumarin or a FRET pair on the standard module reads through the half-silvered mirror, at a quarter of the light or less, or buys a mirror for each dye, fits it with an Allen key and keeps a record of which one is in. Ask Tecan for the detection limit at your dye, and which mirror was fitted when it was measured. On the CLARIOstar Plus the mirror is a strip whose color changes along its length, and the reader slides it to the wavelength the user sets. Every dye gets a matched mirror, including the next one the lab adopts, with nothing bought, fitted, stored or logged.</td>
 <td data-label="Source">Tecan Spark brochure 399950 (2017); Spark Cyto brochure (2019), p. 14; Spark Reference Guide (“Installing the Custom Dichroic Mirror”); Tecan Technical Note 398695 (2018), Table 2; Field experience; Tecan Spark brochure 399950 V1.3 (2017), pp. 3, 10; Spark Reference Guide 30124664 V2.2 (2024), p. 165; PerkinElmer EnVision manual; BMG CLARIOstar Plus brochure (2019) and specification page (Sept 2026).</td>
 </tr>
 <tr>
@@ -312,7 +312,7 @@
 <td data-label="The finding"><strong>On the Spark a new dye color can mean a new mirror, bought and fitted by the user. On the CLARIOstar Plus a new dye is a name picked in software.</strong></td>
 <td data-label="Tecan Spark"><strong>Away from the fitted mirror colors, the light goes through a 50% mirror</strong>: a plain half-silvered mirror that sends half the excitation light down and lets half of the emitted light back up. <strong>At best a quarter of the light survives</strong> (calculated). On the standard module that is every dye away from 510 nm, fluorescein green. The alternative is a part: five other dichroics are sold as <strong>“user-selectable”</strong> options, shipped in <strong>“a metal box… (including Allen key for installation),”</strong> and fitted by the customer. <strong>A new luciferase or dye 10 nm away can mean a new part.</strong> A two-, three- or four-dye assay needs a mirror for each dye, and the slide has a fixed number of positions. Someone in the lab also ends up keeping the mirror box, the Allen key and the record of which mirror is in.</td>
 <td data-label="CLARIOstar Plus"><strong>A new dye color is a new number in the software.</strong> The user types the excitation and emission wavelengths in 1 nm steps, or picks the dye by name in the Fluorophore Toolbox, and both LVF monochromators and the Linear Variable Dichroic move to match. No part to buy, no mirror to fit. Across 340–740 nm (340–760 nm with the red-shifted PMT) the dichroic is matched to the dye at every setting, and the bandwidth can be set anywhere from 8 to 100 nm: wide for more light from a dim dye, narrow to separate close colors. For filter reads, filters and their dichroics sit in slides the software identifies.</td>
-<td data-label="What it means">The CLARIOstar Plus wins. A monochromator is bought so that a new wavelength is a number typed into software. On the Spark that is true of the gratings and stops at the mirror. With four dyes in the lab, someone decides which mirrors to buy, checks how many the slide holds, swaps them between users and answers for the plate that was read through the wrong one. On the CLARIOstar Plus the user picks the dye or types the wavelengths, and both monochromators and the mirror move to match. A four-dye assay is four settings in one protocol.</td>
+<td data-label="What it means">The CLARIOstar Plus wins. A new dye is a name in software; on the Spark it can be a mirror to order, fit with an Allen key and type in. A monochromator is bought so that a new wavelength is a number typed into software. On the Spark that is true of the gratings and stops at the mirror. With four dyes in the lab, someone decides which mirrors to buy, checks how many the slide holds, swaps them between users and answers for the plate that was read through the wrong one. On the CLARIOstar Plus the user picks the dye or types the wavelengths, and both monochromators and the mirror move to match. A four-dye assay is four settings in one protocol.</td>
 <td data-label="Source">Tecan Spark brochure 399950 (2017); Spark Cyto brochure (2019), p. 14; Spark Reference Guide (“Installing the Custom Dichroic Mirror”); Field note (2023); Field experience; BMG CLARIOstar Plus brochure (2019) and specification page (Sept 2026).</td>
 </tr>
 <tr>
@@ -320,7 +320,7 @@
 <td data-label="The finding"><strong>The Spark has four gain modes, and Tecan prints a disadvantage under each. The CLARIOstar Plus sets the gain for each well as it reads, with nothing for the user to choose.</strong></td>
 <td data-label="Tecan Spark"><strong>Every one of its four gain modes has a printed “Disadvantages” panel.</strong> Optimal: <strong>“Signals between different runs might not be comparable.”</strong> Extended dynamic range: <strong>“Two consecutive measurement runs with a high and a low amplification,”</strong> and its listed drawback, <strong>“Long measurement times.”</strong> Two passes over the plate means the same well is read twice, at two moments. The other two modes print their own warnings. Manual: <strong>“If signal intensities change the detector might be oversaturated or signals might be lost in the noise.”</strong> Calculated from well: <strong>“If any signal intensities from another well are higher, the detector might be oversaturated.”</strong> And Optimal, the automatic one: <strong>“If signal intensities within one plate are very far spread, certain signals might not be detected any more.”</strong> A kinetic can’t hold its timing when every timepoint is two passes, and with a stacker every plate pays twice. Field experience: gain scaling isn’t usable in rapid kinetics. In practice: a 2023 BRET user says that with NanoLuc <strong>“the system quickly reaches the upper detection limit.”</strong> For a signal changing 5% a minute, two passes two minutes apart disagree by about 10% (estimated).</td>
 <td data-label="CLARIOstar Plus"><strong>Enhanced Dynamic Range (EDR):</strong> before each measurement, a test flash reads the well and the reader picks one of several factory-calibrated gains, inside the delay the read already has. The user never sets a gain, and no time is added. <strong>“8 decades in a single measurement,”</strong> in fluorescence and luminescence, through filters or the monochromator. Works in kinetics, with injectors and with a stacker.</td>
-<td data-label="What it means">The CLARIOstar Plus wins, and the difference shows most in kinetics. Take a dose–response plate with blanks at one end and a bright top standard at the other. With the gain set automatically from the plate, it is set for the bright wells and the dim ones can drop out, and Tuesday’s plate won’t compare with Friday’s. Switch to the extended mode and every well is read twice, a whole plate-time apart, so a kinetic can no longer hold its interval. Whichever mode is used, someone chooses it before the run, when nobody knows yet how bright the wells will get. On the CLARIOstar Plus a test flash reads each well and the reader picks a factory-calibrated gain for it inside the pause the read already takes. Bright and dim wells land on one scale at every timepoint of a kinetic, and one run compares with the next because nobody chose a gain.</td>
+<td data-label="What it means">The CLARIOstar Plus wins, most of all in kinetics: there is no gain mode to choose, where the Spark offers four and Tecan lists a drawback under each. Take a dose–response plate with blanks at one end and a bright top standard at the other. With the gain set automatically from the plate, it is set for the bright wells and the dim ones can drop out, and Tuesday’s plate won’t compare with Friday’s. Switch to the extended mode and every well is read twice, a whole plate-time apart, so a kinetic can no longer hold its interval. Whichever mode is used, someone chooses it before the run, when nobody knows yet how bright the wells will get. On the CLARIOstar Plus a test flash reads each well and the reader picks a factory-calibrated gain for it inside the pause the read already takes. Bright and dim wells land on one scale at every timepoint of a kinetic, and one run compares with the next because nobody chose a gain.</td>
 <td data-label="Source">Tecan SparkControl help screens (2020); Tecan infinite 200 manual (2008), §6.3.2; Field experience; SelectScience reader reviews, captured October 2026; BMG CLARIOstar Plus brochure.</td>
 </tr>
 <tr>
@@ -336,7 +336,7 @@
 <td data-label="The finding"><strong>BRET on the Spark needs the enhanced module, the software picks the filters, and the two colors are read one after the other. The CLARIOstar Plus has the only kind of monochromator in this series that works for luminescence assays, so BRET needs no filters.</strong></td>
 <td data-label="Tecan Spark">Enhanced module only. <strong>Software picks from 38 internal filters; the user can’t.</strong> Center wavelength and bandwidth show up grayed out. Tecan’s NanoBRET note: <strong>“Sequential reads of donor and acceptor… BRET ratios were computed manually.”</strong> The luminescence detector does <strong>“single photon counting,”</strong> on the bright donor channel as well as the dim acceptor. <strong>Promega’s NanoBRET manuals list the instruments they have experience with. The Spark isn’t one.</strong> Luminescence reads are lid off. The gray attenuation filters are positions <strong>“installed on the filter wheel,”</strong> the same two wheels that form the color bands, and SparkControl offers attenuation or filter settings, one or the other, so a color-filtered read has no attenuator (inferred).</td>
 <td data-label="CLARIOstar Plus"><strong>BRET and dual-color luminescence without filters</strong>, read through the LVF monochromator at bandwidths up to 100 nm, with the wavelength set in 1 nm steps across 320–740 nm. A new luciferase pair is a software setting. Custom luminescence filters are also accepted. Promega dual-luciferase certified.</td>
-<td data-label="What it means">The CLARIOstar Plus wins on flexibility. On the Spark the user can’t set the BRET filter bands; the fields are grayed out. NanoBRET’s bright donor is read on a photon counter, a detector that under-reads when the light is too strong, and a color-filtered read can’t use the gray attenuation filters, because they sit on the same wheels as the color filters. Promega’s NanoBRET manual tells users to keep the donor channel from saturating. Ask how the Spark flags a donor well that is too bright. Luciferase light is dim and its peak is 60 to 100 nm wide. A grating monochromator passes 12 to 25 nm on most builds in this series and 50 nm at the most, so it can trace a luminescence spectrum and loses too much light to run the assay. At 100 nm the CLARIOstar Plus’s monochromator takes in most of a luciferase peak, which is why a BRET pair or a multi-color luciferase assay is set up on it by wavelength, with no filter pair to buy for each new luciferase.</td>
+<td data-label="What it means">The CLARIOstar Plus wins on flexibility: any two wavelengths, no module grade to buy and no filters the software chooses for you. On the Spark the user can’t set the BRET filter bands; the fields are grayed out. NanoBRET’s bright donor is read on a photon counter, a detector that under-reads when the light is too strong, and a color-filtered read can’t use the gray attenuation filters, because they sit on the same wheels as the color filters. Promega’s NanoBRET manual tells users to keep the donor channel from saturating. Ask how the Spark flags a donor well that is too bright. Luciferase light is dim and its peak is 60 to 100 nm wide. A grating monochromator passes 12 to 25 nm on most builds in this series and 50 nm at the most, so it can trace a luminescence spectrum and loses too much light to run the assay. At 100 nm the CLARIOstar Plus’s monochromator takes in most of a luciferase peak, which is why a BRET pair or a multi-color luciferase assay is set up on it by wavelength, with no filter pair to buy for each new luciferase.</td>
 <td data-label="Source">Tecan Spark 10M spec sheet (2015); SparkControl screen capture; Tecan Application Note 400820 (2018); Promega <a href="https://www.promega.com/-/media/files/resources/protocols/technical-manuals/500/nanobret-target-engagement-intracellular-kinase-assay-adherent-format-protocol.pdf?la=en">TM598</a> (2025) and <a href="https://www.promega.com/-/media/files/resources/protocols/technical-manuals/101/nanobret-target-engagement-intracellular-hdac-assay-protocol.pdf">TM483</a> (2016); Tecan protocol documentation (2020); Field reports (2021, 2023); Spark Reference Guide 30124664 V2.2 (2024), pp. 121–123; BMG CLARIOstar Plus brochure.</td>
 </tr>
 <tr>
@@ -344,7 +344,7 @@
 <td data-label="The finding"><strong>The Spark’s monochromator has no light guides, but away from its fitted mirror colors the light goes through a half-silvered mirror. The CLARIOstar Plus routes light through free air, with no light guides.</strong></td>
 <td data-label="Tecan Spark">The monochromator path uses <strong>no light guides</strong> (field experience). Where no fitted mirror matches the dye, the light meets a <strong>50% mirror</strong> on the way down and again on the way back, so at best a quarter survives (calculated).</td>
 <td data-label="CLARIOstar Plus"><strong>No light guides.</strong> The linear variable dichroic blocks the excitation light and routes the emission to the detector through free air (field experience).</td>
-<td data-label="What it means">A light guide loses light, and so does a half-silvered mirror: it passes half the excitation and half the emission. On a standard Spark that applies to every dye away from fluorescein green. Every fiber and half-silvered mirror in a light path takes a share of the light. A free-air path with a mirror matched to the dye is why this monochromator stays close to its own filters.</td>
+<td data-label="What it means">Neither monochromator uses light guides. Away from its fitted mirror colors the Spark falls back on a half-silvered mirror; the CLARIOstar Plus’s mirror tunes. A light guide loses light, and so does a half-silvered mirror: it passes half the excitation and half the emission. On a standard Spark that applies to every dye away from fluorescein green. Every fiber and half-silvered mirror in a light path takes a share of the light. A free-air path with a mirror matched to the dye is why this monochromator stays close to its own filters.</td>
 <td data-label="Source">Field experience; Tecan Spark Reference Guide (2024); BMG CLARIOstar Plus brochure; field experience.</td>
 </tr>
 <tr>
@@ -352,7 +352,7 @@
 <td data-label="The finding"><strong>Tecan’s own chart shows the Spark missing Tecan’s printed Alpha figure until software corrects the result.</strong></td>
 <td data-label="Tecan Spark"><strong>Tecan’s warning, in its own brochure:</strong> temperature “can vary significantly depending on the time of year and location, and so will your results,” and “temperature gradients can also occur across a microplate with many readers, leading to poor precision and variability.” Its chart: a luminescence kinetic reads at <strong>CV 0.4</strong> with Te-Cool at ambient, <strong>7.7</strong> at ambient +4 °C and <strong>14.6</strong> at +8 °C. An Alpha plate reads <strong>3.62 ng/mL</strong> without the software correction, against the brochure’s <strong>&lt; 2.5</strong>. Tecan says its electronics warm the chamber up to <strong>+4 °C.</strong> <strong>Tecan’s cure is Te-Cool, and Tecan’s manual specifies it:</strong> it “cools the air and blows the air into the measurement chamber”; it holds a 96-well plate to <strong>&lt; 1.0 °C</strong>, <strong>twice</strong> the &lt; 0.5 °C its heater holds at the incubation position; it runs on a third-party chiller Tecan supports “exclusively”; it takes <strong>30 to 90 minutes</strong> to settle before a measurement; it needs “an annual maintenance procedure … by a Tecan service technician” and a daily check of the condensate collector. At full cooling the anti-condensation stoppers must go in, and with them in, “target cooling temperature may not be achieved.” For Alpha the manual still asks for a room held to <strong>±1 °C</strong> (20–25 °C), and its Alpha specification, <strong>&lt; 12.5 ng/mL</strong>, is measured with the correction on. The specification sheet describes the correction: <strong>“automatic normalization of the signal to a temperature of 22.5 °C.”</strong></td>
 <td data-label="CLARIOstar Plus"><strong>No cooling.</strong> The CLARIOstar Plus heats only, from ambient +3 °C, so its chamber also sits above the room, with no below-room option. It heats, shakes and reads the plate in one place (BMG measured <strong>0.38 °C</strong> across a plate at 37 °C). Alpha and luminescence are reported raw, with no software temperature correction. BMG’s cooled reader for Alpha is the PHERAstar FSX with its AAS option.</td>
-<td data-label="What it means">Alpha signal moves about 8% per degree, by PerkinElmer’s guide. On a Spark the morning plate goes into a cool reader and the afternoon plate into a warm one, and the software rescales the result to 22.5 °C before the user sees it. When a number shifts, the user can’t separate the assay from the correction. The hardware remedy is Te-Cool, with its chiller, settling time and service visit, and the manual still asks for a room held within ±1 °C.</td>
+<td data-label="What it means">Tecan’s Alpha figure holds only with a software temperature correction switched on. Alpha signal moves about 8% per degree, by PerkinElmer’s guide. On a Spark the morning plate goes into a cool reader and the afternoon plate into a warm one, and the software rescales the result to 22.5 °C before the user sees it. When a number shifts, the user can’t separate the assay from the correction. The hardware remedy is Te-Cool, with its chiller, settling time and service visit, and the manual still asks for a room held within ±1 °C.</td>
 <td data-label="Source">Tecan Spark brochure 399950 V1.3 (2017), pp. 4, 11; Tecan Spark Instructions for Use 30124664 V2.2 (2024), pp. 137, 140–142, 301, 305–307, 319; Tecan Application Note 399011 (2017); PerkinElmer AlphaScreen Practical Guide; Tecan Spark 10M spec sheet (2015); BMG specification page; BMG evaluation data (2015).</td>
 </tr>
 <tr>
@@ -376,7 +376,7 @@
 <td data-label="The finding"><strong>On the Spark a user-fitted mirror is defined in the software by hand. The CLARIOstar Plus identifies its filter slides, and its monochromators need nothing fitted.</strong></td>
 <td data-label="Tecan Spark">A user-fitted dichroic is entered by hand: the Reference Guide has a section on <strong>“Defining the Custom Dichroic Mirror.”</strong> Someone in the lab keeps the record of which mirror is in.</td>
 <td data-label="CLARIOstar Plus">Filters and their dichroics load in slides <strong>the software identifies.</strong> The monochromators and the dichroic need nothing fitted.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">The software believes whatever mirror was typed in. Someone keeps the record.</td>
 <td data-label="Source">Tecan Spark Reference Guide (2024); BMG CLARIOstar Plus brochure.</td>
 </tr>
 <tr>
@@ -400,7 +400,7 @@
 <td data-label="The finding"><strong>The Spark runs from a PC, and its two software packages don’t share methods.</strong></td>
 <td data-label="Tecan Spark">No embedded computer. Runs from a PC with SparkControl. The dashboard and Magellan (Tecan’s other software) <strong>don’t share methods</strong>, per a university facility’s SOP.</td>
 <td data-label="CLARIOstar Plus">No embedded computer. Runs from a PC.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">Two Tecan programs can run the reader, and a method written in one doesn’t open in the other.</td>
 <td data-label="Source">Tecan Spark manual (2024); university core-facility SOP for a Spark M10 (2016); BMG specification page.</td>
 </tr>
 <tr>
@@ -408,7 +408,7 @@
 <td data-label="The finding"><strong>The Spark selects a luminescence color band on the enhanced module only, and every luminescence read is lid off.</strong></td>
 <td data-label="Tecan Spark">Dedicated luminescence PMT, photon counting, standard or enhanced. Choosing a color band (wavelength discrimination) on the <strong>enhanced module only.</strong> Every luminescence read is lid off, by Tecan’s own protocol.</td>
 <td data-label="CLARIOstar Plus">Luminescence reads through filters (240–740 nm) or the LVF monochromator (320–740 nm). The monochromator can take spectral scans of luminophores, showing the full emission curve of a luciferase or other light-emitting reagent.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">A dedicated photon counter is a strength. Choosing a color band needs the enhanced module, and the lid comes off for every luminescence read.</td>
 <td data-label="Source">Tecan Spark manual (2024); Tecan Application Note 400820 (2018); Tecan protocol documentation (2020); BMG CLARIOstar Plus brochure.</td>
 </tr>
 <tr>
@@ -416,7 +416,7 @@
 <td data-label="The finding"><strong>The Spark switches top and bottom in software; no document reviewed shows luminescence from the bottom. The CLARIOstar Plus autofocuses to 0.1 mm, top and bottom, up to 1536 wells.</strong></td>
 <td data-label="Tecan Spark">Software switch, automatic Z-focus both sides. On the documents reviewed, <strong>no luminescence from the bottom.</strong></td>
 <td data-label="CLARIOstar Plus">Top or bottom reading is picked in software. <strong>Autofocus to 0.1 mm</strong>, top and bottom, up to 1536 wells: the reader finds the best read height for each plate. Bottom reading is a module.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">Top and bottom switch in software, with focus on both sides; no document reviewed shows luminescence from below.</td>
 <td data-label="Source">Tecan Spark 10M spec sheet (2015); Field notes (bottom luminescence not confirmed in Tecan’s manual); BMG CLARIOstar Plus brochure.</td>
 </tr>
 <tr>
@@ -424,7 +424,7 @@
 <td data-label="The finding"><strong>The Spark reads the two colors of a ratio one after the other.</strong></td>
 <td data-label="Tecan Spark"><strong>Not offered.</strong> Tecan’s NanoBRET note reads donor, then acceptor, <strong>300 ms each.</strong></td>
 <td data-label="CLARIOstar Plus"><strong>Not offered.</strong> One PMT reads at a time, so the two colors of a ratio assay are read one after the other.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">Donor and acceptor are 300 ms reads taken one after the other, in Tecan’s own note.</td>
 <td data-label="Source">Tecan Spark manual (2024); Tecan Application Note 400820 (2018); BMG specification page.</td>
 </tr>
 <tr>
@@ -440,7 +440,7 @@
 <td data-label="The finding"><strong>On the Spark Cyto each step up the range removes something the step below had. Most CLARIOstar Plus options can be added after purchase.</strong></td>
 <td data-label="Tecan Spark">Modular, in standard and enhanced grades. <strong>On the Spark Cyto the ladder removes as it climbs</strong>: the 400 gains a monochromator and loses the filters, the 500 gets them back and loses the monochromator. Both together only on the 600, <strong>with Alpha bundled.</strong></td>
 <td data-label="CLARIOstar Plus">Alpha, Ultra HTRF/TRF, LVis, stacker and barcode can be bought with the reader <strong>or added later</strong>, one grade each. Bottom reading and luminescence are modules.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">On the Cyto range a buyer can’t add the monochromator and keep the filters until the top model.</td>
 <td data-label="Source">Tecan Cyto capability table (2020); Tecan Spark Cyto brochure (2019); BMG CLARIOstar Plus brochure and specification page.</td>
 </tr>
 <tr>
@@ -448,7 +448,7 @@
 <td data-label="The finding"><strong>The Spark’s electronics warm its chamber by up to 4 °C, and the remedy is an add-on chiller for the chamber air.</strong></td>
 <td data-label="Tecan Spark"><strong>No detector cooling.</strong> Tecan says its electronics warm the chamber up to <strong>+4 °C.</strong> Te-Cool, an add-on that runs on a third-party chiller, cools the air blown into the chamber. No detector warm-up or drift figure is published. For Alpha the manual asks for a room held within <strong>±1 °C.</strong></td>
 <td data-label="CLARIOstar Plus"><strong>No cooling</strong>; the reader heats only, from 3 °C above the room. A reference channel corrects every flash for lamp drift.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">The reader warms its own chamber by up to 4 °C, and the fix is a chiller sold separately. For Alpha the manual asks the room to hold within a degree.</td>
 <td data-label="Source">Tecan Spark brochure; Tecan Spark Instructions for Use V2.2 (2024); BMG specification page; field experience.</td>
 </tr>
 </tbody>
@@ -469,7 +469,7 @@
 <td data-label="The finding"><strong>The Spark injects in one place and reads in another, through tubing the user can’t see into. The CLARIOstar Plus injects at the measurement position, through clear tubing.</strong></td>
 <td data-label="Tecan Spark"><strong>Injection position is away from the optics.</strong> The plate travels between inject and read, so the first light of a flash reaction happens where nothing is looking. Injectors are an external module with opaque tubing. If the trip takes half a second, a flash with a one-second half-life has lost about 29% of its light before the first reading (estimated).</td>
 <td data-label="CLARIOstar Plus">Up to two injectors, <strong>3–500 µL per well at up to 420 µL/s.</strong> <strong>Injection is at the measurement position</strong>, so a flash signal is read where it is triggered. The user fits the injection needle made for that position, a no-cost part. Tubing is internal, <strong>clear and user-replaceable.</strong> After a back-flush to the bottle, the dead volume left in the line is <strong>&lt;30 µL</strong>.</td>
-<td data-label="What it means">The CLARIOstar Plus wins. A flash reaction starts when the reagent lands. On the Spark the plate then travels to the optics, so the start of the curve happens where no detector is looking. Opaque tubing hides a bubble until it has reached a well. Ask Tecan to time the gap between injection and the first reading on the demo unit. On the CLARIOstar Plus a flash is read where it starts. The tubing is clear, so a bubble is seen before it reaches a well, and the reagent left in the line is pumped back to the bottle.</td>
+<td data-label="What it means">The CLARIOstar Plus wins. It injects where it measures, through tubing the user can see; the Spark injects in one place, reads in another, and hides the tubing. A flash reaction starts when the reagent lands. On the Spark the plate then travels to the optics, so the start of the curve happens where no detector is looking. Opaque tubing hides a bubble until it has reached a well. Ask Tecan to time the gap between injection and the first reading on the demo unit. On the CLARIOstar Plus a flash is read where it starts. The tubing is clear, so a bubble is seen before it reaches a well, and the reagent left in the line is pumped back to the bottle.</td>
 <td data-label="Source">Field analyses (2021, 2022); Tecan Spark manual (2024); Field experience; BMG CLARIOstar Plus specification page.</td>
 </tr>
 <tr>
@@ -501,7 +501,7 @@
 <td data-label="The finding"><strong>The Spark scans luminescence spectra on the enhanced module only. The CLARIOstar Plus scans fluorescence, luminescence and TRF spectra through its monochromators and takes absorbance spectra in one flash.</strong></td>
 <td data-label="Tecan Spark">Absorbance and FI spectra, a combined excitation/emission <strong>“3D scan,”</strong> luminescence spectra on the enhanced module only. Absorbance: ≤5 s per well. Tecan’s own advice for fluorescence scans on its monochromator line: <strong>“maximizing the slit width is optimal.”</strong></td>
 <td data-label="CLARIOstar Plus">Absorbance: the full spectrum from every flash. Fluorescence, luminescence and TRF spectra through the LVF monochromators, in 1 nm steps, at any bandwidth.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">Scans cover absorbance, fluorescence and a combined excitation-emission map. Luminescence spectra need the enhanced module.</td>
 <td data-label="Source">Tecan Spark 10M spec sheet (2015); Spark Cyto brochure (2019); Tecan Technical Note 396061 (2009, Infinite M1000), p. 6; BMG CLARIOstar Plus brochure.</td>
 </tr>
 <tr>
@@ -517,7 +517,7 @@
 <td data-label="The finding"><strong>The Spark reads 16 two-microliter samples on its NanoQuant plate. The CLARIOstar Plus reads 16 two-microliter samples with a full spectrum for each.</strong></td>
 <td data-label="Tecan Spark">NanoQuant plate: 16 samples, 2 µL, <strong>&lt;1 ng/µL dsDNA</strong>, plus a cuvette port. Tecan calls it “100% calibration free.”</td>
 <td data-label="CLARIOstar Plus"><strong>LVis plate: 16 spots, 2 µL</strong>, full 220–1000 nm spectrum per spot, plus a cuvette port.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">Micro-volume DNA and RNA reads are covered, with a cuvette port beside them.</td>
 <td data-label="Source">Tecan Spark 10M spec sheet (2015) and product page (fetched Sept 2026); BMG specification page.</td>
 </tr>
 <tr>
@@ -546,7 +546,7 @@
 <td data-label="The finding"><strong>SparkControl is licensed for two installations, and on a regulated Spark a change to the customer’s own PC can mean a new license number and requalification. BMG’s software has no license and installs on any number of PCs.</strong></td>
 <td data-label="Tecan Spark">SparkControl: <strong>two installs.</strong> A new PC or Windows version has meant buying again. Part 11 (Magellan Tracker) is a paid option. <strong>Two Tecan software stacks that don’t talk:</strong> a university facility’s SOP says the Spark software “does not communicate with the Magellan software,” and on timing a kinetic cycle, <strong>“Tecan confirmed us that there is no other, direct function.”</strong> For regulated labs, Tecan’s 2026 Secure Operating Manual for Magellan: <strong>“Perform Installation Qualification (IQ), Operation Qualification (OQ) and Performance Qualification (PQ) of Magellan software after every system modification.”</strong> Tecan’s Knowledge Portal: <strong>“if you change hard drives, reformat, or change operating systems, you will need to request another license number.”</strong> The PC is the customer’s own; a Tecan quote lists it as <strong>“not included in the quote.”</strong></td>
 <td data-label="CLARIOstar Plus"><strong>License-free:</strong> the control and analysis software installs on any number of PCs, so every analyst can have a copy. <strong>21 CFR Part 11 compliance is available</strong> with no per-seat or per-run fee. Multi-user control software for shared labs.</td>
-<td data-label="What it means">The CLARIOstar Plus wins. On a Spark, a replacement PC or a student’s laptop is a licensing question. In a Part 11 lab it goes further. IT pushes a Windows patch to the lab PC, QA has to decide whether that is a system modification, and Tecan’s manual says IQ, OQ and PQ follow every one. When support for that version of Windows ends, the PC needs a new operating system, a new license number from Tecan, a reinstall and requalification. With BMG’s software every analyst can have a copy at a desk, a replacement PC is an install, and nobody counts seats.</td>
+<td data-label="What it means">The CLARIOstar Plus wins. Free software on any number of PCs, against two installations and a license tied to the customer’s own hardware. On a Spark, a replacement PC or a student’s laptop is a licensing question. In a Part 11 lab it goes further. IT pushes a Windows patch to the lab PC, QA has to decide whether that is a system modification, and Tecan’s manual says IQ, OQ and PQ follow every one. When support for that version of Windows ends, the PC needs a new operating system, a new license number from Tecan, a reinstall and requalification. With BMG’s software every analyst can have a copy at a desk, a replacement PC is an install, and nobody counts seats.</td>
 <td data-label="Source">Field notes (2018, 2020); Tecan Spark 10M spec sheet (2015); university core-facility SOP for a Spark M10 (2016); Tecan Secure Operating Manual for Magellan 30267238 V1.1 (2026), §2.1; Tecan Knowledge Portal, “How to register Magellan”; Tecan quotation; BMG specification page.</td>
 </tr>
 <tr>
@@ -554,7 +554,7 @@
 <td data-label="The finding"><strong>The Spark brochure describes the enhanced modules, and a quote can carry the standard ones. The CLARIOstar Plus comes in one performance grade.</strong></td>
 <td data-label="Tecan Spark"><strong>The spec sheet describes the enhanced modules. The quote may not.</strong> Most modes come in a standard and an enhanced grade. A 2023 university quote carried standard absorbance, aperture, bottom reading and luminescence, and FP from 390 nm instead of 300. The customer was holding the enhanced spec sheet. Tecan: <strong>“Typical performance values represent the average observed factory tested values.”</strong> <strong>Incubation is the same story.</strong> The Spark is sold with several incubation setups (an incubation position, a Lid Lifter with humidity control), and field experience says the quote often doesn’t make clear which one is in it. The humidity setup suits long assays but not vigorous shaking; the incubation position suits reads hours apart.</td>
 <td data-label="CLARIOstar Plus">One specification sheet, and it describes what is quoted: each detection mode is a module, and each module comes at one performance grade.</td>
-<td data-label="What it means">Most Spark detection modes come in two grades with different specifications, and the low quote is built from the standard ones. In 2023 a university held the enhanced specification sheet and a quote with standard modules in five places. Go through a Spark quote line by line and write the grade beside each mode before comparing it with anything. The CLARIOstar Plus specification sheet describes the reader on the quote.</td>
+<td data-label="What it means">One grade of CLARIOstar Plus exists, so the quote is the reader on the spec sheet. A Spark quote has to be checked for which module grade it carries. Most Spark detection modes come in two grades with different specifications, and the low quote is built from the standard ones. In 2023 a university held the enhanced specification sheet and a quote with standard modules in five places. Go through a Spark quote line by line and write the grade beside each mode before comparing it with anything. The CLARIOstar Plus specification sheet describes the reader on the quote.</td>
 <td data-label="Source">Field correspondence (2023); Tecan Spark 10M spec sheet (2015); Tecan Spark Cyto brochure (2019); Field experience; BMG CLARIOstar Plus brochure and specification page.</td>
 </tr>
 <tr>
@@ -562,7 +562,7 @@
 <td data-label="The finding"><strong>Spark owners keep a box of mirrors and an Allen key. The CLARIOstar Plus’s monochromator path needs no parts, and its filters load in slides the software identifies.</strong></td>
 <td data-label="Tecan Spark"><strong>The customer keeps a mirror library and an Allen key.</strong> Dichroics outside the built-in set are bought, stored and fitted by the user, from “a metal box… (including Allen key for installation).” A new luciferase or dye 10 nm away can mean a new part.</td>
 <td data-label="CLARIOstar Plus">Filters and their dichroics load in slides the software identifies, so the software knows what is fitted. The LVF monochromators (320–740 nm) and the Linear Variable Dichroic (340–740 nm) need nothing fitted at all.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">Somebody in the lab becomes the keeper of the mirrors: buying them, storing them, fitting them with an Allen key, and remembering which one is in.</td>
 <td data-label="Source">Tecan Spark Cyto brochure (2019), p. 14; Spark Reference Guide (Mirror Slides; Installing the Custom Dichroic Mirror); Field note (2023); Field experience; BMG CLARIOstar Plus brochure.</td>
 </tr>
 <tr>
@@ -570,7 +570,7 @@
 <td data-label="The finding"><strong>A Spark with Te-Cool takes 30 to 90 minutes to settle before a measurement. The CLARIOstar Plus needs no warm-up before the first read.</strong></td>
 <td data-label="Tecan Spark">With Te-Cool: <strong>30 to 90 minutes</strong> to settle before a measurement, by Tecan’s manual. Detector warm-up time: not published.</td>
 <td data-label="CLARIOstar Plus"><strong>None.</strong> No warm-up or settling time is needed before the first read (field experience).</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">With the chiller, the first measurement of the day is 30 to 90 minutes away.</td>
 <td data-label="Source">Tecan Spark Instructions for Use V2.2 (2024); Field experience.</td>
 </tr>
 <tr>
@@ -586,7 +586,7 @@
 <td data-label="The finding"><strong>A Spark with Te-Cool can’t be moved without a Tecan technician.</strong></td>
 <td data-label="Tecan Spark"><strong>“Do not ship an instrument with integrated cooling module! Only Tecan authorized service technicians are allowed to prepare instrument for transportation. Residual cooling fluid might damage the instrument.”</strong> Moving a Te-Cool Spark down the hall starts with a service call. A field note: <strong>versions you can’t move yourself without voiding the warranty.</strong></td>
 <td data-label="CLARIOstar Plus">No restriction. 32 kg, moved by two people.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">Moving a cooled Spark to the next room starts with a service call.</td>
 <td data-label="Source">Tecan Spark manual (2024), §3.11; Field correspondence (2023); BMG specification page.</td>
 </tr>
 <tr>
@@ -594,7 +594,7 @@
 <td data-label="The finding"><strong>One biotech’s new Spark couldn’t read its assays, and the replacement failed the same way.</strong></td>
 <td data-label="Tecan Spark">A San Diego biotech’s new Spark <strong>couldn’t read its assays.</strong> Service couldn’t fix it. <strong>The replacement failed the same way.</strong> They switched makes, and the director will take calls. A 2024 European demo on a luminescence plate: <strong>“The Spark… was slow and had bad performance for this plate.”</strong> On SelectScience, Spark users scored <strong>Tecan’s after-sales service below the reader’s ease of use</strong> in the same review, by about a third of a point (57 Tecan reviews). On one day in April 2017 the site posted <strong>23 Spark reviews</strong>, the pattern of a vendor review campaign, and those users still reported the <strong>cell-counting module failing again and again</strong>: <strong>“The problem is always with the same part,”</strong> and <strong>“3 consecutive scans may provide 3 random cell countings.”</strong> An ETH Zurich unit <strong>“needed to be replaced a couple of times.”</strong> AstraZeneca (2017): the reading speed is <strong>“quite slow.”</strong></td>
 <td data-label="CLARIOstar Plus">SelectScience: <strong>4.7 of 5 from 126 reviews</strong>, with a Gold Seal of Quality. Its users score BMG’s after-sales service the same as the reader’s ease of use.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">One biotech’s account: a new Spark that couldn’t read the lab’s assays, a replacement that failed the same way, and a change of vendor.</td>
 <td data-label="Source">Field reports (2023, 2024); SelectScience reader reviews, captured October 2026; SelectScience CLARIOstar Plus page, captured October 2026; BMG LABTECH news, SelectScience Seals of Quality.</td>
 </tr>
 <tr>
@@ -602,7 +602,7 @@
 <td data-label="The finding"><strong>On the Spark the plate travels between the positions where it is heated, injected and read.</strong></td>
 <td data-label="Tecan Spark">The plate is heated at one position, injected at another and read at a third, so it travels inside the reader on every cycle of a heated or injected kinetic.</td>
 <td data-label="CLARIOstar Plus">Nothing of this kind was found in the documents reviewed.</td>
-<td data-label="What it means">Each trip is time the plate spends away from the heater and time between injection and the first reading.</td>
+<td data-label="What it means">On the Spark the plate is always on its way somewhere: to be heated, to be injected, to be read. Each trip is time the plate spends away from the heater and time between injection and the first reading.</td>
 <td data-label="Source">Tecan Spark Instructions for Use V2.2 (2024).</td>
 </tr>
 <tr>
@@ -610,7 +610,7 @@
 <td data-label="The finding"><strong>On a Spark the license, the qualification and the chiller each run on a clock or a counter.</strong></td>
 <td data-label="Tecan Spark">SparkControl: <strong>two installations.</strong> On a regulated system Tecan requires requalification after a modification of the customer’s PC. Te-Cool needs <strong>“an annual maintenance procedure … by a Tecan service technician”</strong> and a daily check of the condensate collector. Tecan ended support for the M1000 <strong>seven years</strong> after the last one shipped.</td>
 <td data-label="CLARIOstar Plus">None found in the documents reviewed. The software has no license or seat count, and the injectors are syringe-driven with clear, user-replaceable tubing.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">Two installs, a requalification when the customer’s PC changes, a yearly technician visit for the chiller and a daily check of its condensate.</td>
 <td data-label="Source">Tecan Spark Instructions for Use V2.2 (2024); Tecan support phase-out schedule; BMG CLARIOstar Plus brochure and specification page.</td>
 </tr>
 <tr>
@@ -618,7 +618,7 @@
 <td data-label="The finding"><strong>The Spark reads ratios in two passes, and its wide-range gain mode reads the plate twice.</strong></td>
 <td data-label="Tecan Spark">One fluorescence detector, so every two-color ratio is two reads. Tecan’s NanoBRET note reads donor, then acceptor, <strong>300 ms each.</strong> The wide-range gain mode reads the plate twice.</td>
 <td data-label="CLARIOstar Plus">Two-color ratios are read one after the other (one detector at a time). Absorbance takes its reference wavelength from the same flash, and the gain is set per well inside the read.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">Every ratio is two reads, and the gain mode built for wide ranges reads the whole plate twice.</td>
 <td data-label="Source">Tecan Application Note 400820 (2018); Tecan Spark Instructions for Use V2.2 (2024); BMG CLARIOstar Plus brochure.</td>
 </tr>
 <tr>
@@ -626,7 +626,7 @@
 <td data-label="The finding"><strong>Tecan ended support for the M1000 seven years after the last one shipped, and a Te-Cool reader is moved only after a technician drains it.</strong></td>
 <td data-label="Tecan Spark">Tecan’s site lists “QC tools for IQOQ services.” Intervals and loaner terms: Not confirmed. The service terms Tecan does print: support ended <strong>seven years</strong> after the last M1000 shipped, and a Te-Cool reader is moved only after a Tecan technician drains it.</td>
 <td data-label="CLARIOstar Plus">Not confirmed. Ask BMG service for the validation interval, turnaround and loaner policy in writing.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">The service terms Tecan prints are the ones that bind the owner: a support clock on older readers and a technician to move a cooled one.</td>
 <td data-label="Source">Customer procurement memo (2023); Tecan product page (fetched Sept 2026); Tecan phase-out schedule (2013); Tecan Spark manual (2024), §3.11; BMG CLARIOstar Plus brochure and specification page.</td>
 </tr>
 <tr>
@@ -634,7 +634,7 @@
 <td data-label="The finding"><strong>A new Spark dichroic comes from Tecan and is fitted by the user with an Allen key.</strong></td>
 <td data-label="Tecan Spark">New dichroics and filters come from Tecan and go in by hand: the Reference Guide has sections for <strong>“Installing the Custom Dichroic Mirror”</strong> and <strong>“Defining the Custom Dichroic Mirror,”</strong> with an <strong>Allen key</strong> in the box. A luciferase that emits 10 nm away is a new part. Lead time: not confirmed.</td>
 <td data-label="CLARIOstar Plus">Custom filters accepted, including for luminescence. Lead time: Not confirmed.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">A new dye or luciferase a few nanometers off the built-in colors means ordering a mirror and fitting it.</td>
 <td data-label="Source">Spark Reference Guide (as recorded 2026-08-28); Field note (2023); BMG CLARIOstar Plus brochure and specification page.</td>
 </tr>
 <tr>
@@ -642,7 +642,7 @@
 <td data-label="The finding"><strong>The Spark’s capabilities arrive as accessories: chiller, lid lifter, humidity cassette, gas module, stacker and injector box.</strong></td>
 <td data-label="Tecan Spark">“Tecan is first and second an automation company.” The instinct is to <strong>“add another accessory component.”</strong> User reports: <strong>“a LOT of moving parts… not… an easy instrument to maintain and train on in a shared environment.”</strong> Chiller, Lid Lifter, humidity cassette, gas module, stacker, external injectors.</td>
 <td data-label="CLARIOstar Plus">Same optical approach as BMG’s PHERAstar FSX, with near-identical software, so a method built on one runs on the other.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">Each capability is another box, tube or cassette to buy, connect and maintain, and users in shared labs say it shows.</td>
 <td data-label="Source">Field analyses (2020, 2021); Field correspondence (2020); BMG CLARIOstar Plus brochure and specification page.</td>
 </tr>
 <tr>
@@ -658,7 +658,7 @@
 <td data-label="The finding"><strong>The Spark has no cubes; its fixed part is a mirror slide carrying one to three colors.</strong></td>
 <td data-label="Tecan Spark">No filter cubes. The equivalent is the <strong>mirror slide</strong>: 510 nm on the standard module, 510/560/625 nm on the enhanced, and anything else fitted by the user <strong>with an Allen key.</strong></td>
 <td data-label="CLARIOstar Plus">No filter cubes.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">No cubes. The Spark’s equivalent is a mirror slide with one color as standard and three on the enhanced module.</td>
 <td data-label="Source">Tecan Spark brochure 399950 (2017); Spark Cyto brochure (2019), p. 14; Spark Reference Guide; BMG CLARIOstar Plus brochure and specification page.</td>
 </tr>
 </tbody>
@@ -703,7 +703,7 @@
 <td data-label="The finding"><strong>The Spark scans a well on a grid of up to 100 by 100 points. The CLARIOstar Plus scans up to 900 points per well.</strong></td>
 <td data-label="Tecan Spark"><strong>★ Finest well-scan grid published on any reader in this series</strong> Auto Z-focus top and bottom, Tecan’s “Optimal Read,” and well scans to <strong>100 × 100 points</strong>, which map the signal across each well. The cell counter is also the part that drew the Spark’s worst SelectScience reviews: repeat service visits at Tufts and counts that changed from scan to scan at a Dutch eye-surgery institute (2017).</td>
 <td data-label="CLARIOstar Plus">Autofocus to 0.1 mm. Orbital, spiral and matrix well scans read <strong>up to 900 points per well</strong>, which maps cells that sit unevenly in the well.</td>
-<td data-label="What it means">Tecan has the finer scan grid. Bacteria settle and cells clump. An orbital, spiral or grid scan of up to 900 points averages across the well.</td>
+<td data-label="What it means">Tecan has the finer scan grid. The finest well scan in this series. The cell counter beside it is the part that drew the Spark’s worst public reviews. Bacteria settle and cells clump. An orbital, spiral or grid scan of up to 900 points averages across the well.</td>
 <td data-label="Source">Tecan Spark 10M spec sheet (2015) and Spark Cyto brochure (2019); SelectScience reader reviews, captured October 2026; BMG CLARIOstar Plus brochure.</td>
 </tr>
 <tr>
@@ -711,7 +711,7 @@
 <td data-label="The finding"><strong>One university facility runs its Spark through Tecan’s other software because of file-handling limits. The CLARIOstar Plus sets its monochromators from the dye’s name.</strong></td>
 <td data-label="Tecan Spark">PC only. “Preconfigured one-click methods for nucleic acid- and protein quantification.” A university facility runs its Spark through Magellan (Tecan’s other software) because <strong>“the Spark software has limitations for file handling.”</strong></td>
 <td data-label="CLARIOstar Plus">PC only. Multi-user control software. The Fluorophore Toolbox sets the monochromators from the dye name, so a walk-up user only needs the dye name.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">One-click methods cover DNA and protein. One facility routes everything else through Tecan’s other program to get its files out.</td>
 <td data-label="Source">Tecan product page (fetched Sept 2026); university core-facility SOP for a Spark M10 (2016); BMG CLARIOstar Plus brochure.</td>
 </tr>
 <tr>
@@ -719,7 +719,7 @@
 <td data-label="The finding"><strong>The Spark heats to 42 °C. The CLARIOstar Plus has a 65 °C option, at the read position.</strong></td>
 <td data-label="Tecan Spark">42 °C. The floor without Te-Cool is <strong>ambient +4 °C.</strong></td>
 <td data-label="CLARIOstar Plus"><strong>65 °C</strong> option, at the read position.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">42 °C covers 37 °C work and little above it.</td>
 <td data-label="Source">Tecan Spark 10M spec sheet (2015); BMG specification page.</td>
 </tr>
 <tr>
@@ -727,7 +727,7 @@
 <td data-label="The finding"><strong>The Spark runs up to ten measurements in one protocol. The CLARIOstar Plus combines detection modes in one protocol and reads up to eight absorbance wavelengths per flash.</strong></td>
 <td data-label="Tecan Spark">Up to <strong>ten measurements</strong>, in different modes, in a single endpoint or kinetic run.</td>
 <td data-label="CLARIOstar Plus">Multiple detection modes in one protocol; up to eight absorbance wavelengths per flash; luminescence and fluorescence multiplexed in one kinetic.</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">Ten reads in different modes in one run is generous.</td>
 <td data-label="Source">Tecan Spark 10M spec sheet (2015); BMG CLARIOstar Plus brochure.</td>
 </tr>
 </tbody>
@@ -772,7 +772,7 @@
 <td data-label="The finding"><strong>Tecan doesn’t certify the Spark’s monochromator HTRF path in black plates. The CLARIOstar Plus is certified for HTRF in black and in white plates.</strong></td>
 <td data-label="Tecan Spark"><strong>Tecan: the monochromator HTRF path is “not certified for HTRF measurements in black plates, as the light levels are too low for acceptable assay performance.”</strong> White plates only on that path. Other plate-color figures: Not confirmed.</td>
 <td data-label="CLARIOstar Plus">HTRF certified in <strong>black and white</strong> plates. Sensitivity plates named on every line (384sv or 384g).</td>
-<td data-label="What it means"></td>
+<td data-label="What it means">On the monochromator path HTRF is white plates only, in Tecan’s own words, because the light is too low in black.</td>
 <td data-label="Source">Tecan Application Note 399880 (2017); BMG CLARIOstar Plus brochure.</td>
 </tr>
 </tbody>

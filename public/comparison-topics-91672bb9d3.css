@@ -1,0 +1,4 @@
+
+.comparison-table .topic-kind,.comparison-table .topic-note {display:block;font:500 .78rem/1.4 var(--sans);color:var(--muted)}
+.comparison-table .topic-name {display:block;margin:.25rem 0;font:650 1rem/1.35 var(--sans)}
+.comparison-table .topic-note {margin-top:.45rem;font-weight:400}

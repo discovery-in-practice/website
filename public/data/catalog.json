@@ -2433,7 +2433,7 @@
     "id": "clariostar-plus-vs-spectramax-id3-id5-comparison",
     "title": "BMG CLARIOstar Plus vs Molecular Devices SpectraMax iD3 and iD5: plate reader comparison (multimode microplate readers)",
     "canonical_url": "https://discoveryinpractice.com/compare/clariostar-plus-vs-spectramax-id3-id5-comparison/",
-    "summary": "The BMG LABTECH CLARIOstar Plus and the Molecular Devices SpectraMax iD3 and iD5 are benchtop multimode microplate readers. The CLARIOstar Plus suits labs that run kinetics, FP, TR-FRET, BRET or AlphaScreen: the gain is set per well, bandwidth runs from 8 to 100 nm, and nothing is fitted by tool. The SpectraMax iD3 and iD5 suit walk-up single-wavelength endpoint reads on a touchscreen; the iD3 has no FP, TRF or filters, the iD5 needs a customer-fitted module for TR-FRET, and neither reads AlphaScreen.",
+    "summary": "For walk-up, single-wavelength endpoint reads, the Molecular Devices SpectraMax iD3 and iD5 put a touchscreen on the bench. The BMG LABTECH CLARIOstar Plus suits labs running kinetics, FP, TR-FRET, BRET or AlphaScreen. It sets gain per well, offers bandwidths from 8 to 100 nm and needs no tools to fit parts. The iD3 lacks FP, TRF and filters. For TR-FRET on the iD5, the customer fits a module. Neither iD reads AlphaScreen.",
     "author": {
       "name": "Discovery in Practice",
       "url": "https://discoveryinpractice.com/"
@@ -2442,8 +2442,8 @@
       "Microplate readers",
       "Screening equipment"
     ],
-    "content_version": "1.2",
-    "content_sha256": "9ee58148db230b9282d91c3f6910173eb807ea7f8dfa8d6db98e59aca28f4637",
+    "content_version": "1.3",
+    "content_sha256": "ceb87e745cae73835ca12ad403b1f0ac3baa3dbde89350be59d9dde458b4b158",
     "publication_status": "published",
     "license": "CC-BY-4.0",
     "date_published": "2026-12-10",
@@ -2455,7 +2455,7 @@
     "id": "clariostar-plus-vs-synergy-neo2-comparison",
     "title": "BMG CLARIOstar Plus vs Agilent BioTek Synergy Neo2: plate reader comparison (multimode microplate readers)",
     "canonical_url": "https://discoveryinpractice.com/compare/clariostar-plus-vs-synergy-neo2-comparison/",
-    "summary": "The BMG LABTECH CLARIOstar Plus and the Agilent BioTek Synergy Neo2 both pair a monochromator with filters. The CLARIOstar Plus suits labs that want one flexible reader: its monochromator stays close to its own filters in sensitivity, opens to 100 nm, and reads luminescence and BRET by wavelength, with the gain set per well. The Synergy Neo2 suits fixed, filter-based screening with a TRF laser and two-color reads from the top; its monochromator is ten times less sensitive than its filters by Agilent’s data sheet, and changing assays means changing cubes.",
+    "summary": "The Agilent BioTek Synergy Neo2 suits labs that screen repeatedly with a fixed set of filter-based assays. It offers a TRF laser and two-color reads from above. For a lab that wants one flexible reader, the BMG LABTECH CLARIOstar Plus keeps its monochromator close to its filters in sensitivity. Its bandwidth opens to 100 nm, it reads luminescence and BRET by wavelength, and it sets gain per well.",
     "author": {
       "name": "Discovery in Practice",
       "url": "https://discoveryinpractice.com/"
@@ -2464,8 +2464,8 @@
       "Microplate readers",
       "Screening equipment"
     ],
-    "content_version": "1.2",
-    "content_sha256": "a1f6f571a25f54f399fac298650673f6fc0953c03fea1df3c4fc2d77c824f43a",
+    "content_version": "1.3",
+    "content_sha256": "ba228c239bb3338130f7251416bacb7dd34ef41f8fab0f292f7d0930c30c6c27",
     "publication_status": "published",
     "license": "CC-BY-4.0",
     "date_published": "2026-12-10",
@@ -2477,7 +2477,7 @@
     "id": "clariostar-plus-vs-varioskan-lux-comparison",
     "title": "BMG CLARIOstar Plus vs Thermo Scientific Varioskan LUX: plate reader comparison (multimode microplate readers)",
     "canonical_url": "https://discoveryinpractice.com/compare/clariostar-plus-vs-varioskan-lux-comparison/",
-    "summary": "The BMG LABTECH CLARIOstar Plus and the Thermo Scientific Varioskan LUX both read fluorescence through monochromators. The CLARIOstar Plus suits labs that change dyes and plates, run kinetics or need FP: its bandwidth runs from 8 to 100 nm, its dichroic tunes to the dye, it focuses itself, sets the gain per well and needs no plate adapters. The Varioskan LUX covers absorbance, fluorescence, luminescence, TRF and Alpha with no software install limit; it reads fluorescence through a fixed 12 nm slit with no filter path, has no FP, takes an adapter for each plate type and recalibrates every ten minutes during a run.",
+    "summary": "The BMG LABTECH CLARIOstar Plus suits labs that change dyes and plates, run kinetics or need fluorescence polarization (FP). It adjusts focus and gain, tunes the dichroic to the dye and offers bandwidths from 8 to 100 nm. You don’t need plate adapters. The Thermo Scientific Varioskan LUX covers absorbance, fluorescence, luminescence, TRF and Alpha, with no limit on software installations. It has no FP or filter path for fluorescence.",
     "author": {
       "name": "Discovery in Practice",
       "url": "https://discoveryinpractice.com/"
@@ -2486,8 +2486,8 @@
       "Microplate readers",
       "Screening equipment"
     ],
-    "content_version": "1.2",
-    "content_sha256": "bc4636ba80340ab58a81c08e174c73be20602459af426f19aadf43b3f2bcca88",
+    "content_version": "1.3",
+    "content_sha256": "48c1d160db8db67fc45a093f5fc5f410774e545574ec13c8c8d2c49364ea34e2",
     "publication_status": "published",
     "license": "CC-BY-4.0",
     "date_published": "2026-12-10",
@@ -2521,7 +2521,7 @@
     "id": "pherastar-fsx-vs-envision-nexus-comparison",
     "title": "BMG PHERAstar FSX vs Revvity EnVision Nexus: plate reader comparison (multimode microplate readers)",
     "canonical_url": "https://discoveryinpractice.com/compare/pherastar-fsx-vs-envision-nexus-comparison/",
-    "summary": "The BMG LABTECH PHERAstar FSX and the Revvity EnVision Nexus, the successor to the PerkinElmer EnVision, are filter-based screening readers. The PHERAstar FSX suits labs that want both colors of every ratio read at once on matched detectors from the top or the bottom, automatic gain, a chamber it can cool, and absorbance spectra with no extra part. The EnVision Nexus has the fastest 1536-well TRF read with a stated Z′ in this series; its most sensitive luminescence detector reads one color from the top with no gain or saturation flag, and every wavelength, absorbance included, is a filter module in one of six positions.",
+    "summary": "For a 1536-well TRF screen, the Revvity EnVision Nexus has the fastest read with a stated Z′ in this series. For labs that need both colors of every ratio at once, the BMG LABTECH PHERAstar FSX uses matched detectors from above or below. It also offers automatic gain, a chamber it can cool and absorbance spectra without an extra part.",
     "author": {
       "name": "Discovery in Practice",
       "url": "https://discoveryinpractice.com/"
@@ -2530,8 +2530,8 @@
       "Microplate readers",
       "Screening equipment"
     ],
-    "content_version": "1.2",
-    "content_sha256": "eec5bce9457393efdd313e5df35d9f1829a184668c34ae6fb85cdb4de8d06d99",
+    "content_version": "1.3",
+    "content_sha256": "688afabd8a72af2ea8219c0d4a8a644ef13be20ed7b82c00cb47f9c0e284cd42",
     "publication_status": "published",
     "license": "CC-BY-4.0",
     "date_published": "2026-12-10",
@@ -2653,7 +2653,7 @@
     "id": "spectramax-id3-id5-vs-varioskan-lux-comparison",
     "title": "Molecular Devices SpectraMax iD3 and iD5 vs Thermo Scientific Varioskan LUX: plate reader comparison (multimode microplate readers)",
     "canonical_url": "https://discoveryinpractice.com/compare/spectramax-id3-id5-vs-varioskan-lux-comparison/",
-    "summary": "The Molecular Devices SpectraMax iD3 and iD5 and the Thermo Scientific Varioskan LUX are monochromator readers with one detector and a fixed emission bandwidth. The SpectraMax iD5 is the choice of the two for FP and for low-concentration fluorescence, and it needs no plate adapters. The Varioskan LUX adds AlphaScreen and 1536-well plates and has no software install limit; it has no FP, needs an adapter for each plate type, and recalibrates every ten minutes during a run.",
+    "summary": "Of these readers, the Molecular Devices SpectraMax iD5 is the choice for FP and low-concentration fluorescence. It needs no plate adapters. The Thermo Scientific Varioskan LUX adds AlphaScreen and 1536-well plates, with no limit on software installations. It lacks FP, needs an adapter for each plate type and recalibrates every ten minutes during a run.",
     "author": {
       "name": "Discovery in Practice",
       "url": "https://discoveryinpractice.com/"
@@ -2662,8 +2662,8 @@
       "Microplate readers",
       "Screening equipment"
     ],
-    "content_version": "1.2",
-    "content_sha256": "3275c3026e8573ef0aa5cc3036bab5d1a74917ed8bdc2a10421a7f3d678b5e08",
+    "content_version": "1.3",
+    "content_sha256": "db79eae17ddc34b1aa80b5a9c7d28717076756b351a913e9efa1d51fbb7eba43",
     "publication_status": "published",
     "license": "CC-BY-4.0",
     "date_published": "2026-12-10",
@@ -2675,7 +2675,7 @@
     "id": "synergy-h1-vs-spectramax-id3-id5-comparison",
     "title": "Agilent BioTek Synergy H1 vs Molecular Devices SpectraMax iD3 and iD5: plate reader comparison (multimode microplate readers)",
     "canonical_url": "https://discoveryinpractice.com/compare/synergy-h1-vs-spectramax-id3-id5-comparison/",
-    "summary": "The Agilent BioTek Synergy H1 and the Molecular Devices SpectraMax iD3 and iD5 are mid-range multimode microplate readers. Both guarantee FP at 5 mP, and both print data-sheet figures several times better than their guarantees. The Synergy H1 adds gas control and incubation to 70 °C on some part numbers, with one filter cube and a fixed 16 nm bandwidth on most builds. The SpectraMax iD3 and iD5 add a touchscreen for walk-up endpoint reads; the iD3 has no FP or TRF. Neither reads AlphaScreen or sets the gain for each well inside one read.",
+    "summary": "The Agilent BioTek Synergy H1 offers gas control and, on some part numbers, incubation to 70 °C. The Molecular Devices SpectraMax iD3 and iD5 offer walk-up endpoint reads on a touchscreen. For FP, the 5 mP guarantees apply to the H1 and iD5. Check the dye concentration and optical path alongside that figure. The iD3 has neither FP nor TRF. None of these readers runs AlphaScreen or sets gain separately for each well within one read.",
     "author": {
       "name": "Discovery in Practice",
       "url": "https://discoveryinpractice.com/"
@@ -2684,8 +2684,8 @@
       "Microplate readers",
       "Screening equipment"
     ],
-    "content_version": "1.2",
-    "content_sha256": "d30c0b34a98c6512ea8c215717916920dea5b44493b9bea4d71e38c1ef9dc6e3",
+    "content_version": "1.3",
+    "content_sha256": "94b9903e2eee926c11c4a9da99cc8e7c7d597822acb414fa5b2b5a034e555b17",
     "publication_status": "published",
     "license": "CC-BY-4.0",
     "date_published": "2026-12-10",
@@ -2697,7 +2697,7 @@
     "id": "synergy-h1-vs-vantastar-comparison",
     "title": "Agilent BioTek Synergy H1 vs BMG VANTAstar: plate reader comparison (multimode microplate readers)",
     "canonical_url": "https://discoveryinpractice.com/compare/synergy-h1-vs-vantastar-comparison/",
-    "summary": "The Agilent BioTek Synergy H1 and the BMG LABTECH VANTAstar are compact multimode microplate readers for plates up to 384 wells. The VANTAstar suits labs that change dyes or run kinetics and cell assays: its monochromator stays within a factor of two of its filters, the dichroic tunes to the dye, the gain is set per well, and FP, luminescence and TR-FRET read from below. The Synergy H1 offers a plate stacker and incubation to 70 °C on four part numbers; its monochromator is ten times less sensitive than its filters, and most builds have a fixed 16 nm bandwidth.",
+    "summary": "The Agilent BioTek Synergy H1 and BMG LABTECH VANTAstar both take plates up to 384 wells. The H1 offers a plate stacker and, on four part numbers, incubation to 70 °C. The VANTAstar suits labs that change dyes or run kinetics and cell assays. It tunes the dichroic to the dye, sets gain per well and reads FP, luminescence and TR-FRET from below.",
     "author": {
       "name": "Discovery in Practice",
       "url": "https://discoveryinpractice.com/"
@@ -2706,8 +2706,8 @@
       "Microplate readers",
       "Screening equipment"
     ],
-    "content_version": "1.2",
-    "content_sha256": "53ada9f9ca71999b27c293f48ae9558b9b2d7165235545e2a5a16833af1e4bcb",
+    "content_version": "1.3",
+    "content_sha256": "3ed478deb637dc13a4acef2652afbe70b17ec028baa29c3e6792ef4cab223d1f",
     "publication_status": "published",
     "license": "CC-BY-4.0",
     "date_published": "2026-12-10",
@@ -2719,7 +2719,7 @@
     "id": "synergy-neo2-vs-envision-nexus-comparison",
     "title": "Agilent BioTek Synergy Neo2 vs Revvity EnVision Nexus: plate reader comparison (multimode microplate readers)",
     "canonical_url": "https://discoveryinpractice.com/compare/synergy-neo2-vs-envision-nexus-comparison/",
-    "summary": "The Agilent BioTek Synergy Neo2 and the Revvity EnVision Nexus are both screening readers with a second detector. The Synergy Neo2 has a monochromator, so a new dye or an absorbance wavelength needs no part; its two top detectors are different types and its Alpha read moves a filter cube for every well. The EnVision Nexus is faster in 1536-well TRF and reads two colors at once on its filter path; its most sensitive detector reads one color from the top, and every wavelength, absorbance included, is a filter module in one of six positions. Neither can hold its chamber below room temperature.",
+    "summary": "For 1536-well TRF, the Revvity EnVision Nexus is faster than the Agilent BioTek Synergy Neo2. The Nexus reads two colors at once on its filter path. The Neo2 gives you a monochromator, so you can change dyes or absorbance wavelengths without buying another part. Neither reader can hold its chamber below room temperature.",
     "author": {
       "name": "Discovery in Practice",
       "url": "https://discoveryinpractice.com/"
@@ -2728,8 +2728,8 @@
       "Microplate readers",
       "Screening equipment"
     ],
-    "content_version": "1.2",
-    "content_sha256": "d4c0f96341d33e80202f9d20c3483ad1b5fbed6269c2399ea7d069720ed15132",
+    "content_version": "1.3",
+    "content_sha256": "51ac548b94f79ce8b10655e7ba52ccd0d84b45637572814ef8689990ac5b4e7e",
     "publication_status": "published",
     "license": "CC-BY-4.0",
     "date_published": "2026-12-10",
@@ -2741,7 +2741,7 @@
     "id": "synergy-neo2-vs-pherastar-fsx-comparison",
     "title": "Agilent BioTek Synergy Neo2 vs BMG PHERAstar FSX: plate reader comparison (multimode microplate readers)",
     "canonical_url": "https://discoveryinpractice.com/compare/synergy-neo2-vs-pherastar-fsx-comparison/",
-    "summary": "The Agilent BioTek Synergy Neo2 and the BMG LABTECH PHERAstar FSX are both built for screening. The PHERAstar FSX suits labs running TR-FRET, FP, Alpha and BRET side by side: its bar-coded optic modules stay loaded, both colors of a ratio are read at once on matched detectors, and Alpha has its own laser. The Synergy Neo2 adds a monochromator for fluorescence spectra, which the PHERAstar FSX doesn’t have; it holds two filter cubes on top, needs separate cubes to read from below, and moves a cube for every Alpha well.",
+    "summary": "For a lab running TR-FRET, FP, Alpha and BRET side by side, the BMG LABTECH PHERAstar FSX keeps its bar-coded optic modules loaded and gives Alpha its own laser. The Agilent BioTek Synergy Neo2 has a monochromator for fluorescence spectra. The PHERAstar FSX doesn’t. The Neo2 takes two filter cubes on top and separate cubes for bottom reads.",
     "author": {
       "name": "Discovery in Practice",
       "url": "https://discoveryinpractice.com/"
@@ -2750,8 +2750,8 @@
       "Microplate readers",
       "Screening equipment"
     ],
-    "content_version": "1.2",
-    "content_sha256": "64c21abe6b344790978729363898bcfa7268aa12b75c4fac2b5923aebc16712a",
+    "content_version": "1.3",
+    "content_sha256": "9a37e68730c21f9ba025942d704e315c70dfb700f95c0fde677cfebd46cdf475",
     "publication_status": "published",
     "license": "CC-BY-4.0",
     "date_published": "2026-12-10",
@@ -2763,7 +2763,7 @@
     "id": "synergy-neo2-vs-tecan-spark-comparison",
     "title": "Agilent BioTek Synergy Neo2 vs Tecan Spark: plate reader comparison (multimode microplate readers)",
     "canonical_url": "https://discoveryinpractice.com/compare/synergy-neo2-vs-tecan-spark-comparison/",
-    "summary": "The Agilent BioTek Synergy Neo2 and the Tecan Spark are both sold as high-end multimode microplate readers. The Synergy Neo2 suits filter-based screening on fixed assays, with a TRF laser on some builds; changing assays means changing filter cubes by hand, and its Alpha read moves a cube for every well. The Tecan Spark suits cell-based work that needs imaging, lid handling and gas control; its sensitivity depends on a mirror matched to the dye and on which module grade is on the quote. Neither sets the gain for each well inside one read.",
+    "summary": "The Agilent BioTek Synergy Neo2 suits labs running fixed, filter-based screens. Some builds include a TRF laser. The Tecan Spark suits cell-based work that calls for imaging, lid handling and gas control. Its sensitivity depends on the module grade you order and how well the mirror matches the dye. Neither reader sets gain separately for every well within a single read.",
     "author": {
       "name": "Discovery in Practice",
       "url": "https://discoveryinpractice.com/"
@@ -2772,8 +2772,8 @@
       "Microplate readers",
       "Screening equipment"
     ],
-    "content_version": "1.2",
-    "content_sha256": "bec2912602d0faf1c59cfe1893cb5507fc67d855218ad4ab91a2c5cc92ef8efe",
+    "content_version": "1.3",
+    "content_sha256": "9aae23bcde1f149569025cdf6578ce4f6d33fc7735dd2a1b017f937c84a24dc0",
     "publication_status": "published",
     "license": "CC-BY-4.0",
     "date_published": "2026-12-10",
@@ -2807,7 +2807,7 @@
     "id": "tecan-spark-vs-clariostar-plus-comparison",
     "title": "Tecan Spark vs BMG CLARIOstar Plus: plate reader comparison (multimode microplate readers)",
     "canonical_url": "https://discoveryinpractice.com/compare/tecan-spark-vs-clariostar-plus-comparison/",
-    "summary": "The Tecan Spark and the BMG LABTECH CLARIOstar Plus are both multimode microplate readers with monochromators and filters. The CLARIOstar Plus suits labs that change dyes, run kinetics over a wide signal range, or need BRET, FP and HTRF with nothing to fit: its monochromator, dichroic and gain are set in software. The Tecan Spark suits labs that need cell imaging, lid handling, humidity control or cooling below room temperature, and it needs its enhanced modules for 1536-well plates and its best sensitivity.",
+    "summary": "The BMG LABTECH CLARIOstar Plus suits labs that change dyes, run kinetics across a wide signal range or need BRET, FP and HTRF without fitting parts. The Tecan Spark suits labs that need cell imaging, lid handling, humidity control or cooling below room temperature. For 1536-well plates and the Spark’s best sensitivity, you need the enhanced modules.",
     "author": {
       "name": "Discovery in Practice",
       "url": "https://discoveryinpractice.com/"
@@ -2816,8 +2816,8 @@
       "Microplate readers",
       "Screening equipment"
     ],
-    "content_version": "1.2",
-    "content_sha256": "de1602b319918b13d60335a456b6dae23d684db38f0ee070906e9be894a8aad0",
+    "content_version": "1.3",
+    "content_sha256": "a5d6fd9d1e16d65982c3eb4facb38fb84eed31a43fc45abc745ea0a3d863e589",
     "publication_status": "published",
     "license": "CC-BY-4.0",
     "date_published": "2026-12-10",
@@ -2829,7 +2829,7 @@
     "id": "tecan-spark-vs-spectramax-id3-id5-comparison",
     "title": "Tecan Spark vs Molecular Devices SpectraMax iD3 and iD5: plate reader comparison (multimode microplate readers)",
     "canonical_url": "https://discoveryinpractice.com/compare/tecan-spark-vs-spectramax-id3-id5-comparison/",
-    "summary": "The Tecan Spark and the Molecular Devices SpectraMax iD3 and iD5 are both monochromator-based multimode microplate readers. The Tecan Spark covers more ground: AlphaScreen, 1536-well plates, imaging and cooling, most of it through enhanced modules and accessories. The SpectraMax iD3 and iD5 suit walk-up endpoint reads on a touchscreen; the iD3 has no FP or TRF and neither model reads AlphaScreen. On both, the brochure prints better figures than the manual guarantees, and neither sets the gain for each well inside one read.",
+    "summary": "The Tecan Spark offers AlphaScreen, 1536-well plates, imaging and cooling, mostly through enhanced modules and accessories. The Molecular Devices SpectraMax iD3 and iD5 suit walk-up endpoint reads on a touchscreen. The iD3 lacks FP and TRF, and neither iD model reads AlphaScreen. Neither product line sets gain per well within a single read.",
     "author": {
       "name": "Discovery in Practice",
       "url": "https://discoveryinpractice.com/"
@@ -2838,8 +2838,8 @@
       "Microplate readers",
       "Screening equipment"
     ],
-    "content_version": "1.2",
-    "content_sha256": "2d0ac21fe2c6b5b20872a5558a2daaa801c7fc87e5f5719c3b2e556572f14a71",
+    "content_version": "1.3",
+    "content_sha256": "2187be10dcba2d6ee3783555378bff847ec38e0a6a896113e007183331841417",
     "publication_status": "published",
     "license": "CC-BY-4.0",
     "date_published": "2026-12-10",
@@ -2851,7 +2851,7 @@
     "id": "tecan-spark-vs-synergy-h1-comparison",
     "title": "Tecan Spark vs Agilent BioTek Synergy H1: plate reader comparison (multimode microplate readers)",
     "canonical_url": "https://discoveryinpractice.com/compare/tecan-spark-vs-synergy-h1-comparison/",
-    "summary": "The Tecan Spark and the Agilent BioTek Synergy H1 are multimode microplate readers that pair a monochromator with filters. The Tecan Spark covers more ground: AlphaScreen, 1536-well plates, imaging, cooling and humidity control, most of it through enhanced modules and accessories. The Synergy H1 is a compact reader for plates up to 384 wells, with incubation to 70 °C on four part numbers and no Alpha. Both print 0.25 pM of fluorescein on filters and guarantee 10 pM, a new dye can mean a part on either, and neither sets the gain for each well inside one read.",
+    "summary": "The Tecan Spark offers AlphaScreen, 1536-well plates, imaging, cooling and humidity control, mostly through enhanced modules and accessories. The compact Agilent BioTek Synergy H1 takes plates up to 384 wells and offers incubation to 70 °C on four part numbers. It has no Alpha mode. Neither reader sets gain separately for each well in one read.",
     "author": {
       "name": "Discovery in Practice",
       "url": "https://discoveryinpractice.com/"
@@ -2860,8 +2860,8 @@
       "Microplate readers",
       "Screening equipment"
     ],
-    "content_version": "1.2",
-    "content_sha256": "c62c29393bf57eeb09d084f6b6cd3caa00546fb2719eff66f62ea5cd88eea960",
+    "content_version": "1.3",
+    "content_sha256": "7baf9fa68842edc3ceac52d247cf4da5fc6b95115cc712d74c518103820dd64c",
     "publication_status": "published",
     "license": "CC-BY-4.0",
     "date_published": "2026-12-10",
@@ -2873,7 +2873,7 @@
     "id": "tecan-spark-vs-varioskan-lux-comparison",
     "title": "Tecan Spark vs Thermo Scientific Varioskan LUX: plate reader comparison (multimode microplate readers)",
     "canonical_url": "https://discoveryinpractice.com/compare/tecan-spark-vs-varioskan-lux-comparison/",
-    "summary": "The Tecan Spark and the Thermo Scientific Varioskan LUX are monochromator-based multimode microplate readers with one fluorescence detector. The Tecan Spark covers more ground: filters beside the monochromator, FP, imaging, cooling and humidity control, most of it through enhanced modules and accessories, and its sensitivity depends on a mirror matched to the dye. The Varioskan LUX has no software install limit and reads AlphaScreen with an LED; it reads fluorescence through a fixed 12 nm slit with no filter path, has no FP, needs an adapter for each plate type and recalibrates every ten minutes during a run. Neither holds a wide signal range through a kinetic.",
+    "summary": "The Tecan Spark combines filters with a monochromator and offers FP, imaging, cooling and humidity control, mostly through enhanced modules and accessories. The Thermo Scientific Varioskan LUX reads AlphaScreen with an LED and puts no limit on software installations. It has no FP. Neither reader maintains a wide signal range throughout a kinetic run.",
     "author": {
       "name": "Discovery in Practice",
       "url": "https://discoveryinpractice.com/"
@@ -2882,8 +2882,8 @@
       "Microplate readers",
       "Screening equipment"
     ],
-    "content_version": "1.2",
-    "content_sha256": "e49987df4dd960181cfcf63c932a8b5e383b30aa214ac897e449b82bab85ba44",
+    "content_version": "1.3",
+    "content_sha256": "3e7964a03e792fba811ee1aaf88cafbddf2ad0fa3591b498a74c2cee89ea4530",
     "publication_status": "published",
     "license": "CC-BY-4.0",
     "date_published": "2026-12-10",
@@ -2917,7 +2917,7 @@
     "id": "vantastar-vs-spectramax-id3-id5-comparison",
     "title": "BMG VANTAstar vs Molecular Devices SpectraMax iD3 and iD5: plate reader comparison (multimode microplate readers)",
     "canonical_url": "https://discoveryinpractice.com/compare/vantastar-vs-spectramax-id3-id5-comparison/",
-    "summary": "The BMG LABTECH VANTAstar and the Molecular Devices SpectraMax iD3 and iD5 are compact benchtop multimode microplate readers. The VANTAstar suits kinetics, FP, TR-FRET, BRET and cell assays read from below: the gain is set per well at every timepoint, bandwidth runs from 8 to 100 nm, and nothing is fitted by tool. The SpectraMax iD3 and iD5 suit walk-up endpoint reads on a touchscreen and offer a stacker; a kinetic runs at one fixed gain, the iD3 has no FP or TRF, and the iD5 needs a customer-fitted module for TR-FRET.",
+    "summary": "For a kinetic run, the BMG LABTECH VANTAstar sets gain for each well at every timepoint. It suits kinetics, FP, TR-FRET, BRET and cell assays read from below. The Molecular Devices SpectraMax iD3 and iD5 suit walk-up endpoint reads on a touchscreen and offer a stacker. The iD keeps one gain throughout a kinetic run.",
     "author": {
       "name": "Discovery in Practice",
       "url": "https://discoveryinpractice.com/"
@@ -2926,8 +2926,8 @@
       "Microplate readers",
       "Screening equipment"
     ],
-    "content_version": "1.2",
-    "content_sha256": "ffef0feeda6ebd6ebe4e3f766906a52180017e73cc205a8e1be1e5c6ef72a7dd",
+    "content_version": "1.3",
+    "content_sha256": "a7954f036d1625afb600d1166e2735ad945753dd4743d09cc4fb553500fe952a",
     "publication_status": "published",
     "license": "CC-BY-4.0",
     "date_published": "2026-12-10",

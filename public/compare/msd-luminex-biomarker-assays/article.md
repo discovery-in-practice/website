@@ -1,12 +1,12 @@
 # Choosing MSD Luminex and alternative biomarker assays
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/compare/msd-luminex-biomarker-assays/
 
 Select the panel that can quantify the biology in your actual samples
 
-A multiplex panel can promise dozens of answers from one small sample. Those proteins may occupy very different concentration ranges. Dilution that rescues an abundant chemokine can push a scarce cytokine below quantification. Choose a workable sample dilution at which the analytes of interest remain quantifiable together.
+A multiplex panel can promise dozens of answers from one small sample. The concentrations of those proteins may fall in very different ranges. Dilution that rescues an abundant chemokine can push a scarce cytokine below quantification. Choose a workable sample dilution at which the analytes of interest remain quantifiable together.
 
 This guide compares Meso Scale Discovery electrochemiluminescence, Luminex xMAP bead assays, conventional ELISA, Ella microfluidic immunoassays and bead-based Simoa. Olink proximity extension assays provide a separate option for broader profiling. Choose by analyte, matrix, concentration range and workflow. The exact kit and sample preparation determine how well a platform serves the study.
 

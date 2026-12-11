@@ -1,6 +1,6 @@
 # What causes crosstalk in 384- and 1536-well plates?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/crosstalk-384-1536-well-plates/
 
@@ -12,7 +12,7 @@ Optical crosstalk occurs when the detector assigned to one well also collects li
 
 Consider a constructed example on a linear signal scale. A bright well emits a signal corresponding to 1,000,000 relative light units (RLU), and 0.01% of that response appears in its neighbor's reading. The neighbor acquires 100 RLU of unwanted signal. If its true signal is 100 RLU, the measured result doubles. If its true signal is 10,000 RLU, the same leakage raises it by only 1%.
 
-The same leakage fraction produces very different errors in the two samples. That is why a plate containing only equally bright standards can be a poor challenge for interwell isolation.
+The same leakage fraction produces very different errors in the two samples. A plate of equally bright standards can therefore be a poor test of interwell isolation.
 
 Light can reach the detector through inadequately opaque material or through collection paths that admit neighboring emission. Masking, apertures, focus and plate positioning can limit those paths. Promega's bioluminescence guidance emphasizes isolating the measured well and using opaque plates; its comparison includes bright wells beside nominally empty positions. [1]
 
@@ -42,4 +42,4 @@ If correction is needed, retain raw readings and test it on independently prepar
 
 1. Wieczorek D, Hooper K, Bjerke M. Promega. [How Sensitivity and Crosstalk Affect Your Bioluminescent Assay Results](https://www.promega.com/resources/pubhub/2019/how-sensitivity-and-crosstalk-affect-your-bioluminescent-assay-results/), June 2019, tpub_212. Well isolation, opacity and bright-neighbor testing; historical product rankings are not generalized.
 
-2. Promega. [CellTiter-Glo 2.0 Assay Technical Manual TM403](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/), archived revision January 2023, PDF pp. 7 and 11. Temperature, stabilization and clear-bottom plate caveats.
+2. Promega. [CellTiter-Glo 2.0 Assay Technical Manual TM403](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/), revision January 2023, PDF pp. 7 and 11. Temperature, stabilization and clear-bottom plate caveats.

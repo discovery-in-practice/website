@@ -1,6 +1,6 @@
 # How can I tell whether the liquid in my plate has reached the reader's temperature setpoint?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/plate-liquid-temperature-reader-setpoint/
 
@@ -12,7 +12,7 @@ Measure representative liquid temperatures under actual plate-handling condition
 
 Air, plate plastic and liquid exchange heat at different rates. A chamber may recover its setpoint quickly after loading while the liquid continues warming or cooling. Reagents added just before reading can create another temperature step. A lid, a different fill volume or a different plate material can change the response.
 
-Promega's CellTiter-Glo 2.0 manual warns that plates in tall stacks equilibrate more slowly than plates in a single layer. Incomplete equilibration can create center-to-edge differences, with the pattern also depending on position in the stack. [2] Equal time on the bench therefore need not mean equal liquid temperature.
+Promega's CellTiter-Glo 2.0 manual warns that plates in tall stacks equilibrate more slowly than plates in a single layer. Incomplete equilibration can create differences between the center and the edges. The pattern also depends on where the plate sits in the stack. [2] Equal time on the bench therefore need not mean equal liquid temperature.
 
 ## A nearly completed temperature change can still matter
 

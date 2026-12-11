@@ -1,6 +1,6 @@
 # Why does my HTRF assay still have high background after I increase the delay time?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/htrf-high-background-delay-time/
 
@@ -20,7 +20,7 @@ Unwanted donor emission admitted by the acceptor optics is long-lived too. Nonsp
 
 Buffer or assay-matrix blank: high delayed raw readings without labelled reagents point toward matrix emission, contamination, plate effects or instrumental background. Match the sample medium and compound solvent. Inspect both channels; a large ratio made from two near-blank readings is difficult to interpret.
 
-Donor-only control: a 665 nm response associated with the donor can reveal donor emission admitted by the acceptor channel. Keep donor concentration and matrix matched. The result motivates a check of emission filters, spectral blocking and the reader's validated assay configuration. It is not, by itself, proof that a component is defective.
+Donor-only control: a 665 nm response associated with the donor can reveal donor emission admitted by the acceptor channel. Keep donor concentration and matrix matched. That result is a reason to check the emission filters, spectral blocking and the reader's validated assay configuration. It is not, by itself, proof that a component is defective.
 
 Acceptor-only control: residual delayed response can reveal direct-excitation background or another contribution in that preparation. Compare it with the matched matrix blank. Do not assume that all of it represents donor-to-acceptor transfer when no donor is present.
 

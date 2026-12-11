@@ -1,12 +1,12 @@
 # Why are repeated readings of one well precise while replicate wells disagree?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/repeat-reads-versus-replicate-wells/
 
 Separate reader repeatability from dispensing, cell loading, position effects and preparation variability using a staged comparison.
 
-Repeated readings estimate variation from measuring the same preparation. Independently prepared wells also capture dispensing, cell number, mixing, incubation and position effects. A poorly prepared well can produce very consistent repeated readings. Separate these sources of variation before changing the optics or collecting more readings from every well.
+Repeated readings estimate variation from measuring the same preparation. Independently prepared wells also capture dispensing, cell number, mixing, incubation and position effects. A poorly prepared well can produce very consistent repeated readings. Distinguish these sources of variation before changing the optics or adding more reads to every well.
 
 ## Repetition preserves the original preparation
 
@@ -42,6 +42,6 @@ Compare groups at balanced times and retain the preparation hierarchy in the ana
 
 1. Tecan. [Infinite 200 PRO Instructions for Use](https://www.tecan.com/hubfs/30125944_IFU_Infinite200-PRO_V1_4_English_German-Warnings.pdf), revision 1.4, June 2021, pp. 143–144. Separate tests of plate uniformity and repeated-read precision; historical instrument-specific procedures.
 
-2. [Microplate Selection and Recommended Practices in High-throughput Screening and Quantitative Biology](https://www.ncbi.nlm.nih.gov/books/NBK558077/). Assay Guidance Manual. Previously archived full chapter; plate geometry, handling, mixing and position effects.
+2. [Microplate Selection and Recommended Practices in High-throughput Screening and Quantitative Biology](https://www.ncbi.nlm.nih.gov/books/NBK558077/). Assay Guidance Manual. Plate geometry, handling, mixing and position effects.
 
-3. Promega. [CellTiter-Glo 2.0 Assay Technical Manual TM403](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/), archived revision January 2023, PDF pp. 7 and 11. Room-temperature equilibration, stabilization and temperature effects on intensity and decay.
+3. Promega. [CellTiter-Glo 2.0 Assay Technical Manual TM403](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/), revision January 2023, PDF pp. 7 and 11. Room-temperature equilibration, stabilization and temperature effects on intensity and decay.

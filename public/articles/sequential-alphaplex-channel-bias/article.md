@@ -1,12 +1,12 @@
 # Can sequential AlphaPlex channel reads bias the result even if both channels look stable?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/sequential-alphaplex-channel-bias/
 
 See how AlphaPlex channel order can bias a repeatable ratio, and how simultaneous dual emission and matched reading-history controls help.
 
-A consistent difference between first and second AlphaPlex readings can bias one channel even when each channel is precise. Revvity's development guide describes a second sequential reading that can lose a few percent of signal through oxidation of protein recognition elements during the first measurement. Simultaneous dual-emission detection avoids the extra excitation required by that sequential arrangement. [1]
+Even if both channels are precise, a consistent difference between the first and second AlphaPlex readings can bias one channel. Revvity's development guide describes a second sequential reading that can lose a few percent of signal through oxidation of protein recognition elements during the first measurement. Simultaneous dual-emission detection avoids the extra excitation required by that sequential arrangement. [1]
 
 ## How channel order changes a ratio
 

@@ -1,6 +1,6 @@
 # Waiting longer can move the competition curve
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/incubation-time-competition-assay-ic50/
 
@@ -14,7 +14,7 @@ IC subscript 50
 
  shifts from 5 to 15 nM. The brighter measurement has a different competition curve. [1]
 
-Those times belong to the assay described in the historical guide. The example shows how an incubation can improve the signal while changing the result; each Alpha assay needs its own timing qualification.
+Those times apply to the assay described in the historical guide. The example shows how an incubation can improve the signal while changing the result; each Alpha assay needs its own timing qualification.
 
 ## What is still happening in the well
 

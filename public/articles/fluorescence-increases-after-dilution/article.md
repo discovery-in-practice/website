@@ -1,12 +1,12 @@
 # Why does my sample get brighter when I dilute it?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/fluorescence-increases-after-dilution/
 
 Distinguish raw fluorescence from dilution-corrected recovery, then investigate inner-filter effects, antigen excess, matrix interference and overload.
 
-Dilution can relieve optical absorption, molecular quenching or assay inhibition strongly enough that the measured signal rises despite less sample being present. In a sandwich assay, dilution can also relieve antigen excess and restore productive complexes. Keep raw readings and dilution-corrected results in separate worksheet columns so it is clear which one increased. [1,2]
+Dilution can relieve optical absorption, molecular quenching or assay inhibition strongly enough that the measured signal rises despite less sample being present. Diluting the sample in a sandwich assay can also relieve antigen excess and restore productive complexes. Keep raw readings and dilution-corrected results in separate worksheet columns so it is clear which one increased. [1,2]
 
 ## Keep the raw result beside the corrected result
 

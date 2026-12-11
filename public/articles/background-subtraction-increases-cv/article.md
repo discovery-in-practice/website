@@ -1,6 +1,6 @@
 # Why does subtracting background make my CV worse?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/background-subtraction-increases-cv/
 
@@ -20,7 +20,7 @@ For independent sample and blank estimates, subtraction gives:
 
 u subscript net raised to (2) = u subscript sample raised to (2) + u subscript blank raised to (2)
 
-The u terms are standard uncertainties in the same units as the readings; their squares are variances. For correlated estimates, subtract twice their covariance from the right-hand side. NIST's uncertainty framework includes both cases. [2]
+The u terms give the standard uncertainties in the same units as the readings. Squaring them gives the variances. For correlated estimates, subtract twice their covariance from the right-hand side. NIST's uncertainty framework includes both cases. [2]
 
 For example, suppose a single sample reading has a standard uncertainty of 20 RLU. A blank mean from four independent readings, each with an SD of 20 RLU, has a standard uncertainty of 10 RLU, assuming a stable blank. Their independent difference has a standard uncertainty of approximately 22.4 RLU: the square root of 20² + 10². That uncertainty is about 22.4% of a 100 RLU net estimate.
 
@@ -40,8 +40,8 @@ Save raw and corrected means, SDs and the blank-estimation method. As the net me
 
 ## References
 
-1. National Institute of Standards and Technology (NIST). [Coefficient of Variation](https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm). Definition, ratio-scale requirement and behavior near zero; checked 29 September 2026.
+1. National Institute of Standards and Technology (NIST). [Coefficient of Variation](https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm). Definition, ratio-scale requirement and behavior near zero.
 
-2. National Institute of Standards and Technology (NIST). [Combining uncertainty components](https://physics.nist.gov/cuu/Uncertainty/combination.html). Propagation of uncertainty, covariance and independent input quantities; checked 29 September 2026. Numerical examples here are derived illustrations.
+2. National Institute of Standards and Technology (NIST). [Combining uncertainty components](https://physics.nist.gov/cuu/Uncertainty/combination.html). Propagation of uncertainty, covariance and independent input quantities. Numerical examples here are derived illustrations.
 
 3. Hamamatsu Photonics. [Photomultiplier Tubes: Basics and Applications, fourth edition](https://www.hamamatsu.com/resources/pdf/etd/PMT_handbook_v4E.pdf), April 2017, printed pp. 149–153 (PDF pp. 162–166). Counting linearity, background and signal-to-noise relationships.

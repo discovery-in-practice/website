@@ -1,6 +1,6 @@
 # The ratio survived but the precision did not
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/fp-ratio-photon-loss-precision/
 
@@ -10,7 +10,7 @@ Two wells return 200 millipolarization units. One contains a bright tracer. The 
 
 Proportional attenuation removes light from both polarization channels without necessarily moving the expected ratio. It also leaves fewer photons from which to estimate that ratio. A compound can therefore escape an interference check based on the mean polarization while making individual wells less trustworthy.
 
-Hall and colleagues describe this distinction in their review of fluorescence polarization screening: proportional optical interference can spare the FP value while reducing precision. Additive fluorescence behaves differently and can shift the value itself. [1] The raw intensities help distinguish those failures.
+Hall and colleagues describe this distinction in their review of fluorescence polarization screening: proportional optical interference can spare the FP value while reducing precision. Additive fluorescence behaves differently and can shift the value itself. [1] The raw intensities help tell these failure modes apart.
 
 ## The same answer from fewer photons
 
@@ -32,7 +32,7 @@ These are standard deviations of individual measurements under the model, not st
 
 ## Background makes the bargain worse
 
-Now give each channel a fixed background contribution averaging 1,000 detected counts. Assume its mean is known accurately enough that uncertainty in the blank estimate can be neglected. Subtraction removes those mean counts from the channel values used to calculate polarization. It leaves the background photons' counting variance in the measurement.
+Now give each channel a fixed background contribution averaging 1,000 detected counts. Assume we know its mean well enough to neglect uncertainty in the blank estimate. Subtraction removes those mean counts from the channel values used to calculate polarization. It leaves the background photons' counting variance in the measurement.
 
 With A and B now denoting the net signal means, the variance contributions must use the gross photon counts. For independent channels:
 

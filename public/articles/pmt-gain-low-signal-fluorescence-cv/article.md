@@ -1,6 +1,6 @@
 # Why can increasing PMT gain make low-signal fluorescence CV worse?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/pmt-gain-low-signal-fluorescence-cv/
 
@@ -16,7 +16,7 @@ For positive mean signals, CV is 100 times the standard deviation (SD) divided b
 
 CV = 100 × (SD) divided by (mean)
 
-Suppose a sample has a mean of 100 relative fluorescence units (RFU) and an SD of 10 RFU. Its CV is 10%. Multiplying every reading by five produces a mean of 500 RFU and an SD of 50 RFU: still 10%. This is an arithmetic example, not a measurement of a reader.
+Suppose a sample has a mean of 100 relative fluorescence units (RFU) and an SD of 10 RFU. Its CV is 10%. Multiplying every reading by five produces a mean of 500 RFU and an SD of 50 RFU: still 10%. These numbers come from arithmetic, not from measurements on a reader.
 
 Real amplification has its own noise characteristics. Hamamatsu describes photon shot noise, dark noise and multiplication noise separately. Their relative contributions depend on the detector and operating conditions. A higher voltage can also change dark output or the relative importance of different noise sources. Blank and stable-reference measurements help establish whether that matters in your reader. [1]
 

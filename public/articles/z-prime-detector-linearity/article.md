@@ -1,6 +1,6 @@
 # A better Z′ can hide a worse measurement
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/z-prime-detector-linearity/
 
@@ -20,7 +20,7 @@ Here, μ is the mean and σ is the standard deviation. Larger separation raises 
 
 Z′ uses the numbers supplied by the reader. It cannot tell you whether those numbers remain proportional to light input, particularly between the two controls where many compounds will fall.
 
-Simply reducing every value by 20% cannot improve Z′. Both the standard deviations and the difference between the means fall by 20%, leaving their ratio unchanged. The problem considered here is nonlinear compression: the brighter signals lose a greater fraction of their counts.
+Simply reducing every value by 20% cannot improve Z′. Both the standard deviations and the difference between the means fall by 20%, leaving their ratio unchanged. With nonlinear compression, brighter signals lose a greater fraction of their counts.
 
 ## How photon counting loses proportionality
 

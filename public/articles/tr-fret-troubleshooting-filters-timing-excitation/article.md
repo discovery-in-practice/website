@@ -1,6 +1,6 @@
 # TR-FRET: waiting doesn’t fix the wrong photons
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/tr-fret-troubleshooting-filters-timing-excitation/
 
@@ -32,7 +32,7 @@ A subscript measured = F + αD + B
 
 F is the desired sensitized acceptor signal, D is the measured donor-channel signal, α describes donor leakage into the acceptor channel, and B is other background. This is an illustrative linear model; α depends on the spectra and detection paths, and B can include several mechanisms.
 
-Suppose the useful acceptor signal is 100 units in the low control and 1,000 in the high control. Hold donor emission constant between controls and set other background to zero. Compare two hypothetical optical selections:
+Say the useful acceptor signal measures 100 units in the low control and 1,000 in the high control. Hold donor emission constant between controls and set other background to zero. Compare two hypothetical optical selections:
 
 | Optical selection | Low control | High control | High/low window |
 | --- | --- | --- | --- |

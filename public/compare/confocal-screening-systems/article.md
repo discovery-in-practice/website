@@ -1,6 +1,6 @@
 # Automated confocal screening: compare the result, not the camera speed
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/compare/confocal-screening-systems/
 
@@ -14,7 +14,7 @@ This comparison focuses on automated microplate systems: Revvity Opera Phenix Op
 
 | The finding | Technology and product evidence | Trade-offs and controls | What it means |
 | --- | --- | --- | --- |
-| The configuration matters as much as the family name.CURRENT PRODUCTS · OPTIONS | Opera Phenix OptIQ has one-, two- and four-camera configurations. ImageXpress HCS.ai includes Widefield, LED Confocal and laser Advanced versions. Operetta CLS Quattro needs its confocal option. | A family-level brochure can describe capabilities missing from an individual quote. Molecular Devices now marks Confocal HT.ai discontinued and directs buyers to HCS.ai. | Build the comparison from the exact bill of materials: cameras, disk, objectives, illumination, climate, liquid handling and analysis licenses. A quote that says only the family name is not enough to establish parity. Product naming checked September 2026.Sources: C01, C04, C06, C08. |
+| The configuration matters as much as the family name.CURRENT PRODUCTS · OPTIONS | Opera Phenix OptIQ has one-, two- and four-camera configurations. ImageXpress HCS.ai includes Widefield, LED Confocal and laser Advanced versions. Operetta CLS Quattro needs its confocal option. | A family-level brochure can describe capabilities missing from an individual quote. Molecular Devices now marks Confocal HT.ai discontinued and directs buyers to HCS.ai. | Build the comparison from the exact bill of materials: cameras, disk, objectives, illumination, climate, liquid handling and analysis licenses. A quote that says only the family name is not enough to establish parity.Sources: C01, C04, C06, C08. |
 | Several excitation colors do not mean several simultaneous images.ACQUISITION · CHANNEL TIMING | Multi-camera OptIQ and CV8000 configurations support up to four simultaneous colors; CQ3000 offers two with its second-camera option. The reviewed Operetta CLS, HCS.ai and CX7 LZR Pro layouts use one camera. | Single-camera color acquisition is generally successive in these layouts. Parallel cameras still require spectral separation, alignment and appropriate exposure choices. | Simultaneity is especially valuable when cells move, signals change rapidly or bleaching makes the second color different from the first. It also reduces repeated exposure groups. It does not eliminate spectral leakage, and it cannot make all stage, focusing and analysis overhead disappear.Sources: C01, C04, C06, C09, C12, C15. |
 
 ## Specifications
@@ -66,7 +66,7 @@ This comparison focuses on automated microplate systems: Revvity Opera Phenix Op
 
 ## About the sources
 
-Manufacturer specifications describe the named product and configuration; they are not independent all-vendor benchmarks. Row-level source IDs link to the references below. Calculations and practical interpretations are identified separately. No physical comparison or procurement quotation is represented by these tables.
+Each manufacturer’s specifications apply to the product and configuration named in the table. They don’t provide an independent benchmark across vendors. Use the source IDs in each row to find the references below. We label calculations and practical interpretations separately. The tables present neither a physical comparison nor a procurement quote.
 
 C01  [Revvity Opera Phenix OptIQ product and configuration matrix](https://www.revvity.com/product/opera-phenix-optiq-hh25000000)
 

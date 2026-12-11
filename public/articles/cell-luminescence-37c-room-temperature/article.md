@@ -1,6 +1,6 @@
 # Should I read a cell-based luminescence assay at 37°C or at room temperature?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/cell-luminescence-37c-room-temperature/
 
@@ -16,7 +16,7 @@ For this endpoint, a stable chamber near the validated room temperature helps pr
 
 ## A single endpoint read can still involve living cells
 
-RealTime-Glo MT is nonlytic. Living cells reduce a prosubstrate; the resulting substrate reaches NanoLuc luciferase in the surrounding medium and generates light. Promega provides both continuous-read and endpoint formats, and instructs preparation of the assay reagents in equilibrated 37°C medium. This assay remains nonlytic when the experiment uses only one endpoint read. [2]
+RealTime-Glo MT is nonlytic. Living cells reduce a prosubstrate; the resulting substrate reaches NanoLuc luciferase in the surrounding medium and generates light. Promega provides both continuous-read and endpoint formats, and instructs preparation of the assay reagents in equilibrated 37°C medium. The assay remains nonlytic even if you read it only once at the endpoint. [2]
 
 The manual allows immediate measurement after removal from a 37°C incubator to limit cooling, or equilibration to a consistent temperature before reading. It also describes setting a suitable luminometer to 37°C and discusses consistent measurements at 37°C or 22°C. [2] Select and qualify one approach for the experiment rather than letting the queue determine how far each plate cools.
 

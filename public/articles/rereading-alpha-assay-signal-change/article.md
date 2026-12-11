@@ -1,6 +1,6 @@
 # Why does rereading an Alpha assay change its signal?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/rereading-alpha-assay-signal-change/
 
@@ -34,7 +34,7 @@ A lower final signal in previously read wells supports a measurement-history eff
 
 Sequential AlphaPlex acquisition can expose the same sample before collecting its second emission channel. Simultaneous dual-emission detection collects both channels during one acquisition, avoiding the extra excitation required by that sequential arrangement. Properly calibrated paired detectors are useful here because the two observations share the same exposure history.
 
-Revvity also reports configuration-dependent differences in optical throughput and comparable assay sensitivity for its illustrated sequential and simultaneous setups. [2] Avoid turning fewer reads into a universal sensitivity multiplier. The practical benefit is shorter acquisition and a cleaner comparison of two emissions from the same sample state.
+Revvity also reports configuration-dependent differences in optical throughput and comparable assay sensitivity for its illustrated sequential and simultaneous setups. [2] Avoid turning fewer reads into a universal sensitivity multiplier. Acquisition takes less time, and you get a cleaner comparison of the two emissions from the same sample state.
 
 Keep the first valid result and record all rereads. If a rerun is needed, apply a predefined rule and compare it with controls that have the same exposure history. A rerun policy should define which result is retained before either reading is inspected.
 

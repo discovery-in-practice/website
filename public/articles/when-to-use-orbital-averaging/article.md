@@ -1,6 +1,6 @@
 # When should I use orbital averaging?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/when-to-use-orbital-averaging/
 
@@ -10,7 +10,7 @@ Use orbital averaging when fluorescence varies across a well and a center readin
 
 ## Repeating one position does not sample the rest of the well
 
-A reader can produce highly repeatable measurements of a small region that contains unusually few cells. More flashes at that location may reduce photon-counting noise while leaving the sampling bias unchanged. Moving the measurement across the well addresses a different source of uncertainty.
+A reader can give you highly repeatable measurements even when the small area it samples contains unusually few cells. More flashes at that location may reduce photon-counting noise while leaving the sampling bias unchanged. Moving the measurement across the well addresses a different source of uncertainty.
 
 BMG LABTECH's heterogeneous-cell guidance includes green fluorescent protein (GFP)-expressing HeLa cells: 50,000 cells per well in a 96-well plate, measured from below at 482 nm excitation and 530 nm emission. Across ten replicate wells, scanning modes reduced the coefficient of variation (CV) relative to center readings. That is a configuration-specific example of spatial sampling helping a cell assay, rather than a guarantee for every cell type or plate. [2]
 

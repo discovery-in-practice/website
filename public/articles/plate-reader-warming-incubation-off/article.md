@@ -1,6 +1,6 @@
 # Why does my plate reader warm the plate when incubation is switched off?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/plate-reader-warming-incubation-off/
 
@@ -10,7 +10,7 @@ Switching off incubation disables intentional heating; it does not actively hold
 
 ## What happened before this plate matters
 
-A plate reader used repeatedly can behave differently from the same instrument after a long idle period. A preceding 37°C experiment, a warm automation enclosure or changes in laboratory air temperature can alter the next plate's starting conditions. Which mechanism dominates requires measurement; assay light alone cannot identify the source of heat.
+The same plate reader can behave differently after repeated use and after a long idle period. A preceding 37°C experiment, a warm automation enclosure or changes in laboratory air temperature can alter the next plate's starting conditions. Which mechanism dominates requires measurement; assay light alone cannot identify the source of heat.
 
 Some readers specify a controllable range beginning several degrees above ambient temperature. That is a heating specification, not a promise to maintain samples at room temperature. A chamber designed to regulate near room temperature, with cooling when required, can prevent an equilibrated plate from warming again during detection. BMG LABTECH's published engineering description gives an example of this capability; it is manufacturer documentation, not an independent comparison of all readers. [1]
 
@@ -40,6 +40,6 @@ For live-cell kinetic measurements, preserve the biological temperature specifie
 
 1. BMG LABTECH. [Advanced Assay Stability](https://www.bmglabtech.com/en/aas/). Manufacturer engineering description. Discusses internal heat and heating/cooling of the measurement chamber. Numerical competitive performance is not inferred here.
 
-2. Promega. [CellTiter-Glo 2.0 Assay Technical Manual TM403](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/). Archived revision January 2023; sections 3.B and 4.B, PDF pp. 7 and 11. Room-temperature assay handling and temperature-gradient guidance.
+2. Promega. [CellTiter-Glo 2.0 Assay Technical Manual TM403](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/). Revision January 2023; sections 3.B and 4.B, PDF pp. 7 and 11. Room-temperature assay handling and temperature-gradient guidance.
 
 3. Revvity. [AlphaLISA and AlphaScreen No-wash Assays](https://www.revvity.com/ask/alphalisa-and-alphascreen-no-wash-assays). Tips and FAQs. Guidance to read plates near 22°C and maintain consistent temperatures.

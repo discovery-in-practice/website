@@ -1,6 +1,6 @@
 # How should I optimize NanoBRET donor and acceptor filters?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/optimize-nanobret-donor-acceptor-filters/
 
@@ -37,7 +37,7 @@ That subtraction estimates a background contribution; its uncertainty remains. A
 
 Use the same sample preparation, substrate timing and validated temperature across configurations. Balance read order or use matched preparations if output changes during the comparison. Keep detector settings documented and verify both channels across their intended linear ranges.
 
-Simultaneous dual-emission collection with matched, calibrated photomultiplier tubes (PMTs) removes the interval between donor and acceptor observations. That is useful when brightness changes during sequential reads. It does not replace channel calibration or add photons to a weak signal. [2]
+Simultaneous dual-emission collection with matched, calibrated photomultiplier tubes (PMTs) removes the interval between donor and acceptor observations. That helps when brightness changes during sequential reads. It does not replace channel calibration or add photons to a weak signal. [2]
 
 Confirm the final filter choice with the expected positive and negative responses, replicate preparations and a concentration series. Save the actual centers, bandwidths or long-pass cutoffs in nm, detector settings and correction method. Include the optical specifications when transferring the method; a filter labelled “BRET” on another reader may transmit a different band.
 

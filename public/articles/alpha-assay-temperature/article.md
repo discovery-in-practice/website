@@ -1,6 +1,6 @@
 # Your Alpha assay is also a thermometer
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/alpha-assay-temperature/
 
@@ -58,7 +58,7 @@ Matching assay age does not isolate the detection chemistry: the different tempe
 
 ## Chamber temperature is not sample temperature
 
-A chamber temperature reading is useful, but it is not a measurement of every sample. The plate has thermal mass, its own starting temperature, and a finite rate of heat exchange. Well volume, plate design, seals, and stack position can all affect the time needed to equilibrate.
+The chamber reading is useful, but it doesn’t give you the temperature of each sample. The plate has thermal mass, its own starting temperature, and a finite rate of heat exchange. Well volume, plate design, seals, and stack position can all affect the time needed to equilibrate.
 
 The CellTiter-Glo 2.0 manual explains that temperature affects both luminescence intensity and decay. It also warns that plates cooling in tall stacks take longer to equilibrate than plates in a single layer, and that gradients can depend on a plate's position in the stack. [5] A long-lived glow gives you scheduling flexibility; it does not make light output independent of temperature.
 

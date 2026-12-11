@@ -1,6 +1,6 @@
 # Why does my assay have low Z-prime after moving from 384 to 1536 wells?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/low-z-prime-384-to-1536-wells/
 
@@ -24,7 +24,7 @@ Consider three constructed results on a common arbitrary response scale:
 | All responses scaled to one-quarter | 2,250 units | 150 units | 0.80 |
 | Quarter-sized gap, larger relative spread | 2,250 units | 300 units | 0.60 |
 
-Multiplying every individual result by the same positive constant scales both the gap and the standard deviations equally. Z′ is unchanged. A smaller photon count behaves differently: under ideal Poisson statistics, reducing collected photons fourfold doubles their relative counting uncertainty. A dimmer assay can therefore lose Z′ even when its chemistry preserves the expected fold response.
+Multiplying every result by the same positive constant scales the gap and standard deviations equally, leaving Z′ unchanged. A smaller photon count behaves differently: under ideal Poisson statistics, reducing collected photons fourfold doubles their relative counting uncertainty. A dimmer assay can therefore lose Z′ even when its chemistry preserves the expected fold response.
 
 ## What unchanged concentration leaves out
 
@@ -48,8 +48,8 @@ Temperature deserves its own check. Promega's CellTiter-Glo 2.0 protocol specifi
 
 1. Bray MA, Carpenter A. [Advanced Assay Development Guidelines for Image-Based High Content Screening and Analysis](https://www.ncbi.nlm.nih.gov/books/NBK126174/). Assay Guidance Manual, 2017 update. Statistical assessment of controls and assay quality.
 
-2. [Microplate Selection and Recommended Practices in High-throughput Screening and Quantitative Biology](https://www.ncbi.nlm.nih.gov/books/NBK558077/). Assay Guidance Manual. Plate geometry, dispensing, mixing and evaporation; previously archived full chapter reviewed.
+2. [Microplate Selection and Recommended Practices in High-throughput Screening and Quantitative Biology](https://www.ncbi.nlm.nih.gov/books/NBK558077/). Assay Guidance Manual. Plate geometry, dispensing, mixing and evaporation.
 
-3. Promega. [CellTiter-Glo 2.0 Assay Technical Manual TM403](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/), archived revision January 2023, sections 3.B and 4.B, PDF pp. 7 and 11. Equilibration, temperature and plate-selection caveats.
+3. Promega. [CellTiter-Glo 2.0 Assay Technical Manual TM403](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/), revision January 2023, sections 3.B and 4.B, PDF pp. 7 and 11. Equilibration, temperature and plate-selection caveats.
 
 4. Revvity. [HTRF Technical Booklet](https://resources.revvity.com/pdfs/gde-htrf-technical-booklet.pdf), pp. 13 and 20. Ratiometric detection and excitation-source guidance. Timing-error reduction is a mechanism-based inference, not a quantified advantage for every assay.

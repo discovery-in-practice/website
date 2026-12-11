@@ -1,6 +1,6 @@
 # Choosing a microplate: the plastic is part of the assay
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/choosing-microplates-surface-color-crosstalk/
 
@@ -38,7 +38,7 @@ Even an empty plate can contribute light. Revvity discusses phosphorescence from
 
 Suppose a bright well measures 1,000,000 units, while a neighboring weak sample would otherwise measure 100. If 0.1% of the bright-well signal appears in that neighbor, it contributes another 1,000 units. The weak sample now reports 1,100: eleven times its intended signal.
 
-These are illustrative numbers, not a specification for any plate or reader. The point is that leakage should be judged against the receiving well's useful signal, not only against the much larger source.
+These figures are illustrative, not specifications for a plate or reader. Judge leakage against the receiving well's useful signal, not just the much larger source.
 
 A practical plate comparison needs both bright wells and quiet neighbors. Use isolated bright wells surrounded by matrix blanks, with remote blanks for comparison. Add a checkerboard pattern to examine the combined contribution of multiple neighbors. Test more than one brightness and include the intended detector settings.
 

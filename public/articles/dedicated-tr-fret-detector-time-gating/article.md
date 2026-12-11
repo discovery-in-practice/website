@@ -1,6 +1,6 @@
 # What does a dedicated TR-FRET detector add beyond time-gating a general-purpose PMT?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/dedicated-tr-fret-detector-time-gating/
 
@@ -28,7 +28,7 @@ Optical rejection matters before the electronics apply any correction. Removing 
 
 Compare matched assay plates using reagent blanks, donor-only controls, acceptor-only controls and low and high assay controls. Scan delay and collection-window duration in microseconds (µs), recording pulse count and total read time in seconds (s). Preserve raw donor and acceptor values.
 
-At very short delays, prompt leakage or recovery may dominate. At longer delays, useful donor emission has also decayed. A lower blank at a longer delay is helpful only if the assay retains adequate precision and separation. Use the same source and timing when isolating a detector comparison; otherwise describe the result as a comparison of complete systems.
+At very short delays, prompt leakage or recovery may dominate. At longer delays, useful donor emission has also decayed. A lower blank at a longer delay is helpful only if the assay retains adequate precision and separation. To compare the detectors alone, use the same source and timing. Otherwise, describe the result as a comparison of complete systems.
 
 Simultaneous dual-emission acquisition allows matched donor and acceptor observations after the same excitation event. Confirm that both channels use the intended timing windows and remain linear across the assay range. Judge performance with replicate variability, control separation and weak-sample behavior at the required throughput. Keep the lowest acceptable acquisition time with the validated protocol, together with the raw-channel limits that made it acceptable.
 
@@ -36,6 +36,6 @@ Simultaneous dual-emission acquisition allows matched donor and acceptor observa
 
 1. Hamamatsu Photonics. [Photomultiplier Tubes: Basics and Applications, fourth edition](https://www.hamamatsu.com/resources/pdf/etd/PMT_handbook_v4E.pdf), April 2017, sections 4.3.2, 4.3.6–4.3.9 and 5.1.7. Gain, linearity, noise, afterpulsing, polarization dependence and detector gating.
 
-2. BMG LABTECH. [PHERAstar detection system](https://www.bmglabtech.com/en/pherastar-detection-system/). Manufacturer description of two matched detector pairs, including a pair optimized for time-resolved fluorescence. Complete page archived 29 September 2026; architecture is not independent performance validation.
+2. BMG LABTECH. [PHERAstar detection system](https://www.bmglabtech.com/en/pherastar-detection-system/). Manufacturer description of two matched detector pairs, including a pair optimized for time-resolved fluorescence. Architecture is not independent performance validation.
 
-3. Revvity. [HTRF Technical Booklet](https://resources.revvity.com/pdfs/gde-htrf-technical-booklet.pdf), pp. 9–13 and 20. Lanthanide donors, emission channels, delayed detection and excitation-source guidance. Archived complete PDF.
+3. Revvity. [HTRF Technical Booklet](https://resources.revvity.com/pdfs/gde-htrf-technical-booklet.pdf), pp. 9–13 and 20. Lanthanide donors, emission channels, delayed detection and excitation-source guidance.

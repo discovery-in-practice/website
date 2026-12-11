@@ -1,6 +1,6 @@
 # Why does an HTRF assay have good signal-to-background but poor Z-prime?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/htrf-good-signal-background-low-z-prime/
 
@@ -43,7 +43,7 @@ Repeat readings of a stable prepared plate using the same settings. If read repe
 
 When photon counts are limiting, compatible laser excitation, suitable filters and additional collection time may improve precision. Simultaneous dual-emission detection records donor and acceptor together, avoiding a time difference between the measurements. Matched, calibrated photomultiplier tubes (PMTs) can support consistent channel response, but neither matching nor simultaneity fixes a weak denominator or variable reagent addition.
 
-Revvity's HTRF Reader Control Kit separates optical checks from biological assay performance using donor and acceptor controls, blanks and defined calibrators. Passing that check does not establish that your cell preparation or binding reaction is reproducible. Follow the kit's own incubation and read windows. [3]
+Revvity's HTRF Reader Control Kit separates optical checks from biological assay performance using donor and acceptor controls, blanks and defined calibrators. Even if the check passes, the reproducibility of your cell preparation or binding reaction remains an open question. Follow the kit's own incubation and read windows. [3]
 
 Keep temperature and assay age consistent, and examine a realistic plate sequence. A ratio may cancel a shared optical fluctuation but cannot be assumed to cancel temperature-dependent binding or different changes in the two channels. Judge an optimization by the control distributions and the precision of relevant samples. Retain the raw channels so you can see what changed.
 

@@ -1,6 +1,6 @@
 # Why can crosstalk correction fix the mean but leave weak wells unreliable?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/crosstalk-correction-weak-well-noise/
 
@@ -12,7 +12,7 @@ Crosstalk correction can estimate and subtract the average light contributed by 
 
 Consider an illustrative photon-counting measurement. A weak well contributes a mean of 100 detected photons during one acquisition, while leaked light contributes 900. Assume independent Poisson arrivals, linear detection and no other noise. The detector receives a mean of 1,000 photons, with a standard deviation of about 31.6 photons.
 
-Even if the average leakage were known perfectly, subtracting 900 leaves a mean signal of 100 with the same standard deviation of 31.6. The coefficient of variation (CV) is therefore 31.6%. Without leakage, the ideal standard deviation would be 10 photons and the CV 10%. If optical suppression reduced the leakage to nine photons, the CV would be about 10.4%.
+Even if you knew the average leakage exactly, subtracting 900 would leave a mean signal of 100. The standard deviation would still be 31.6. The coefficient of variation (CV) is therefore 31.6%. Without leakage, the ideal standard deviation would be 10 photons and the CV 10%. If optical suppression reduced the leakage to nine photons, the CV would be about 10.4%.
 
 The calculation describes an ideal counting model; it does not specify the performance of a particular reader. An uncertain correction coefficient or noisy estimate of the neighboring signal can add further error. Relative light units (RLU) must not be substituted for photon counts unless their relationship to detected counts is established. [2]
 
@@ -44,4 +44,4 @@ Correction can still reduce bias and make an assay usable. Keep the raw data, do
 
 2. Hamamatsu Photonics. [Photomultiplier Tubes: Basics and Applications, fourth edition](https://www.hamamatsu.com/resources/pdf/etd/PMT_handbook_v4E.pdf), April 2017, printed pp. 152–153 (PDF pp. 165–166). Counting noise with background. The exact-background subtraction examples are derived calculations.
 
-3. Promega. [CellTiter-Glo 2.0 Assay Technical Manual TM403](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/), archived revision January 2023, sections 3.B and 4.B, PDF pp. 7 and 11. Temperature, plate equilibration and clear-bottom plate caveats.
+3. Promega. [CellTiter-Glo 2.0 Assay Technical Manual TM403](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/), revision January 2023, sections 3.B and 4.B, PDF pp. 7 and 11. Temperature, plate equilibration and clear-bottom plate caveats.

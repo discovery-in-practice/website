@@ -1,6 +1,6 @@
 # How do I test for injector carryover in a plate reader?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/test-plate-reader-injector-carryover/
 
@@ -26,7 +26,7 @@ Define the acceptable residual concentration from the next assay's tolerance. Th
 
 Promega's Dual-Luciferase manual describes Stop & Glo components adsorbing reversibly to plastic surfaces and later suppressing firefly luciferase when another reagent passes through the system. [1] Nano-Glo Dual-Luciferase likewise requires dedicated reagent paths and warns against using its Stop & Glo injector for firefly-luciferase or Ultra-Glo reagents, including CellTiter-Glo. [2]
 
-For a permitted changeover, challenge a fixed positive assay control with each collected dispense and compare recovery with uncontaminated reagent. An unchanged blank accompanied by reduced positive-control light reveals inhibition that a blank-only check would miss. Include weak and strong controls if the assay uses a broad signal range. This is a proposed qualification design; it does not override a manufacturer's dedicated-line requirement.
+For a permitted changeover, challenge a fixed positive assay control with each collected dispense and compare recovery with uncontaminated reagent. An unchanged blank accompanied by reduced positive-control light reveals inhibition that a blank-only check would miss. Include weak and strong controls if the assay uses a broad signal range. This proposed qualification design doesn’t override a manufacturer's requirement for a dedicated line.
 
 ## Separate fluid residue from optical leakage
 

@@ -1,6 +1,6 @@
 # Why can a white plate outperform a black plate in a TR-FRET assay?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/white-vs-black-plates-tr-fret-htrf/
 
@@ -12,7 +12,7 @@ A white plate can improve a time-resolved Förster resonance energy transfer (TR
 
 White surfaces reflect light that black surfaces absorb. Revvity's HTRF guidance reports higher absolute counts in white plates, often without a substantial change in signal-to-noise, and recommends white plates particularly for monochromator-based readers. Some assays, including IP-One, require them in that guidance. HTRF means homogeneous time-resolved fluorescence. [1]
 
-Those recommendations are especially relevant to photon-limited measurements. If a black plate leaves the donor or acceptor channel near its practical noise floor, the white plate's collection gain can improve precision. Higher gain on the detector does not replace missing photons.
+Those recommendations are especially relevant to photon-limited measurements. If a black plate leaves the donor or acceptor channel near its practical noise floor, the white plate's collection gain can improve precision. Turning up the detector gain can’t replace missing photons.
 
 A reader with intense, donor-compatible laser excitation, efficient collection optics and sensitive detectors suited to delayed donor and acceptor emission may collect adequate light in black plates at the required speed. This can preserve strong usable signal while limiting reflected background and stray light. That advantage depends on the complete optical system. A laser-equipped reader still needs background control and assay-specific plate qualification.
 
@@ -44,4 +44,4 @@ If black plates meet the assay's precision and sensitivity requirements with eff
 
 2. Hamamatsu Photonics. [Photomultiplier Tubes: Basics and Applications, fourth edition](https://www.hamamatsu.com/resources/pdf/etd/PMT_handbook_v4E.pdf), April 2017, printed pp. 149–153 (PDF pp. 162–166). Counting noise, background and count-rate nonlinearity. Numerical examples here are constructed.
 
-3. [Microplate Selection and Recommended Practices in High-throughput Screening and Quantitative Biology](https://www.ncbi.nlm.nih.gov/books/NBK558077/). Assay Guidance Manual. Archived full chapter; plate color, bottom material, surfaces and optical crosstalk.
+3. [Microplate Selection and Recommended Practices in High-throughput Screening and Quantitative Biology](https://www.ncbi.nlm.nih.gov/books/NBK558077/). Assay Guidance Manual. Plate color, bottom material, surfaces and optical crosstalk.

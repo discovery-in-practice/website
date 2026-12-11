@@ -1,6 +1,6 @@
 # Can I reuse the same FP G factor after changing filters, gain settings or readers?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/reuse-fp-g-factor-filters-gain-reader/
 
@@ -14,7 +14,7 @@ Tecan's Infinite 200 PRO instructions describe G as compensation for differences
 
 An FP reference needs an assigned polarization value under defined conditions. Thermo Fisher's PolarScreen protocol lists an FP reference kit for checking instrument accuracy and setting G. It also specifies different green and red optical settings: excitation/emission centers of 485/535 nm for green and 535/590 nm for red, with respective excitation/emission bandwidths of 25/20 nm. [2] A factor established in the green path is not automatically valid in the red path.
 
-Changing both channel gains by an identical multiplicative factor would leave their relative response unchanged in an ideal linear instrument. Real gain controls, detector responses and software corrections differ. A gain change therefore calls for verification; it does not imply that every instrument necessarily needs a different numerical G.
+Changing both channel gains by an identical multiplicative factor would leave their relative response unchanged in an ideal linear instrument. Real gain controls, detector responses and software corrections differ. After a gain change, verify G. The numerical value won’t necessarily need to change on every instrument.
 
 ## A small channel error can make a substantial mP shift
 
@@ -42,4 +42,4 @@ After a settings change, measure the reference and assay controls before committ
 
 2. Thermo Fisher Scientific. [PolarScreen Nuclear Receptor Competitor Assays Universal Protocol](https://documents.thermofisher.com/TFS-Assets/LSG/manuals/polarscreen_nr_competitor_assay_universal_man.pdf), MAN0007703 revision A.0, 12 March 2014, pp. 2–3 and 8. Green/red filter settings, FP reference kit, assay controls and room-temperature incubation; check the target-specific product sheet.
 
-3. BMG LABTECH. [PHERAstar detection system](https://www.bmglabtech.com/en/pherastar-detection-system/). Manufacturer description of two matched detector pairs, including a pair optimized for time-resolved fluorescence. Complete page archived 29 September 2026; architecture is not independent performance validation.
+3. BMG LABTECH. [PHERAstar detection system](https://www.bmglabtech.com/en/pherastar-detection-system/). Manufacturer description of two matched detector pairs, including a pair optimized for time-resolved fluorescence. Architecture is not independent performance validation.

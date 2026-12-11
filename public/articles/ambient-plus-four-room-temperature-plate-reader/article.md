@@ -1,12 +1,12 @@
 # Can a reader specified as “ambient +4°C” keep my assay at room temperature?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/ambient-plus-four-room-temperature-plate-reader/
 
 Understand above-ambient temperature specifications, chamber heating and cooling, and the checks needed for stable room-temperature assay detection.
 
-A reader with an “Ambient +4°C” lower control limit regulates no lower than four degrees above the surrounding temperature under the stated conditions. In a 22°C laboratory, that lower limit is 26°C; in a 25°C laboratory, it becomes 29°C. A room-temperature assay may therefore fall below the reader's specified regulation range even though the reader has temperature control. [1]
+A reader with an “Ambient +4°C” lower control limit regulates no lower than four degrees above the surrounding temperature under the stated conditions. In a 22°C lab, the lower limit is 26°C. In a 25°C lab, it rises to 29°C. A room-temperature assay may therefore fall below the reader's specified regulation range even though the reader has temperature control. [1]
 
 ## The lower control limit moves with the room
 
@@ -34,7 +34,7 @@ Set acceptance criteria for the liquid temperature during the read and for assay
 
 ## References
 
-1. Molecular Devices. [SpectraMax L specifications](https://www.moleculardevices.com/products/microplate-readers/luminescence-readers/spectramax-l-luminescence-reader). Published product table lists ambient +4°C to 45°C. Specification extract; full page archive unavailable. Confirm the applicable installed-system documentation.
+1. Molecular Devices. [SpectraMax L specifications](https://www.moleculardevices.com/products/microplate-readers/luminescence-readers/spectramax-l-luminescence-reader). Published product table lists ambient +4°C to 45°C. Specification extract. Confirm the applicable installed-system documentation.
 
 2. BMG LABTECH. [Measurement-chamber temperature regulation](https://www.bmglabtech.com/en/aas/). Manufacturer description of internal heat, chamber heating/cooling and ambient tracking; used for capability mechanisms, not independent performance validation.
 

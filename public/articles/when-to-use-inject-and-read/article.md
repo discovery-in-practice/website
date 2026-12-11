@@ -1,12 +1,12 @@
 # When do I need inject-and-read measurements instead of dispensing the whole plate first?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/when-to-use-inject-and-read/
 
 Choose inject-and-read from reaction kinetics and timing tolerance, with examples distinguishing fast signals from stable glow endpoints.
 
-When signal changes quickly after reagent addition, transfer time and differences in well age can compromise the result; that is when inject-and-read helps. The reader must deliver the trigger and collect the relevant time window with reproducible delay. Stable glow assays often permit whole-plate dispensing, incubation and later reading, provided the reagent protocol and timing tolerance support that workflow. [1,2,3]
+When signal changes quickly after reagent addition, transfer time and differences in well age can compromise the result; that is when inject-and-read helps. The reader must deliver the trigger and collect data over the relevant time window with a reproducible delay. Stable glow assays often permit whole-plate dispensing, incubation and later reading, provided the reagent protocol and timing tolerance support that workflow. [1,2,3]
 
 ## Measure time from reagent addition in each well
 

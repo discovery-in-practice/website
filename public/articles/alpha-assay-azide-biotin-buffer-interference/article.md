@@ -1,6 +1,6 @@
 # The inactive ingredient in the reagent bottle
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/alpha-assay-azide-biotin-buffer-interference/
 
@@ -18,7 +18,7 @@ For a component delivered from one stock, the final concentration is its stock c
 
 Suppose, as a constructed example, an antibody stock contains 0.02% sodium azide by weight per volume. One microliter of that stock in a final 20-microliter assay gives 0.001% azide. That is 0.01 grams per liter, or about 0.154 millimolar using a molar mass of 65.01 grams per mole.
 
-Now suppose the available antibody stock is ten times more concentrated in antibody, with the same preservative percentage. Delivering the same antibody mass requires only 0.1 microliter of stock equivalent. The final azide contribution falls tenfold, although the final antibody concentration is unchanged. This is a formulation difference that an antibody titration alone can miss.
+Now suppose the available antibody stock is ten times more concentrated in antibody, with the same preservative percentage. Delivering the same antibody mass requires only 0.1 microliter of stock equivalent. The final azide contribution falls tenfold, although the final antibody concentration is unchanged. An antibody titration alone can miss this difference in formulation.
 
 | Constructed addition | Stock fraction of final well | Final azide contribution |
 | --- | --- | --- |

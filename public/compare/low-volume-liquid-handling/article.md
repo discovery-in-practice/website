@@ -1,12 +1,12 @@
 # Low volume liquid handling for drug discovery
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/compare/low-volume-liquid-handling/
 
 Choosing among acoustic transfer digital dispensing and positive displacement
 
-A dispensing system must deliver the intended concentrations throughout the working day. The smallest droplet is useful only if the stock remains soluble, the source volume is accessible and the addition reaches the sample in time. The best choice for compound dosing may leave reagent distribution to another instrument.
+The dispensing system has to deliver the intended concentrations all day. The smallest droplet is useful only if the stock remains soluble, the source volume is accessible and the addition reaches the sample in time. The best choice for compound dosing may leave reagent distribution to another instrument.
 
 This comparison covers Beckman Coulter Echo 650 Plus acoustic systems, Tecan D300e digital dispensing, and SPT Labtech mosquito LV/HV and dragonfly discovery positive-displacement platforms. Compound transfer, plate reformatting and reagent or cell dispensing place different demands on them. The recommendations below separate published capabilities from proposed qualification tests, with particular attention to miniaturized 384- and 1536-well assays.
 
@@ -67,7 +67,7 @@ This comparison covers Beckman Coulter Echo 650 Plus acoustic systems, Tecan D30
 
 ## About the sources
 
-Manufacturer specifications describe the named product and configuration; they are not independent all-vendor benchmarks. Row-level source IDs link to the references below. Calculations and practical interpretations are identified separately. No physical comparison or procurement quotation is represented by these tables.
+Each manufacturer’s specifications apply to the product and configuration named in the table. They don’t provide an independent benchmark across vendors. Use the source IDs in each row to find the references below. We label calculations and practical interpretations separately. The tables present neither a physical comparison nor a procurement quote.
 
 L1  [Echo 650 Plus series](https://www.beckman.com/liquid-handlers/echo-acoustic/echo-650-plus-series)
 

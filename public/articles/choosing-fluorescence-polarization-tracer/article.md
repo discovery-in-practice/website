@@ -1,12 +1,12 @@
 # Your fluorescent label is part of the experiment
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/choosing-fluorescence-polarization-tracer/
 
 Choose a fluorescence polarization tracer by matching lifetime to molecular motion, testing the conjugate and checking controls in the actual assay matrix.
 
-There is usually a sensible reason for choosing the first fluorescent tracer: an available conjugate, a familiar dye, a filter set already in the reader. Trouble begins when that first convenient choice quietly becomes a fixed property of the assay. Every subsequent optimization then asks how to make the chosen tracer work.
+There is usually a sensible reason for choosing the first fluorescent tracer: an available conjugate, a familiar dye, a filter set already in the reader. The trouble begins when that convenient first choice becomes a fixed property of the assay. Every subsequent optimization then asks how to make the chosen tracer work.
 
 Compare a few candidates before fixing the tracer. A tracer has to bind in a useful way, provide an optical distinction between states, and remain measurable in the intended sample. Those requirements interact. The candidate with the highest affinity or the brightest fluorescence can lose to a less impressive-looking alternative once the complete assay is assembled.
 
@@ -58,7 +58,7 @@ The low-polarization control deserves more thought than it usually receives. Tra
 
 The Predictor hERG FP assay manual makes this explicit. Its displaced-tracer positive control can have higher polarization than free tracer in buffer because the membrane preparation adds viscosity. The manual also distinguishes a membrane-containing assay blank from a buffer blank. [3]
 
-Consider what that means for a displacement experiment. If the complete assay's low control never reaches the buffer-only baseline, incomplete displacement is one possibility. A matrix effect is another. Adding progressively more competitor without checking that difference can waste both reagent and time.
+In a displacement experiment, the complete assay's low control may never reach the buffer-only baseline. Two possible explanations are incomplete displacement and a matrix effect. Adding progressively more competitor without checking that difference can waste both reagent and time.
 
 During development, keep the buffer-only tracer control for its appropriate optical checks and include displaced tracer in the complete matrix. Use a well-characterized competitor at a concentration shown to give a stable displacement plateau without introducing its own optical or solubility problem. Compare the controls at matched temperature, solvent fraction and timing. Inspect their intensities too. A control that changes fluorescence substantially needs investigation before it defines the endpoint of a binding calculation.
 

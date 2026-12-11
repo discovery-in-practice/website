@@ -1,6 +1,6 @@
 # Why do filter and monochromator readers perform differently at the same nominal wavelengths?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/filter-monochromator-same-wavelengths/
 
@@ -26,7 +26,7 @@ Fixed interference filters can offer high transmission and strong blocking for a
 
 ## Decide whether you are transferring a method or comparing capability
 
-For method transfer, document the complete excitation and emission settings, including centers and bandwidths in nm. Record plate, volume in µL, top or bottom reading, focus or read height, gain, acquisition timing and temperature. Match the assay's age at reading. If the optical configurations differ, preserve that difference in the record rather than calling the methods identical.
+For method transfer, document the complete excitation and emission settings, including centers and bandwidths in nm. Record plate, volume in µL, top or bottom reading, focus or read height, gain, acquisition timing and temperature. Match the assay's age at reading. If the optical configurations differ, record how they differ. Calling the methods identical would hide that information.
 
 For a capability comparison, optimize each reader within its supported settings using the same assay preparations. Compare a low-concentration series with matrix-matched blanks, weak-positive precision and recovery, and linearity through the bright samples. Define the detection-limit calculation and measure total plate-read time. This answers how well each configured system handles the assay.
 

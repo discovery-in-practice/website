@@ -1,6 +1,6 @@
 # Are two PMTs enough for accurate ratiometric measurements, or do they need matching and calibration?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/matched-pmts-ratio-calibration/
 
@@ -10,7 +10,7 @@ A pair of photomultiplier tubes (PMTs) provides two detection channels, but a re
 
 ## Equal light does not necessarily produce equal numbers
 
-The two channels include filters, polarizers or wavelength-selective mirrors as well as detectors and electronics. Their transmission, spectral sensitivity and gain can differ. A channel viewing red light need not produce the same number as a channel receiving the same photon flux at a different wavelength. PMT gain and response also depend on operating conditions. [3]
+The two channels include filters, polarizers or wavelength-selective mirrors as well as detectors and electronics. Their transmission, spectral sensitivity and gain can differ. Two channels can give different readings at the same photon flux if one receives red light and the other receives light at a different wavelength. PMT gain and response also depend on operating conditions. [3]
 
 In fluorescence polarization (FP), both channels usually view the same emission band through different polarization paths. In time-resolved Förster resonance energy transfer (TR-FRET) and bioluminescence resonance energy transfer (BRET), they view different donor and acceptor bands. Calibration must suit the measurement; an FP correction is not automatically a correction for a BRET ratio.
 
@@ -36,7 +36,7 @@ Record filters, gains, timing windows, plate type and the calibration used. Keep
 
 ## References
 
-1. BMG LABTECH. [PHERAstar detection system](https://www.bmglabtech.com/en/pherastar-detection-system/). Manufacturer description of two matched detector pairs, including a pair optimized for time-resolved fluorescence. Complete page archived 29 September 2026; architecture is not independent performance validation.
+1. BMG LABTECH. [PHERAstar detection system](https://www.bmglabtech.com/en/pherastar-detection-system/). Manufacturer description of two matched detector pairs, including a pair optimized for time-resolved fluorescence. Architecture is not independent performance validation.
 
 2. Tecan. [Infinite 200 PRO Instructions for Use, revision 1.4](https://www.tecan.com/hubfs/30125944_IFU_Infinite200-PRO_V1_4_English_German-Warnings.pdf), June 2021, pp. 79–84. Channel blank subtraction, G-factor calibration, filter-specific records and polarization calculation.
 

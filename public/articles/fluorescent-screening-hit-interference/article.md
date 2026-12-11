@@ -1,6 +1,6 @@
 # How can I tell whether a fluorescent screening hit is active or just interfering with detection?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/fluorescent-screening-hit-interference/
 
@@ -10,7 +10,7 @@ Test whether the compound changes the detection signal when the biological react
 
 ## Run both compound-only and detection-only controls
 
-A compound-only control contains the test compound in the relevant assay matrix, without the assay's fluorescent label or product. Measure it at the same excitation and emission settings. A concentration-dependent signal shows that the compound can contribute light in that window. Match solvent, pH and incubation conditions because fluorescence can depend on the environment.
+A compound-only control contains the test compound in the assay matrix you’re using. It leaves out the assay's fluorescent label or product. Measure it at the same excitation and emission settings. A concentration-dependent signal shows that the compound can contribute light in that window. Match solvent, pH and incubation conditions because fluorescence can depend on the environment.
 
 A detection-only counterassay contains the fluorescent tracer or preformed product plus compound, but omits or disables the target-dependent step. This detects loss of assay fluorescence as well as added fluorescence. Compound-only wells cannot reveal quenching of a fluorophore that is absent.
 

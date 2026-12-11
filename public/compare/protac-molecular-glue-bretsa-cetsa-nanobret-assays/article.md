@@ -1,12 +1,12 @@
 # Choosing assays for molecular glue and PROTAC screening
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/compare/protac-molecular-glue-bretsa-cetsa-nanobret-assays/
 
 Separate cellular engagement recruitment ubiquitination and protein loss
 
-A compound can bind its intended target and recruit an E3 ligase without producing useful degradation. Another can make a reporter dim without degrading anything. Choose the next measurement to distinguish those possibilities, based on the uncertain step and the partners already identified.
+A compound can bind its intended target and recruit an E3 ligase without producing useful degradation. Another compound can dim the reporter without degrading anything. Choose the next measurement to distinguish those possibilities, based on the uncertain step and the partners already identified.
 
 This guide covers proteasome-directed PROTACs and molecular glue degraders, comparing BRETSA, CETSA, NanoBRET engagement and ternary-complex assays, NanoLuc and HiBiT abundance readouts, and biochemical, proteomic and genetic methods. NanoLuc names a reporter enzyme; the surrounding assay determines what its light means. Molecular glues can also stabilize interactions without causing degradation, so protein loss is an endpoint for the degrader subset rather than a definition of every glue.
 

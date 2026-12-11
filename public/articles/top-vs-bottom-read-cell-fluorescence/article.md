@@ -1,6 +1,6 @@
 # Top vs bottom read: which should I use for cell-based fluorescence?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/top-vs-bottom-read-cell-fluorescence/
 
@@ -22,7 +22,7 @@ Bottom reading requires transmission through the base at both excitation and emi
 
 For adherent cells, black-walled plates with an appropriate clear bottom are a practical fluorescence starting point. Preserve the surface treatment needed for attachment. Comparing plates with different coatings may change the cells as well as the light path. Inspect underside contamination, condensation and scratches when a few wells behave strangely.
 
-Bottom optical paths differ in their efficiency. Ask how much light the bottom optical path delivers and collects at the relevant wavelengths, and whether it can focus appropriately on the cell layer. Manufacturer manuals, such as Tecan's Infinite 200 PRO instructions, specify different optical arrangements and settings for top and bottom modes. [3]
+Bottom optical paths differ in their efficiency. How much light does the bottom optical path deliver and collect at the wavelengths you use? Can it focus properly on the cell layer? Manufacturer manuals, such as Tecan's Infinite 200 PRO instructions, specify different optical arrangements and settings for top and bottom modes. [3]
 
 ## Compare useful separation at a realistic read time
 
@@ -42,6 +42,6 @@ Choose the direction that preserves the smallest relevant biological response at
 
 1. BMG LABTECH. [How to reduce autofluorescence in cell-based assays](https://www.bmglabtech.com/hubfs/1_Webseite/5_Resources/Downloads/Howto%20Notes/HTN4.pdf), HowTo Note 04, pp. 2–3. Adherent-cell top/bottom comparison and media effects; manufacturer experiment, not a universal performance ratio.
 
-2. [Microplate Selection and Recommended Practices in High-throughput Screening and Quantitative Biology](https://www.ncbi.nlm.nih.gov/books/NBK558077/). Assay Guidance Manual. Archived full chapter; plate color, bottom material, surfaces and optical crosstalk.
+2. [Microplate Selection and Recommended Practices in High-throughput Screening and Quantitative Biology](https://www.ncbi.nlm.nih.gov/books/NBK558077/). Assay Guidance Manual. Plate color, bottom material, surfaces and optical crosstalk.
 
 3. Tecan. [Infinite 200 PRO Instructions for Use](https://www.tecan.com/hubfs/30125944_IFU_Infinite200-PRO_V1_4_English_German-Warnings.pdf), revision 1.4, June 2021. Fluorescence top/bottom optics and measurement-parameter guidance; instrument-specific details require the relevant reader manual.

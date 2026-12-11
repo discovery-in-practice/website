@@ -1,6 +1,6 @@
 # Should I always read at a fluorophore's published excitation and emission peaks?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/fluorescence-excitation-emission-wavelengths/
 
@@ -18,7 +18,7 @@ A small separation between spectral maxima also leaves little room to reject exc
 
 ## A plate reader collects a band of wavelengths
 
-A 20 nm-wide emission setting centered at 530 nm nominally covers 520–540 nm. It samples part of the emission spectrum rather than just its value at 530 nm. The detected result depends on the fluorescence throughout that band, weighted by optical transmission and detector sensitivity.
+A 20 nm-wide emission setting centered at 530 nm nominally covers 520–540 nm. It samples a band of the emission spectrum, not just the value at 530 nm. The detected result depends on the fluorescence throughout that band, weighted by optical transmission and detector sensitivity.
 
 Wider bands can collect more useful light. Tecan's bandwidth note illustrates the accompanying tradeoffs in intensity, spectral resolution and application performance. [2] A wavelength-selectable system with high transmission, good excitation blocking and compatible dichroics gives more freedom to use that extra collection efficiently. The widest available band still needs testing in the actual assay.
 

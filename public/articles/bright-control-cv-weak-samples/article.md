@@ -1,6 +1,6 @@
 # Why do my bright controls have excellent CVs while my weak samples are unreliable?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/bright-control-cv-weak-samples/
 
@@ -10,7 +10,7 @@ Bright controls can have a small coefficient of variation (CV) because their mea
 
 ## Relative precision depends on the size of the response
 
-For a positive mean, CV is the standard deviation (SD) divided by that mean, usually reported as a percentage:
+For a positive mean, divide the standard deviation (SD) by the mean to get the CV, usually expressed as a percentage:
 
 CV = 100 × (SD) divided by (mean)
 
@@ -40,8 +40,8 @@ Inspect raw and net means, SDs and the blank distribution alongside CV. Near the
 
 ## References
 
-1. National Institute of Standards and Technology (NIST). [Coefficient of Variation](https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm). Definition, ratio-scale requirement and behavior near zero; checked 29 September 2026.
+1. National Institute of Standards and Technology (NIST). [Coefficient of Variation](https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm). Definition, ratio-scale requirement and behavior near zero.
 
 2. Hamamatsu Photonics. [Photomultiplier Tubes: Basics and Applications, fourth edition](https://www.hamamatsu.com/resources/pdf/etd/PMT_handbook_v4E.pdf), April 2017, printed pp. 149–153 (PDF pp. 162–166). Counting linearity, background and signal-to-noise relationships.
 
-3. BMG LABTECH. [How does the number of flashes influence measurement results?](https://www.bmglabtech.com/en/howto-notes/how-does-the-number-of-flashes-influence-measurement-results/). Flash averaging, concentration-dependent variability and acquisition time; checked 29 September 2026. Example-specific flash counts are not generalized.
+3. BMG LABTECH. [How does the number of flashes influence measurement results?](https://www.bmglabtech.com/en/howto-notes/how-does-the-number-of-flashes-influence-measurement-results/). Flash averaging, concentration-dependent variability and acquisition time. Example-specific flash counts are not generalized.

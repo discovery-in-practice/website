@@ -1,6 +1,6 @@
 # What does a dichroic mirror change in a fluorescence measurement?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/dichroic-mirror-fluorescence-plate-reader/
 
@@ -14,7 +14,7 @@ The excitation beam and the returning fluorescence can share an objective but ne
 
 If a wavelength-selective element instead reflects 95% of the excitation and transmits 95% of the emission, the corresponding product is 90.25%. That is 3.61 times the 25% result, assuming linear excitation, identical collection geometry and no other losses. These are illustrative optical efficiencies, not specifications or measured reader performance. A real instrument loses light elsewhere along the path.
 
-The dichroic's transition region matters. Placing useful emission inside that transition can discard photons before they reach the detector. Raising detector gain afterward cannot retrieve them. Semrock's filter guidance emphasizes choosing excitation, dichroic and emission elements together. [1]
+The dichroic's transition region matters. If useful emission falls within that transition, you can lose photons before they reach the detector. Raising detector gain afterward cannot retrieve them. Semrock's filter guidance emphasizes choosing excitation, dichroic and emission elements together. [1]
 
 ## Monochromators can benefit from dichroics too
 

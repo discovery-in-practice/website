@@ -1,6 +1,6 @@
 # How can I tell whether a luminescence hit changes the biology or inhibits the reporter reaction?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/luminescence-hit-reporter-inhibition/
 
@@ -26,7 +26,7 @@ Match the compound concentration after all reagent dilutions. Record preincubati
 
 Promega's Nano-Glo Dual-Luciferase manual distinguishes a constitutive normalization reporter from a coincidence design in which two different luciferases report the same promoter response. Firefly luciferase and NanoLuc have different interference profiles; a coincident response can therefore strengthen confidence in a transcriptional hit. [2]
 
-Inspect each raw signal. Dividing one reporter by another can hide a change in the denominator, and shared toxicity can affect both. A coincidence result still benefits from confirmation of the relevant transcript, protein or cellular phenotype through a method suited to that question.
+Inspect each raw signal. When you divide one reporter by another, the ratio can hide a change in the denominator. Shared toxicity can affect both reporters. A coincidence result still benefits from confirmation of the relevant transcript, protein or cellular phenotype through a method suited to that question.
 
 ## Keep temperature and detector response out of the diagnosis
 
@@ -36,7 +36,7 @@ Check for high-signal compression and bright-well leakage before interpreting a 
 
 ## References
 
-1. Auld DS and colleagues. [A Specific Mechanism for Non-Specific Activation in Reporter-Gene Assays](https://pmc.ncbi.nlm.nih.gov/articles/PMC2729322/). ACS Chemical Biology 2008;3:463–470. doi:10.1021/cb8000793. Luciferase-inhibitor enrichment and reporter stabilization; archived full article.
+1. Auld DS and colleagues. [A Specific Mechanism for Non-Specific Activation in Reporter-Gene Assays](https://pmc.ncbi.nlm.nih.gov/articles/PMC2729322/). ACS Chemical Biology 2008;3:463–470. doi:10.1021/cb8000793. Luciferase-inhibitor enrichment and reporter stabilization.
 
 2. Promega. [Nano-Glo Dual-Luciferase Reporter Assay, TM426](https://www.promega.com/-/media/files/resources/protocols/technical-manuals/101/nanoglo-dual-luciferase-reporter-assay-protocol.pdf), revised February 2024, sections 3.A–3.H and 4.C. Temperature, mixing, injection, reagent carryover and coincidence-reporter design.
 

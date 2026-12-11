@@ -1,12 +1,12 @@
 # Microplate reader performance: four comparisons in charts
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/compare/microplate-reader-performance-charts/
 
 Compare microplate reader sensitivity, dual-color read times and temperature control, with published values and measurement conditions kept visible.
 
-Four comparisons bring the reader specifications into view. The figures keep published values, calculated comparisons and configuration limits distinct; the data tables retain the numbers and conditions behind each plot.
+These four comparisons distinguish published values from calculated comparisons and configuration limits. The tables give the numbers and conditions behind each plot.
 
 [Specifications](https://discoveryinpractice.com/compare/microplate-reader-specifications/)[At a glance](https://discoveryinpractice.com/compare/microplate-readers-at-a-glance/)[Performance charts](https://discoveryinpractice.com/compare/microplate-reader-performance-charts/)
 

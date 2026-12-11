@@ -1,6 +1,6 @@
 # CellTiter-Glo: when less light doesn’t mean fewer cells
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/celltiter-glo-light-cells/
 
@@ -29,7 +29,7 @@ Hold recovery and detection constant, normalize the untreated control to one, an
 | Same cells, half the ATP per cell | 1.0 | 0.5 | 0.5 |
 | Half as many cells, twice the ATP per cell | 0.5 | 2.0 | 1.0 |
 
-The middle two rows produce the same light for different reasons. The last row produces no change in light despite a substantial change in cell number. A reliable ATP measurement can therefore disagree with a reliable cell count.
+The middle two rows give the same amount of light for different reasons. In the last row, cell number changes substantially while the light stays the same. A reliable ATP measurement can therefore disagree with a reliable cell count.
 
 This is more than an algebraic possibility. Chan and colleagues compared cell counting with ATP and MTS assays across drug treatments and cell lines. Some cell-cycle-arresting treatments increased ATP per cell, with changes in cell size and mitochondrial content, masking part of their antiproliferative effect in the metabolic assays. The discrepancy depended on the treatment and cell line. [[1](https://discoveryinpractice.com/articles/celltiter-glo-light-cells/#ref-1)]
 

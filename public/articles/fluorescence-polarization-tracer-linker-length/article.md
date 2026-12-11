@@ -1,12 +1,12 @@
 # One extra carbon can change the binding result
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/fluorescence-polarization-tracer-linker-length/
 
 A one-carbon linker change can alter tracer affinity and assay performance. Learn how to separate binding chemistry from your fluorescence polarization window.
 
-A fluorescent tracer arrives with an appealing division of labor. The ligand recognizes the target, the dye supplies the light, and the linker keeps the two from getting in each other's way. It is a convenient drawing. The target encounters the whole molecule.
+On paper, the ligand recognizes the target, the dye supplies the light, and the linker keeps the two from getting in each other's way. The target encounters the whole fluorescent tracer.
 
 That detail matters when a fluorescence polarization assay becomes difficult. A narrow window invites another protein titration, a different gain setting, perhaps a longer read. The tracer itself deserves a place in that investigation. The labeled product needs its own binding and optical characterization, even when the starting ligand is well established.
 

@@ -1,6 +1,6 @@
 # Why do I get negative fluorescence or luminescence values after blank subtraction?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/negative-values-blank-subtraction/
 
@@ -12,7 +12,7 @@ A negative corrected value means the measured sample was below the blank value t
 
 Suppose a sample reads 996 relative fluorescence units (RFU) and the estimated blank is 1,000 RFU. The corrected result is −4 RFU. The detector has counted photons. The corrected result is the estimated difference from the selected background.
 
-The sample reading and blank estimate both have uncertainty. For independent measurements, their variances add when you subtract them. A small negative difference can therefore be compatible with a zero net response. Correlated or paired measurements require their covariance to be considered. These are applications of standard uncertainty propagation. [1]
+The sample reading and blank estimate both have uncertainty. For independent measurements, their variances add when you subtract them. A small negative difference can still be consistent with a zero net response. Correlated or paired measurements require their covariance to be considered. These are applications of standard uncertainty propagation. [1]
 
 Assess their size, frequency and position or time pattern against blank uncertainty. Establish a numerical detection limit through a separate validation study.
 
@@ -38,8 +38,8 @@ Report the net estimate with its uncertainty or standard deviation as appropriat
 
 ## References
 
-1. National Institute of Standards and Technology (NIST). [Combining uncertainty components](https://physics.nist.gov/cuu/Uncertainty/combination.html). Propagation of uncertainty, covariance and independent input quantities; checked 29 September 2026. Numerical examples here are derived illustrations.
+1. National Institute of Standards and Technology (NIST). [Combining uncertainty components](https://physics.nist.gov/cuu/Uncertainty/combination.html). Propagation of uncertainty, covariance and independent input quantities. Numerical examples here are derived illustrations.
 
-2. Promega. [CellTiter-Glo 2.0 Assay Technical Manual TM403](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/), archived revision January 2023, PDF pp. 7 and 11. Room-temperature equilibration, stabilization and temperature effects on intensity and decay.
+2. Promega. [CellTiter-Glo 2.0 Assay Technical Manual TM403](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/), revision January 2023, PDF pp. 7 and 11. Room-temperature equilibration, stabilization and temperature effects on intensity and decay.
 
-3. National Institute of Standards and Technology (NIST). [Coefficient of Variation](https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm). Definition, ratio-scale requirement and behavior near zero; checked 29 September 2026.
+3. National Institute of Standards and Technology (NIST). [Coefficient of Variation](https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm). Definition, ratio-scale requirement and behavior near zero.

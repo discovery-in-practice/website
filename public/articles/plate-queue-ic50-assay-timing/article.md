@@ -1,6 +1,6 @@
 # The plate queue changed your IC50
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/plate-queue-ic50-assay-timing/
 
@@ -18,7 +18,7 @@ There is rarely just one assay clock. Compound preincubation can begin before th
 
 Each interval can affect a different part of the result. Compound occupancy can continue changing before substrate arrives. Once the reaction starts, waiting may add product; after detection reagent, it may instead change the light output or its stability. An apparently convenient delay can alter more than one of these at once.
 
-ADP-Glo makes the distinctions concrete. The kinase reaction precedes the ADP-Glo reagent step and the later kinase detection step. The manual gives separate instructions for these stages, including room-temperature equilibration. If a reaction ran at another temperature, it instructs equilibration before adding ADP-Glo reagent. Time spent in that transition should be assessed as part of the reaction history; cooling alone does not establish that catalysis has stopped. Follow and qualify the actual termination procedure. [1]
+ADP-Glo makes the distinctions concrete. The kinase reaction precedes the ADP-Glo reagent step and the later kinase detection step. The manual gives separate instructions for these stages, including room-temperature equilibration. If a reaction ran at another temperature, it instructs equilibration before adding ADP-Glo reagent. Include the time spent in that transition when you assess the reaction history. Cooling alone doesn’t tell you whether catalysis has stopped. Follow and qualify the actual termination procedure. [1]
 
 For the automation record, retain timestamps for the events that matter to the assay: critical additions, any validated stop, detection additions, and acquisition start and finish. Record lid removal and temperature equilibration when they affect exposure or timing. The relevant quantity is often an interval calculated from two events, not the wall-clock time of the final read.
 

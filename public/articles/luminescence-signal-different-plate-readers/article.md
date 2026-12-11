@@ -1,12 +1,12 @@
 # Why is my luminescence signal lower on one plate reader than another?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/luminescence-signal-different-plate-readers/
 
 Learn why luminescence signals differ between readers and how to compare precision, linearity, temperature and crosstalk fairly.
 
-A lower luminescence reading can reflect a different reporting scale, less collected light, different acquisition settings or a change in the sample between measurements. Relative light units (RLU) are not standardized across plate readers. A tenfold difference in displayed RLU says little about which reader detects weak samples more reliably. Compare the reader's ability to resolve relevant low signals and reproduce the assay response. [1]
+A lower luminescence reading can reflect a different reporting scale, less collected light, different acquisition settings or a change in the sample between measurements. Relative light units (RLU) are not standardized across plate readers. Even a tenfold difference in the RLU on screen tells you little about which reader detects weak samples more reliably. Compare the reader's ability to resolve relevant low signals and reproduce the assay response. [1]
 
 ## Start with what the displayed number means
 
@@ -38,8 +38,8 @@ Aligning the display scales leaves background separation, high-end compression a
 
 ## References
 
-1. Messenger S. Promega. [Just What Is an RLU (Relative Light Unit)?](https://www.promegaconnections.com/measuring-relative-light-units/), 28 October 2020; checked 29 September 2026. Instrument-dependent reporting units. Web text reviewed; complete local archive unavailable.
+1. Messenger S. Promega. [Just What Is an RLU (Relative Light Unit)?](https://www.promegaconnections.com/measuring-relative-light-units/), 28 October 2020. Instrument-dependent reporting units.
 
 2. Wieczorek D, Hooper K, Bjerke M. Promega. [How Sensitivity and Crosstalk Affect Your Bioluminescent Assay Results](https://www.promega.com/resources/pubhub/2019/how-sensitivity-and-crosstalk-affect-your-bioluminescent-assay-results/), June 2019, tpub_212. Well isolation and plate opacity; no historical instrument ranking is carried forward.
 
-3. Promega. [CellTiter-Glo 2.0 Assay Technical Manual TM403](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/), archived revision January 2023, sections 3.B and 4.B, PDF pp. 7 and 11. Equilibration, stabilization and temperature-dependent light output.
+3. Promega. [CellTiter-Glo 2.0 Assay Technical Manual TM403](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/), revision January 2023, sections 3.B and 4.B, PDF pp. 7 and 11. Equilibration, stabilization and temperature-dependent light output.

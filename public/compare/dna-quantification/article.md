@@ -1,6 +1,6 @@
 # DNA quantification: five methods, five different answers
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/compare/dna-quantification/
 
@@ -66,7 +66,7 @@ This comparison covers UV absorbance, fluorescent dyes, qPCR, digital PCR and au
 
 ## About the sources
 
-Manufacturer specifications describe the named product and configuration; they are not independent all-vendor benchmarks. Row-level source IDs link to the references below. Calculations and practical interpretations are identified separately. No physical comparison or procurement quotation is represented by these tables.
+Each manufacturer’s specifications apply to the product and configuration named in the table. They don’t provide an independent benchmark across vendors. Use the source IDs in each row to find the references below. We label calculations and practical interpretations separately. The tables present neither a physical comparison nor a procurement quote.
 
 D1  [Thermo Fisher — NanoDrop family brochure, BR51530](https://www.thermofisher.com/TFS-Assets/MSD/brochures/BR51530-nanodrop-family-brochure.pdf)
 

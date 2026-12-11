@@ -1,6 +1,6 @@
 # When does simultaneous dual-emission detection improve FP, TR-FRET or BRET precision?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/simultaneous-dual-emission-ratio-precision/
 
@@ -26,7 +26,7 @@ Simultaneous collection removes that interval between observations. It can also 
 
 ## What simultaneity leaves behind
 
-The independent counting uncertainty in each channel remains. A weak acceptor or donor can therefore dominate ratio variability even when collection is perfectly synchronized. Background, detector nonlinearity and signal leaking into the wrong channel can introduce further uncertainty or bias. Inspect the separate channels across the whole assay range, including the brightest controls and weakest expected donor.
+The independent counting uncertainty in each channel remains. Even with perfectly synchronized collection, a weak acceptor or donor can dominate the variability of the ratio. Background, detector nonlinearity and signal leaking into the wrong channel can introduce further uncertainty or bias. Inspect the separate channels across the whole assay range, including the brightest controls and weakest expected donor.
 
 Stable temperature helps preserve the sample state during a plate read. Simultaneous detection observes a changing well at one moment; it cannot keep binding equilibria or enzyme activity constant from the first well to the last. Maintain the temperature validated for the assay. Live-cell measurements may require controlled incubation conditions rather than room-temperature detection.
 

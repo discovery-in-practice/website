@@ -3,22 +3,22 @@
     "assays": [
       "Assays",
       "Choose an assay",
-      "Choose a microplate assay for the biological event you want to measure, then work through its detection chemistry, controls and interpretation."
+      "What do you want to measure in the well? Start with the biological event, then choose a microplate assay and check its detection chemistry and controls."
     ],
     "troubleshooting": [
       "Result interpretation",
       "Interpret your results",
-      "Explore what microplate assay signals reveal about your experiment, from background and variability to plate handling and detection effects."
+      "Why did the signal change across the plate? Look at background, well-to-well variation, plate handling and detection effects as you interpret your microplate assay."
     ],
     "concepts": [
       "Concepts",
       "Understand the measurement",
-      "Understand how microplate readers measure light and how detector response, photon statistics and ratio calculations shape the numbers you report."
+      "How does light from a well become a number on your screen? See how detector response, photon statistics and ratio calculations affect a microplate reading."
     ],
     "compare": [
       "Comparisons",
       "Compare methods & instruments",
-      "Compare assay formats and screening equipment by the measurement you need, the controls it requires and the practical trade-offs."
+      "Which measurement do you need? Compare assay formats and screening equipment, then check the controls and trade-offs for each option."
     ]
   },
   "research_topics": [

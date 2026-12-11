@@ -1,6 +1,6 @@
 # Let the reaction and the detector use different concentrations
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/kinase-assay-reaction-detection-dilution/
 
@@ -77,7 +77,7 @@ For a ratiometric TR-FRET endpoint, simultaneous donor and acceptor acquisition 
 
 Low optical crosstalk becomes particularly valuable when dilution places inhibited wells near the background and active controls remain bright. Preventing neighboring photons from entering those weak measurements protects their precision. Subtracting an average leakage estimate cannot remove the photon noise those photons contributed.
 
-Before transferring the assay to a screening queue, put the reaction concentration, stop dilution and detection concentration in separate columns of the protocol. Include the unmodified substrate, compound and matrix components. That table can expose an excess of competing substrate before it appears as an unexplained loss of signal.
+Before transferring the assay to a screening queue, put the reaction concentration, stop dilution and detection concentration in separate columns of the protocol. Include the unmodified substrate, compound and matrix components. The table can reveal excess competing substrate before you see an unexplained drop in signal.
 
 ## References
 

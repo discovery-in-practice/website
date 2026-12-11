@@ -1,6 +1,6 @@
 # Why can my NanoBRET ratio stay constant while the donor signal falls?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/nanobret-ratio-constant-donor-signal-falls/
 
@@ -10,7 +10,7 @@ A NanoBRET ratio can stay constant when donor and acceptor signals fall in rough
 
 ## A ratio can hide a poor expression condition
 
-NanoBRET measures bioluminescence resonance energy transfer (BRET). Promega's protein–protein interaction manual compares different NanoLuc-to-HaloTag deoxyribonucleic acid (DNA) ratios. In Figure 8, the 1:100 and 1:1,000 conditions produce similar BRET ratios, yet the latter has much lower raw donor output. The manual warns that operation close to the instrument's detection limit can increase variability. The ratio plot alone gives little reason to reject the dimmer condition. [1]
+NanoBRET measures bioluminescence resonance energy transfer (BRET). Promega's protein–protein interaction manual compares different NanoLuc-to-HaloTag deoxyribonucleic acid (DNA) ratios. In Figure 8, the 1:100 and 1:1,000 conditions produce similar BRET ratios, yet the latter has much lower raw donor output. The manual warns that operation close to the instrument's detection limit can increase variability. The ratio plot alone gives little reason to rule out the dimmer condition. [1]
 
 In this assay, NanoLuc luciferase is the donor and the HaloTag NanoBRET 618 ligand supplies the fluorescent acceptor. Donor emission peaks around 460 nm and acceptor emission around 618 nm. One recommended filter arrangement uses a donor band centered at 450 nm with an 80 nm bandwidth and an acceptor long-pass filter above 610 nm. Confirm the configuration for the actual assay and reader. [1]
 

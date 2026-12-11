@@ -1,6 +1,6 @@
 # Read the plate map before you read the statistic
 
-By Discovery in Practice · CC BY 4.0
+By Discovery in Practice · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/bench-tips/plate-map/
 
@@ -10,11 +10,11 @@ BT·01Bench tip
 
 Read the plate map before you read the statistic.
 
-One summary number can hide where a measurement changes across the plate.
+A single number can hide where the readings change across a plate.
 
 384 wells · illustrativeCols 1–2 high · 23–24 low
 
-This map is an illustration, not experimental data.
+The map uses illustrative values rather than experimental data.
 
 ## Start with the raw wells
 

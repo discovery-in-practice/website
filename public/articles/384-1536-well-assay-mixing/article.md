@@ -1,6 +1,6 @@
 # How do I know whether a 384- or 1536-well assay is actually mixed?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/384-1536-well-assay-mixing/
 
@@ -10,7 +10,7 @@ Validate mixing in the actual plate, volume and liquid formulation: a shaking se
 
 ## A flat fluorescence trace can miss stratification
 
-Suppose you add a small fluorescent aliquot to a larger volume of clear buffer. If detection collects light from most of the well and fluorescence is linear, the total signal can remain similar whether the dye is evenly distributed or concentrated in one region. The number of dye molecules has barely changed. Stable bulk fluorescence is therefore a weak mixing test on its own.
+Suppose you add a small fluorescent aliquot to a larger volume of clear buffer. If detection collects light from most of the well and fluorescence is linear, the total signal can remain similar whether the dye is evenly distributed or concentrated in one region. The number of dye molecules has barely changed. On its own, stable bulk fluorescence is a weak test of mixing.
 
 Use a readout sensitive to spatial concentration differences, such as a validated fluorescence image or height-resolved measurement. Include a thoroughly premixed reference and a deliberately poorly mixed preparation to show that the test distinguishes them. Avoid detector saturation, self-quenching and focus changes that could masquerade as mixing.
 

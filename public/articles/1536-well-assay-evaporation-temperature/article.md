@@ -1,6 +1,6 @@
 # 1536-well assays: the waiting time is part of the assay
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/1536-well-assay-evaporation-temperature/
 
@@ -22,7 +22,7 @@ The loss is 25% of the starting volume; the concentration increase is 33%. Those
 
 Now add 2 µL of reagent. The final compound concentration is 20 pmol divided by 3.5 µL, or 5.71 µM. Without evaporation it would have been 5 µM. Reagent addition reduces the relative concentration error to about 14%, but it does not undo the earlier exposure at elevated concentration or restore the intended sample-to-reagent volume ratio.
 
-That is why evaporation can affect both the biological incubation and the final detection chemistry. A reassuring endpoint volume does not reconstruct the history of the well.
+Evaporation can therefore affect both the biological incubation and the final detection chemistry. A reassuring endpoint volume does not reconstruct the history of the well.
 
 The Assay Guidance Manual discusses evaporation, well geometry, lids and handling as linked assay variables. [1] A manufacturer study using 1536-well cell cultures also compared environmental and conventional lids, measuring plate weight as well as luminescence. It reported lower evaporative losses with the environmental lid. That is evidence for the tested workflow, not a universal evaporation rate for every plate. [2]
 

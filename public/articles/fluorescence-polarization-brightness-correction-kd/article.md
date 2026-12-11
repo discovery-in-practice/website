@@ -1,6 +1,6 @@
 # Half the molecules and two thirds of the light
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/fluorescence-polarization-brightness-correction-kd/
 
@@ -14,7 +14,7 @@ K subscript d
 
 That fifteenfold change appears in Invitrogen's fluorescence polarization technical guide, in an example using a single-chain anti-fluorescein antibody. Binding strongly quenched the fluorescein. The correction changed the interpretation of the measurements already collected. [1]
 
-The error enters when a fraction of the optical response is treated as a fraction of the molecules. When free and bound tracer have different brightness, the detector gives the two populations different weights. The fitted curve may still look convincing.
+The error comes from treating a fraction of the optical response as a fraction of the molecules. When free and bound tracer have different brightness, the detector gives the two populations different weights. The fitted curve may still look convincing.
 
 ## Start with the photons
 

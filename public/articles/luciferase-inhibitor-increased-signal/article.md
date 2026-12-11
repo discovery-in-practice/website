@@ -1,6 +1,6 @@
 # When blocking luciferase creates more light
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/luciferase-inhibitor-increased-signal/
 
@@ -8,7 +8,7 @@ Why a luciferase inhibitor can make cells brighter, how reporter stabilization c
 
 A compound inhibits purified firefly luciferase, yet cells exposed to it produce more light when the assay reagent goes in. During incubation, the compound can preserve the very enzyme it inhibits. By the time the plate reaches detection, the cells contain a larger stock of reporter protein, and the detection mixture may relieve enough inhibition to reveal it.
 
-That sequence is particularly troublesome in a reporter-gene screen. Increased light is the result the experiment was designed to find. It can be reproducible, concentration dependent and chemically selective. A tidy curve offers little protection when the unintended mechanism has its own binding affinity and structure–activity relationship.
+That sequence is particularly troublesome in a reporter-gene screen, where increased light is the result the experiment was designed to find. The response can be reproducible, concentration dependent and chemically selective. A tidy curve offers little protection when the unintended mechanism has its own binding affinity and structure–activity relationship.
 
 Follow the reporter through the incubation and the detection step separately. Its abundance can rise in the cell while its activity per molecule falls; reagent addition can change that balance again.
 

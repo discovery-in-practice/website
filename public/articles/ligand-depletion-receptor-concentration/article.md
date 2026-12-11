@@ -1,6 +1,6 @@
 # More receptor can make affinity harder to measure
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/ligand-depletion-receptor-concentration/
 
@@ -8,7 +8,7 @@ See how receptor concentration changes free ligand, shifts binding midpoints and
 
 A binding assay gives an uncomfortably small signal. Adding more receptor seems an economical way out: more binding, better separation from the blank, fewer arguments about the bottom of the curve. That may improve the signal while making the affinity measurement harder to interpret.
 
-The trouble starts with the concentration written above the pipetting instructions. That is the total ligand concentration. A binding equation usually wants the free concentration. Every occupied receptor removes a ligand molecule from that free pool. If enough ligand binds, the experiment changes the quantity that the analysis has treated as fixed.
+The first clue is the concentration written above the pipetting instructions. That is the total ligand concentration. A binding equation usually wants the free concentration. Every occupied receptor removes a ligand molecule from that free pool. If enough ligand binds, the experiment changes the quantity that the analysis has treated as fixed.
 
 Ligand depletion survives excellent liquid handling. A perfectly prepared well still loses free ligand as binding proceeds. The fluorescence polarization technical guide devotes a useful discussion to this distinction and to the quadratic equation needed when the approximation of negligible depletion fails. [1]
 

@@ -1,12 +1,12 @@
 # ADP-Glo: the light comes after the kinase
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/adp-glo-light-after-kinase/
 
 ADP-Glo light is the endpoint of a multistep detection sequence, so a lower signal can arise outside the kinase reaction. This article shows how to reconstruct the endpoint with ATP/ADP controls and interpret temperature, timing, conversion, and ATP-dependent potency.
 
-A kinase inhibitor reduces the ADP-Glo signal. The compound may inhibit the kinase, or it may interfere with a later detection step and produce the same drop. Between the enzyme reaction and the reported number sit additional reactions, reagent additions and incubation periods. Test which stage the compound affects.
+A kinase inhibitor reduces the ADP-Glo signal. The compound may inhibit the kinase, or it may interfere with a later detection step and produce the same drop. Additional reactions, reagent additions and incubation periods separate the enzyme reaction from the reported number. Test which stage the compound affects.
 
 ADP-Glo detects the ADP produced by the reaction. Its first reagent terminates the kinase reaction and removes remaining ATP. The second detection step converts ADP into ATP and measures that newly generated ATP through a luciferase reaction. [[1](https://discoveryinpractice.com/articles/adp-glo-light-after-kinase/#ref-1),[2](https://discoveryinpractice.com/articles/adp-glo-light-after-kinase/#ref-2)] The instrument sees the end of this sequence. Establishing kinase inhibition requires showing where in the sequence the effect occurred.
 

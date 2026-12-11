@@ -1,6 +1,6 @@
 # The sample got brighter when we diluted it
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/alpha-assay-hook-effect-dilution/
 
@@ -50,7 +50,7 @@ The AlphaLISA human IL6 AL223 manual instructs users to exclude standard concent
 
 The fitted standard curve alone cannot establish which branch an unknown sample occupies. Keep the wider development titration as evidence of where the response turns. For samples that may exceed the validated range, test multiple dilutions and seek agreement in the dilution-corrected concentration within a predefined acceptance tolerance.
 
-Avoid quantifying close to a flat peak, where a small signal error can correspond to a large concentration error. Agreement among several useful dilutions is more convincing than one number that happens to fall between the calibration limits. The useful range must support precision and recovery; merely detecting a signal above blank does not establish reliable quantitation.
+Avoid quantifying close to a flat peak, where a small signal error can correspond to a large concentration error. Agreement among several useful dilutions is more convincing than one number that happens to fall between the calibration limits. A signal above blank alone doesn’t establish reliable quantitation. The useful range must support both precision and recovery.
 
 A second bookkeeping problem lurks in the phrase “final concentration.” Many kit curves label the concentration of the sample aliquot before detection reagents are added. If standards and samples both undergo that reagent addition, its dilution is already represented in the calibration. Follow the kit's concentration convention and correct additional sample predilution once. Applying that same dilution a second time overstates the sample concentration.
 

@@ -1,6 +1,6 @@
 # When does reading longer stop improving assay CV?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/luminescence-integration-time/
 
@@ -66,7 +66,7 @@ Cells also contribute unequal amounts of signal. If cell number is Poisson with 
 
 Cell-signal coefficient of variation squared equals the quantity one plus c squared divided by n.
 
-With 100 cells and a single-cell CV of 100%, the predicted well-signal CV is about 14.1%, rather than the 10% obtained by assuming identical cells. This calculation excludes detector noise and assumes cell brightness is independent of cell number and of other cells. Density-dependent biology can break those assumptions.
+With 100 cells and a single-cell CV of 100%, the predicted well-signal CV is about 14.1%, rather than the 10% obtained by assuming identical cells. The calculation leaves out detector noise. It assumes that a cell’s brightness is independent of cell number and of the other cells. Density-dependent biology can break those assumptions.
 
 That distinction matters for ATP assays. Promega's CellTiter-Glo 2.0 manual discusses changes in ATP per cell with cell density and physiological state. Luminescence can be proportional to cell number over a validated range without being a literal cell counter under every treatment. [[4](https://discoveryinpractice.com/articles/luminescence-integration-time/#ref-4)]
 
@@ -116,7 +116,7 @@ The CellTiter-Glo 2.0 protocol specifies room-temperature equilibration and a st
 
 ## References
 
-1. Hamamatsu Photonics. [Photon Counting SNR Simulator](https://www.hamamatsu.com/eu/en/resources/interactive-tools/photon-counting-snr-simulator.html). Photon statistics and signal/background contributions; accessed September 24, 2026.
+1. Hamamatsu Photonics. [Photon Counting SNR Simulator](https://www.hamamatsu.com/eu/en/resources/interactive-tools/photon-counting-snr-simulator.html). Photon statistics and signal/background contributions.
 
 2. Owicki JC. [Fluorescence Polarization and Anisotropy in High Throughput Screening: Perspectives and Primer](https://doi.org/10.1177/108705710000500501). Journal of Biomolecular Screening. 2000;5:297–306.
 
@@ -126,4 +126,4 @@ The CellTiter-Glo 2.0 protocol specifies room-temperature equilibration and a st
 
 5. Hamamatsu Photonics. Photomultiplier Tubes: Basics and Applications, fourth edition, April 2017, printed pp. 152–153 (PDF pp. 165–166). Counting statistics and integration time. The variance example is a calculation under stated assumptions. [Source document](https://www.hamamatsu.com/resources/pdf/etd/PMT_handbook_v4E.pdf)
 
-6. Promega. CellTiter-Glo 2.0 Assay Technical Manual TM403, archived revision January 2023, sections 3.B and 4.B, PDF pp. 7 and 11. Protocol timing and temperature guidance. [Source document](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/)
+6. Promega. CellTiter-Glo 2.0 Assay Technical Manual TM403, revision January 2023, sections 3.B and 4.B, PDF pp. 7 and 11. Protocol timing and temperature guidance. [Source document](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/)

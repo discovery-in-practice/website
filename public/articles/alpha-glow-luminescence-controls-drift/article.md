@@ -1,12 +1,12 @@
 # Why do Alpha or glow-luminescence controls drift from the first plate to the last?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/alpha-glow-luminescence-controls-drift/
 
 Separate assay age, reagent changes and temperature drift when Alpha or glow-luminescence controls change from the first plate to the last.
 
-Successive plates can differ in assay age, liquid temperature, reagent condition and time spent inside the reader. These variables often move together, so a smooth trend across plate numbers does not identify its cause. Separate the interval from reagent addition to reading from the thermal history of each plate. For endpoints specified near room temperature, include the reader's thermal history in that comparison. [1,2]
+From one plate to the next, the assay age, liquid temperature, reagent condition and time inside the reader can all vary. These variables often move together, so a smooth trend across plate numbers does not identify its cause. Separate the interval from reagent addition to reading from the thermal history of each plate. For endpoints specified near room temperature, include the reader's thermal history in that comparison. [1,2]
 
 ## Later plates may contain older reactions
 

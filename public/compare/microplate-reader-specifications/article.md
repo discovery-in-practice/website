@@ -1,12 +1,12 @@
 # Microplate reader comparison: specifications and features
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/compare/microplate-reader-specifications/
 
 Compare nine microplate readers across fluorescence, luminescence, TR-FRET, absorbance, plate handling, temperature control and ownership.
 
-Microplate readers can differ in their optics, detector behavior, timing and the options installed. Compare the configuration and measurement conditions alongside each headline specification. This matrix keeps the specifications, reader-specific notes and explanation of each finding together.
+Microplate readers can differ in their optics, how their detectors respond, their timing and which options are installed. Compare the configuration and measurement conditions alongside each headline specification. This matrix keeps the specifications, reader-specific notes and explanation of each finding together.
 
 [Specifications](https://discoveryinpractice.com/compare/microplate-reader-specifications/)[At a glance](https://discoveryinpractice.com/compare/microplate-readers-at-a-glance/)[Performance charts](https://discoveryinpractice.com/compare/microplate-reader-performance-charts/)
 

@@ -1,6 +1,6 @@
 # When does laser excitation improve an HTRF or TR-FRET assay?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/laser-excitation-htrf-tr-fret/
 
@@ -14,7 +14,7 @@ In time-resolved Förster resonance energy transfer (TR-FRET), a long-lived dono
 
 A laser concentrates its output into a narrow spectral region. BMG LABTECH's published example is a pulsed nitrogen laser at 337 nm for compatible europium- and terbium-based assays. Its stated pulse rate is 60 s⁻¹. Those are excitation specifications; they do not tell you how many useful photons a particular well will deliver to either detector. Follow the assay manufacturer's validated donor and reader configuration. [2]
 
-Under an ideal shot-noise model, collecting four times as many useful detected photons reduces their relative counting uncertainty by half. Alternatively, obtaining the original photon count in one-quarter of the acquisition time could preserve that uncertainty. These are conditional arithmetic relationships, not promised improvements for a named reader. Detector noise, background, motion and other overheads can change the result. [3]
+Under an ideal shot-noise model, collecting four times as many useful detected photons reduces their relative counting uncertainty by half. Alternatively, obtaining the original photon count in one-quarter of the acquisition time could preserve that uncertainty. These are conditional arithmetic relationships, not promised improvements for a named reader. The result can change with detector noise, background, motion and other overheads. [3]
 
 When miniaturization leaves too few detected photons, better excitation can help a low-volume assay retain acceptable precision without extending every well's read. Confirm that the biological response and assay chemistry remain suitable at the reduced volume or concentration.
 

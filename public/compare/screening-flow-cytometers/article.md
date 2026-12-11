@@ -1,12 +1,12 @@
 # Flow cytometers for drug discovery screening
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/compare/screening-flow-cytometers/
 
 Comparing iQue CytoFLEX and Attune plate based workflows
 
-A plate can finish quickly and still leave the experiment short of cells. For screening flow cytometry, count throughput in wells that yield enough valid events from the population being studied. Bright beads, abundant lymphocytes and rare responding cells place very different demands on sampling. Each needs its own sampling depth before acquisition time becomes useful.
+You can finish reading the plate quickly and still have too few cells for the experiment. For screening flow cytometry, count throughput in wells that yield enough valid events from the population being studied. Bright beads, abundant lymphocytes and rare responding cells place very different demands on sampling. Each needs its own sampling depth before acquisition time becomes useful.
 
 This comparison covers Sartorius iQue 5, Beckman Coulter CytoFLEX S with its specified plate loader, and Thermo Fisher Attune NxT with CytKick or CytKick Max. Attune CytPix is discussed where its imaging capability changes interpretation. These are representative screening and shared-lab configurations, not a complete cytometer catalog. The emphasis is on sample recovery, event statistics, panel performance, carryover and the work between loading a plate and accepting its results.
 
@@ -67,7 +67,7 @@ This comparison covers Sartorius iQue 5, Beckman Coulter CytoFLEX S with its spe
 
 ## About the sources
 
-Manufacturer specifications describe the named product and configuration; they are not independent all-vendor benchmarks. Row-level source IDs link to the references below. Calculations and practical interpretations are identified separately. No physical comparison or procurement quotation is represented by these tables.
+Each manufacturer’s specifications apply to the product and configuration named in the table. They don’t provide an independent benchmark across vendors. Use the source IDs in each row to find the references below. We label calculations and practical interpretations separately. The tables present neither a physical comparison nor a procurement quote.
 
 F1  [iQue 5 specifications](https://www.sartorius.com/en/products/high-throughput-cytometry/high-throughput-cytometry-instruments/ique5)
 

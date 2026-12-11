@@ -1,6 +1,6 @@
 # HTRF: the ratio is not the whole result
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/htrf-ratio-whole-result/
 
@@ -18,7 +18,7 @@ R equals 10000 times A divided by D.
 
 Here A and D are the acceptor- and donor-channel readings, commonly near 665 and 620 nm in that configuration. Other dye combinations need their specified optics. The factor of 10,000 makes the numbers convenient; it adds no information. Revvity recommends calculating the ratio separately for each well before calculating replicate statistics. [[1](https://discoveryinpractice.com/articles/htrf-ratio-whole-result/#ref-1)]
 
-Suppose an effect multiplies both signals by the same factor q. Then qA divided by qD equals A divided by D. That cancellation applies to an effect that scales both channels proportionally.
+If an effect multiplies both signals by the same factor q, then qA divided by qD equals A divided by D. The factor cancels because it scales both channels proportionally.
 
 Consider these constructed readings in arbitrary linear signal units:
 

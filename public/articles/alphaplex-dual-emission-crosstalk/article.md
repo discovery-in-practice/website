@@ -1,6 +1,6 @@
 # AlphaPlex: your first measurement can change the second
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/alphaplex-dual-emission-crosstalk/
 
@@ -22,7 +22,7 @@ That does not mean every second read fails. It means that read history belongs a
 
 Consider two ways of measuring a duplex. In the first, excite the well, collect one emission, then repeat the excitation-and-collection sequence for the other emission. In the second, collect both emissions during the same interval following one excitation. The latter gives both measurements the same excitation history and avoids the extra cycle required solely to obtain the other color.
 
-That is the case for simultaneous detection even when the sample is otherwise stable. It also shortens the measurement sequence, reducing the time over which the plate can change temperature or continue developing signal. Whole-plate throughput still includes movement and settling; halving the number of collection cycles does not guarantee halving every run time.
+That is the case for simultaneous detection even when the sample is otherwise stable. It also shortens the measurement sequence, giving the plate less time to change temperature or continue developing signal. Whole-plate throughput still includes movement and settling; halving the number of collection cycles does not guarantee halving every run time.
 
 The guide also reports comparable sensitivity for the sequential and simultaneous configurations it discusses, despite different optical paths and signal intensities. [1] Fewer repeat excitations and faster paired collection are useful benefits without promising an automatic improvement in detection limit.
 

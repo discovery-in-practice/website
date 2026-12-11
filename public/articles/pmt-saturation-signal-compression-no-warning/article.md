@@ -1,6 +1,6 @@
 # Can PMT saturation or signal compression occur without an overload warning?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/pmt-saturation-signal-compression-no-warning/
 
@@ -12,7 +12,7 @@ Yes. A detector can depart from proportional response before its output reaches 
 
 Photon counting separates and counts electrical pulses produced by detected light. At high rates, pulses can arrive too close together for the detection chain to resolve them individually. Hamamatsu describes this count loss in terms of pulse-pair resolution and gives examples of both nonlinear response and correction. Pulse separation depends on the PMT and the downstream electronics. [1]
 
-A simplified nonparalyzable dead-time model describes one possible response:
+Here is one possible response under a simplified nonparalyzable dead-time model:
 
 m = (n) divided by (1 + nτ)
 

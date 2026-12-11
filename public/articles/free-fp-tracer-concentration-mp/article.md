@@ -1,6 +1,6 @@
 # Why does the mP value of my free FP tracer change when I change its concentration?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/free-fp-tracer-concentration-mp/
 
@@ -24,7 +24,7 @@ Channel subtraction recovers the original mean in this ideal example, but the ba
 
 ## Look at the bright end as well as the dim end
 
-Plot both corrected channel intensities against tracer concentration. Within an appropriate dilute range they should scale proportionally if the tracer and optics remain unchanged. If one channel bends first at higher signal, its nonlinear response can move mP. Recalibrating G at every concentration can disguise that problem.
+Plot both corrected channel intensities against tracer concentration. Within an appropriate dilute range they should scale proportionally if the tracer and optics remain unchanged. If one channel bends first at higher signal, its nonlinear response can move mP. If you recalibrate G at every concentration, you can hide that problem.
 
 Efficient light collection helps maintain precision at low tracer concentration; broad linear response helps preserve accuracy at the high end. Simultaneous, calibrated polarization channels reduce errors from fluctuations between acquisitions. Check the resulting working range with the actual tracer, including the weakest intended samples.
 

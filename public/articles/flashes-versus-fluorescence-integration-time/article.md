@@ -1,6 +1,6 @@
 # Should I increase the number of flashes or the integration time in a fluorescence assay?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/flashes-versus-fluorescence-integration-time/
 
@@ -10,7 +10,7 @@ For prompt fluorescence, increasing the number of excitation flashes is usually 
 
 ## Separate flash count from collection time
 
-Flash count is the number of excitation events contributing to a reported result. The per-flash integration window is the time during which emission is collected after each event. Total well time also includes delays, movement, settling and other instrument operations. Increasing one setting does not necessarily change the others in the same proportion.
+Flash count is the number of excitation events contributing to a reported result. The per-flash integration window is the time during which emission is collected after each event. Total well time also includes delays, movement, settling and other instrument operations. If you increase one setting, the others won’t necessarily change in the same proportion.
 
 BMG LABTECH describes averaging the responses from successive flashes, with a tradeoff between variability and acquisition time. A larger flash count can therefore reduce noise while leaving the displayed mean intensity approximately unchanged. Check the replicate scatter even when the reported mean barely changes. [2]
 

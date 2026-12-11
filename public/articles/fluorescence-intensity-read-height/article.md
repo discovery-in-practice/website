@@ -1,6 +1,6 @@
 # How much does read height matter in fluorescence intensity?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/fluorescence-intensity-read-height/
 
@@ -20,7 +20,7 @@ Moving to a different fill volume changes the sample's depth and surface positio
 
 Tecan's 2011 technical note for the Infinite M1000 and F500 shows that optimum height varies with plate format and fill volume. Its procedure measures a signal well and a blank during height optimization. Use both types of well when checking a height setting on another instrument. [2]
 
-The note includes a default coordinate of 20,000 µm. That is an instrument setting, not a portable instruction to focus 20 mm above the liquid. Before copying a height value, establish its reference plane and whether it describes the optics position or a focal plane within the sample.
+The note includes a default coordinate of 20,000 µm. The setting applies to that instrument. It doesn’t tell you to focus 20 mm above the liquid on another reader. Before copying a height value, establish its reference plane and whether it describes the optics position or a focal plane within the sample.
 
 The published F500 fluorescein configuration used excitation centered at 485 nm with a 20 nm bandwidth and emission centered at 535 nm with a 25 nm bandwidth. These settings identify the historical experiment; they do not prescribe a universal fluorescein protocol or height. [2]
 

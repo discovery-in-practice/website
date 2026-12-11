@@ -1,6 +1,6 @@
 # HiBiT: did the protein disappear, or just the light?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/hibit-protein-or-light/
 
@@ -60,7 +60,7 @@ For HiBiT lytic endpoints, Promega recommends room-temperature equilibration and
 
 If plates equilibrate near 22°C, a chamber that warms substantially above the room during a long run changes the detection conditions. Turning the heater off does not demonstrate thermal stability. Heat from electronics and motors can remain, and a heater that only operates above ambient cannot remove it.
 
-Qualify sustained use, including plausible queues and interruptions. Compare equivalent assay controls early and late in the run, while checking representative liquid temperatures with an appropriate sacrificial plate. A chamber sensor is useful information; it is not a measurement of every well. Efficient heat removal, limited heat transfer to the plate and little unnecessary airflow across open wells all help preserve conditions. Room-temperature stability alone does not establish humidity control or prevent evaporation.
+Qualify sustained use, including plausible queues and interruptions. Compare equivalent assay controls early and late in the run, while checking representative liquid temperatures with an appropriate sacrificial plate. The chamber sensor gives you a useful reading, but it doesn’t measure every well. Efficient heat removal, limited heat transfer to the plate and little unnecessary airflow across open wells all help preserve conditions. Room-temperature stability alone does not establish humidity control or prevent evaporation.
 
 This guidance concerns the lytic endpoint. Live-cell kinetic HiBiT experiments have biological temperature and atmosphere requirements of their own. Keep those requirements intact rather than cooling living cells simply because the endpoint reagent uses room-temperature conditions.
 

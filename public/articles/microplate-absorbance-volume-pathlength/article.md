@@ -1,12 +1,12 @@
 # Why does absorbance change when I change the volume, even at the same concentration?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/microplate-absorbance-volume-pathlength/
 
 Understand why constant-concentration samples give different absorbance at different volumes, and when pathlength correction can help.
 
-At a fixed concentration and wavelength, adding liquid usually lengthens the absorbance path and increases the reading. A standard cuvette fixes that path, commonly at 1 cm; a microplate well usually does not. Its liquid depth depends on volume, well geometry and the meniscus. [1]
+At a fixed concentration and wavelength, adding liquid usually lengthens the absorbance path and increases the reading. A standard cuvette fixes that path, commonly at 1 cm. In a microplate well, the path usually varies. Its liquid depth depends on volume, well geometry and the meniscus. [1]
 
 ## Account for the liquid depth
 

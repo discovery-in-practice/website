@@ -1,6 +1,6 @@
 # Controls can look better when the detector stops telling the truth
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/z-prime-linearity-screen-qualification/
 
@@ -70,7 +70,7 @@ Run enough plates to reproduce the intended operating load. A stable reference h
 
 For glow luminescence, keep reagent and liquid temperature within the kit's specified reading conditions. Promega's CellTiter-Glo 2.0 manual calls for equilibration and explains that temperature affects the reaction rate and signal. [3] A chamber that gradually warms during a batch can change the brightness range being tested. Room-temperature endpoint detection should mean a stable, qualified condition, with consistent equilibration and waiting times.
 
-This matters even when the optics were qualified earlier. A brighter reagent lot, warmer read condition or altered plate can move the assay toward a response limit. Recheck the relevant range after such changes, rather than assuming an earlier Z-prime transfers unchanged.
+This matters even when the optics were qualified earlier. A brighter reagent lot, warmer read condition or altered plate can move the assay toward a response limit. Recheck the relevant range after those changes. You can’t assume the earlier Z-prime still applies.
 
 ## Write acceptance around the measurement you need
 

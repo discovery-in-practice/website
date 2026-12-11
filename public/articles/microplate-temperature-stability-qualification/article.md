@@ -1,12 +1,12 @@
 # The plate is recording its temperature history
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/microplate-temperature-stability-qualification/
 
 Qualify liquid temperature during plate reads, busy runs and interruptions. Separate thermal drift from evaporation and optical crosstalk before correcting data.
 
-On a microplate heat map, row and column identify both the well's position and, in a sequential read, approximately when it was measured. If the liquid changes temperature during acquisition, a time trend can arrive on the screen looking like a spatial effect.
+On a microplate heat map, row and column identify both the well's position and, in a sequential read, approximately when it was measured. If the liquid changes temperature during acquisition, a trend over time can look like a pattern across the plate.
 
 Changing when the wells are measured provides a way to investigate the pattern. Change the acquisition order, where the instrument permits it, and ask whether the pattern follows the physical wells or the elapsed time. Couple that comparison to measurements of representative liquid temperatures. The room thermostat and the reader's chamber display cannot supply the same evidence.
 

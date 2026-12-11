@@ -1,6 +1,6 @@
 # Lumit: no wash steps doesn't mean no interference
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/lumit-interference-controls/
 
@@ -16,7 +16,7 @@ In a typical two-antibody Lumit assay, binding to the analyte brings the small a
 
 For a sandwich format, binding more antibody does not necessarily mean making more productive complexes. At sufficiently high antigen concentrations, the two antibody populations can become occupied on separate antigen molecules. There is then less opportunity to bring the luciferase fragments together on the same target.
 
-Promega explicitly describes this high-dose hook effect in its Lumit glucagon troubleshooting guide: excessive glucagon can yield less light than a lower concentration. [2] Dilution can move the sample back toward the useful assay range and increase signal. That is a documented kit-specific example, not a claim that every Lumit assay hooks at the same concentration or even within its intended working range.
+Promega explicitly describes this high-dose hook effect in its Lumit glucagon troubleshooting guide: excessive glucagon can yield less light than a lower concentration. [2] Dilution can move the sample back toward the useful assay range and increase signal. The documented example applies to that kit. You can’t assume every Lumit assay hooks at the same concentration, or even within its intended working range.
 
 Once a response turns downward, one light value can correspond to more than one antigen concentration. Curve fitting cannot resolve that ambiguity. Keep unknowns on the validated portion of the calibration curve.
 

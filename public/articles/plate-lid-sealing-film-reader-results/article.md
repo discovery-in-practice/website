@@ -1,6 +1,6 @@
 # Can a plate lid or sealing film change my fluorescence, luminescence or absorbance results?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/plate-lid-sealing-film-reader-results/
 
@@ -12,7 +12,7 @@ A cover in the optical path can absorb, scatter or redirect light, and its mater
 
 In top-read fluorescence, excitation and emitted light generally cross the cover. In top-read luminescence, the emitted light crosses it. For ordinary vertical absorbance measurements, the transmitted beam passes through the sample and any cover above it. Bottom-read fluorescence may avoid direct passage through a top cover, though evaporation, condensation and the cellular environment can still change the sample. Tecan describes these mode-specific differences in its plate-selection guidance. [4]
 
-Check the instrument's permitted plate height and lid clearance as well as its optical configuration. A compatible plate footprint does not establish that a raised lid will clear an injector or moving optical assembly. Use the applicable reader instructions. [3]
+Check the instrument's permitted plate height and lid clearance as well as its optical configuration. Even when the plate footprint fits, a raised lid may still catch on an injector or a moving optical assembly. Use the applicable reader instructions. [3]
 
 ## Visible transparency says little about ultraviolet transmission
 
@@ -40,7 +40,7 @@ For living cells, also check whether the closure permits the required gas exchan
 
 1. Eppendorf. [PCR films and foils](https://www.eppendorf.com/us-en/Products/PCR/PCR-Consumables/PCR-films-foils-p-PF-8642). Masterclear real-time PCR Film transmission specification and closure compatibility.
 
-2. BMG LABTECH. [How to optimise OD600 measurements, HowTo Note 10](https://www.bmglabtech.com/hubfs/1_Webseite/5_Resources/Downloads/Howto%20Notes/HTN10.pdf), p. 5. Condensation-related optical-density artifacts; complete six-page note archived.
+2. BMG LABTECH. [How to optimise OD600 measurements, HowTo Note 10](https://www.bmglabtech.com/hubfs/1_Webseite/5_Resources/Downloads/Howto%20Notes/HTN10.pdf), p. 5. Condensation-related optical-density artifacts.
 
 3. Tecan. [Infinite 200 PRO Instructions for Use, revision 1.4](https://www.tecan.com/hubfs/30125944_IFU_Infinite200-PRO_V1_4_English_German-Warnings.pdf), June 2021, pp. 42–43, 92–99, 132 and 159. Pathlength correction, injector operation and application-dependent cleaning.
 

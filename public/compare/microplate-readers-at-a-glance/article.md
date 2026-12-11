@@ -1,12 +1,12 @@
 # Microplate readers at a glance: 21 practical questions
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/compare/microplate-readers-at-a-glance/
 
 A question-led overview of nine microplate readers, with the conditions behind each answer and links to the detailed comparison.
 
-Start with the capabilities that matter to your assay. The answers below retain the conditions that distinguish a standard feature from an option, a partial capability or an unconfirmed specification. Follow each question to the detailed finding.
+Start with the capabilities that matter to your assay. The answers explain when a feature comes as standard, when it’s optional, where it works only in part and which specifications remain unconfirmed. Follow each question to the detailed finding.
 
 [Specifications](https://discoveryinpractice.com/compare/microplate-reader-specifications/)[At a glance](https://discoveryinpractice.com/compare/microplate-readers-at-a-glance/)[Performance charts](https://discoveryinpractice.com/compare/microplate-reader-performance-charts/)
 

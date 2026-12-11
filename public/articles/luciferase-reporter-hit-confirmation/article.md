@@ -1,6 +1,6 @@
 # The inhibitor that made the reporter brighter
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/luciferase-reporter-hit-confirmation/
 
@@ -8,7 +8,7 @@ Investigate brighter luciferase reporter hits with raw-channel checks, reporter 
 
 A reporter hit returns from confirmation with a reproducible concentration-response curve, but it also inhibits the luciferase used to measure it. Direct inhibition complicates interpretation even when the primary result reproduces. The next test must determine whether the compound also has a biological effect.
 
-The next experiment should separate those questions. A reporter counterscreen tests a measurement vulnerability. An orthogonal assay asks whether the biological response survives a change in the way it is observed. A compound can fail the first test and still merit the second.
+The next experiment should separate those questions. A reporter counterscreen tests a measurement vulnerability. An orthogonal assay asks whether you still see the biological response when you measure it a different way. A compound can fail the first test and still merit the second.
 
 The Assay Guidance Manual's luciferase chapter makes this distinction explicitly. A counterscreen can identify an interfering molecule, while an appropriate alternative reporter can investigate whether it also has the activity being sought. That distinction becomes practical when confirmation is organized around competing explanations rather than a single pass-or-fail label. [1]
 

@@ -1,12 +1,12 @@
 # Choosing Alpha HTRF and alternative screening assays
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/compare/alpha-htrf-fp-lumit-assay-comparison/
 
 Match the assay to the molecular event and the interference you can control
 
-A protein interaction can give a strong Alpha signal and barely register in HTRF. The explanation may be the placement of two labels. Another interaction survives both formats, yet vanishes when the proteins are diluted. Start with the molecular event, sample and concentrations needed to observe it; the detection chemistry determines which compromises are manageable.
+A protein interaction can give a strong Alpha signal and barely register in HTRF. The explanation may be the placement of two labels. You may see another interaction in both formats, only to have it disappear when you dilute the proteins. Start with the molecular event, sample and concentrations needed to observe it; the detection chemistry determines which compromises are manageable.
 
 This guide compares AlphaScreen and AlphaLISA, HTRF and other TR-FRET assays, fluorescence polarization, Lumit and live-cell BRET, with washed immunoassays and direct product measurements as alternatives. Choose a format that answers the screening question, then qualify its response to compounds and routine plate handling. Sensitivity belongs to the complete assay: antibodies, labels, matrix, incubation and optics all contribute.
 

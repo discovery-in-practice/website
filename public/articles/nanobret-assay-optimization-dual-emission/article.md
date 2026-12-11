@@ -1,6 +1,6 @@
 # NanoBRET: proximity needs a good alibi
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/nanobret-assay-optimization-dual-emission/
 
@@ -38,7 +38,7 @@ Sensitive detection can make lower expression experimentally practical. White an
 
 ## Collect both emissions on the same clock
 
-Simultaneous dual-emission detection collects donor and acceptor light over the same interval. That is especially useful in NanoBRET because the luciferase reaction can change while the reader is changing channels.
+Simultaneous dual-emission detection collects donor and acceptor light over the same interval. That matters particularly in NanoBRET, where the luciferase reaction can change while the reader switches channels.
 
 Consider a deliberately simple model. The underlying BRET relationship stays constant, both channels remain linear, and backgrounds are negligible. A common brightness factor g(t) multiplies both signals:
 

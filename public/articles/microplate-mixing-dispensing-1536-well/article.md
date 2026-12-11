@@ -1,6 +1,6 @@
 # Dispensed does not mean mixed
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/microplate-mixing-dispensing-1536-well/
 
@@ -8,7 +8,7 @@ Accurate dispensing can still create uneven early exposure. Explore DMSO gradien
 
 The dispenser can deliver the correct volume into every well and still give the cells the wrong first exposure. Volume accuracy tells us how much arrived, but the early local concentration also depends on where it landed and how rapidly it spread.
 
-This is particularly easy to miss with compounds delivered from concentrated DMSO stocks. The final solvent percentage looks comfortable in the protocol. A small, solvent-rich region may nevertheless persist near the bottom of the well, where an adherent cell layer is waiting. A later uniform measurement cannot recover that early exposure.
+It’s especially easy to miss this when compounds come from concentrated DMSO stocks. The final solvent percentage looks comfortable in the protocol. A small, solvent-rich region may nevertheless persist near the bottom of the well, where an adherent cell layer is waiting. A later uniform measurement cannot recover that early exposure.
 
 The Assay Guidance Manual describes DMSO droplets sinking into aqueous wells and diffusing slowly without agitation. It also warns that the narrow dimensions of 1536-well plates may prevent a robust vortex during shaking. [1] The plate can move energetically while liquid exchange within its wells remains poor.
 

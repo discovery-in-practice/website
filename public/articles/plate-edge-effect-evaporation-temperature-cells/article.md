@@ -1,6 +1,6 @@
 # What causes a plate edge effect: evaporation, temperature or cell biology?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/plate-edge-effect-evaporation-temperature-cells/
 
@@ -12,7 +12,7 @@ Evaporation, temperature and cell distribution can each produce an edge effect, 
 
 Perimeter wells experience a different surrounding environment from interior wells. If water is lost while a nonvolatile solute remains, its concentration rises. An illustrative well falling from 8.0 µL to 6.8 µL loses 15% of its volume but concentrates that solute by about 17.6%, because 8.0/6.8 is approximately 1.176. This assumes no solute loss or reaction.
 
-Compound and salt concentrations rise, potentially changing both the cells and the detection chemistry. It need not make the signal brighter: altered biology or inhibition can lower the response. Humidity, covers and exposure duration therefore belong in the investigation. [1]
+Compound and salt concentrations rise, potentially changing both the cells and the detection chemistry. It need not make the signal brighter: altered biology or inhibition can lower the response. Include humidity, covers and the length of exposure in the investigation. [1]
 
 Weigh matched plates before and after the relevant handling interval, using consistent cover conditions and accounting for condensation or spills. Mass loss can support evaporation as a contributor, but a whole-plate weight does not show which wells lost water. Combine it with a validated volume estimate or a spatially resolved check when the location matters.
 
@@ -40,7 +40,7 @@ Retain the raw map when evaluating a correction. Removing a statistical edge pat
 
 ## References
 
-1. [Microplate Selection and Recommended Practices in High-throughput Screening and Quantitative Biology](https://www.ncbi.nlm.nih.gov/books/NBK558077/). Assay Guidance Manual. Archived full chapter, sections on incubation, evaporation, positional effects and well effects.
+1. [Microplate Selection and Recommended Practices in High-throughput Screening and Quantitative Biology](https://www.ncbi.nlm.nih.gov/books/NBK558077/). Assay Guidance Manual. Sections on incubation, evaporation, positional effects and well effects.
 
 2. Promega. [CellTiter-Glo 2.0 Assay Technical Manual TM403](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/), revised January 2023, PDF pp. 7 and 11. Room-temperature protocol, signal temperature dependence and stack equilibration.
 

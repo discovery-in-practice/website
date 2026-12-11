@@ -1,6 +1,6 @@
 # What is the difference between analog and photon-counting luminescence detection?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/analog-photon-counting-luminescence/
 
@@ -20,7 +20,7 @@ The following calculation isolates one counting limitation. In an ideal nonparal
 
 m = (n) divided by (1 + nτ)
 
-Here n is the true event rate in s⁻¹ before dead-time losses, m is the measured rate in s⁻¹, and τ is dead time in s. This model is described in Hamamatsu's handbook; actual electronics may behave differently. [1]
+Here n is the true event rate in s⁻¹ before dead-time losses. The measured rate is m in s⁻¹, and τ is the dead time in s. This model is described in Hamamatsu's handbook; actual electronics may behave differently. [1]
 
 Assume τ = 20 ns and n = 12,500,000 s⁻¹. The calculated output is 10,000,000 s⁻¹: 80% of the input event rate. At a stable brightness, collecting for 1 s instead of 0.1 s produces ten times as many recorded events, but the same 20% fractional loss. This is illustrative arithmetic, not a specification or test of a plate reader.
 
@@ -44,4 +44,4 @@ Keep specimen temperature and assay age stable while making the comparison. Prom
 
 2. Tecan. [Infinite 200 PRO Instructions for Use](https://www.tecan.com/hubfs/30125944_IFU_Infinite200-PRO_V1_4_English_German-Warnings.pdf), revision 1.4, June 2021, p. 72. Analog-to-digital conversion and gain in the fluorescence path; this example does not identify every reader's luminescence architecture.
 
-3. Promega. [CellTiter-Glo 2.0 Assay Technical Manual TM403](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/), archived revision January 2023, PDF pp. 7 and 11. Equilibration and temperature effects on intensity and decay.
+3. Promega. [CellTiter-Glo 2.0 Assay Technical Manual TM403](https://www.promega.com/resources/protocols/technical-manuals/101/celltiterglo-2-0-assay-protocol/), revision January 2023, PDF pp. 7 and 11. Equilibration and temperature effects on intensity and decay.

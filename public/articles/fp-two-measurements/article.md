@@ -1,6 +1,6 @@
 # Your fluorescence polarization result is hiding two measurements
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/fp-two-measurements/
 
@@ -24,7 +24,7 @@ Here, A and B are background-corrected intensities, and G corrects the relative 
 
 Subtract the appropriate background in each channel before calculating the ratio. Subtracting the mP value of a blank from the mP value of a sample is not equivalent. A ratio of differences and a difference of ratios are different mathematical objects, however agreeable the spreadsheet looks.
 
-A calibration standard helps establish the instrument response. It does not excuse an incorrect blank, an unsuitable tracer or insufficient light. Keep the G factor and acquisition settings with the raw data so that a later comparison between plates is interpretable.
+A calibration standard helps establish how the instrument responds. You still need a correct blank, a suitable tracer and enough light. Keep the G factor and acquisition settings with the raw data so that a later comparison between plates is interpretable.
 
 ## The same mP can have tenfold different precision
 
@@ -111,4 +111,4 @@ Plot the mP result, and retain both intensity columns for troubleshooting.
 
 2. Owicki JC. [Fluorescence Polarization and Anisotropy in High Throughput Screening: Perspectives and Primer](https://doi.org/10.1177/108705710000500501). Journal of Biomolecular Screening. 2000;5:297–306. Photon-statistics discussion. Numerical channel examples here are constructed calculations.
 
-3. Thermo Fisher Scientific. [Fluorescence Polarization, Molecular Probes Handbook Note 1.4](https://www.thermofisher.com/us/en/home/references/molecular-probes-the-handbook/technical-notes-and-product-highlights/fluorescence-polarization-fp.html). Rotational motion, lifetime, viscosity and linker flexibility; accessed September 24, 2026.
+3. Thermo Fisher Scientific. [Fluorescence Polarization, Molecular Probes Handbook Note 1.4](https://www.thermofisher.com/us/en/home/references/molecular-probes-the-handbook/technical-notes-and-product-highlights/fluorescence-polarization-fp.html). Rotational motion, lifetime, viscosity and linker flexibility.

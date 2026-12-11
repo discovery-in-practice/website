@@ -1,6 +1,6 @@
 # When does a wider fluorescence bandwidth improve sensitivity—and when does it make results worse?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/fluorescence-bandwidth-sensitivity/
 
@@ -10,7 +10,7 @@ A wider bandwidth improves sensitivity when the additional useful fluorescence o
 
 ## A wavelength setting covers a band
 
-An emission setting centered at 535 nm with a 20 nm full width at half maximum (FWHM) has half-height points approximately at 525 nm and 545 nm for a symmetric passband. Transmission falls away around the band rather than stopping at perfectly sharp boundaries. FWHM describes the main band; it does not specify how strongly unwanted wavelengths are blocked. [2]
+An emission setting centered at 535 nm with a 20 nm full width at half maximum (FWHM) has half-height points approximately at 525 nm and 545 nm for a symmetric passband. Transmission tapers around the band instead of ending at perfectly sharp boundaries. FWHM describes the main band; it does not specify how strongly unwanted wavelengths are blocked. [2]
 
 Broader excitation can excite more of the fluorophore and more interfering compounds. Broader emission collects a larger spectral range from both. Their value depends on sample and blank spectra, optical transmission and detector response.
 

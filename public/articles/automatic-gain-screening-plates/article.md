@@ -1,6 +1,6 @@
 # Should I use automatic gain on every plate in a screening run?
 
-By Andrew Stewart · CC BY 4.0
+By Andrew Stewart · Updated 2026-12-11 · CC BY 4.0
 
 https://discoveryinpractice.com/articles/automatic-gain-screening-plates/
 
@@ -20,7 +20,7 @@ Gain controls amplification, not the amount of light emitted by a sample. A nume
 
 Consider a constructed example. On one plate, low controls, high controls and a sample read 100, 1,100 and 600 relative fluorescence units (RFU). The sample lies halfway between the controls. If a change of amplification doubles all three readings to 200, 2,200 and 1,200 RFU, the normalized position is still 50%, although the raw sample value doubled.
 
-This cancellation works because the same linear scale change affects controls and sample. Saturation, unequal backgrounds, weak-signal noise or different gain behavior across wells can break that assumption. A satisfactory normalized control metric does not establish that low positives retain their precision.
+This cancellation works because the same linear scale change affects controls and sample. Saturation, unequal backgrounds, weak-signal noise or different gain behavior across wells can break that assumption. Even when the normalized control metric looks good, you still don’t know from that metric alone whether low positives retain their precision.
 
 Ratiometric assays need an additional check. Independently changing donor and acceptor gain can change their ratio unless the channel responses are calibrated onto the intended scale. Using simultaneous dual-emission detection aligns the observation times; it does not automatically correct a change in their relative amplification.
 

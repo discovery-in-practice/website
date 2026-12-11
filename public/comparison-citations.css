@@ -1,0 +1,6 @@
+.comparison-table .topic-name a {text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:.2em}
+.comparison-table .topic-name a:hover {text-decoration-color:currentColor}
+.comparison-table tr[id^="row-"] {scroll-margin-top:5rem}
+.reader-library .comparison-table tr:target > * {background:#fff1db}
+.reader-library .comparison-table tr:target > th {box-shadow:inset 3px 0 var(--red)}
+.reader-hub .library-heading .lead + .lead {margin:1rem 0;font-size:1rem;line-height:1.55}

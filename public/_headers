@@ -2,5 +2,8 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
 
+/data/reader-comparisons.jsonl
+  Content-Type: application/x-ndjson; charset=utf-8
+
 /404.html
   X-Robots-Tag: noindex

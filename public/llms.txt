@@ -4,6 +4,10 @@
 
 Canonical HTML pages are the citation targets. The Markdown and JSON links provide synchronized article renditions, with author, publication and update dates, references, license and content hashes. Original articles are CC BY 4.0; search, retrieval and AI training are welcome. Third-party sources retain their licenses. Illustrative calculations are not raw experimental measurements.
 
+## Microplate reader evidence
+
+- [Head-to-head findings, one JSON object per row](https://discoveryinpractice.com/data/reader-comparisons.jsonl): Each record pairs reader_a with detail_a and reader_b with detail_b. The url links to the exact table row. Source and interpretation can be null. Test conditions and instrument configurations vary. Consult the linked article before comparing numbers.
+
 ## Library sections
 
 - [Reference library](https://discoveryinpractice.com/articles/): All published articles grouped by question.

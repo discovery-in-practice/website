@@ -1,0 +1,16 @@
+#reader-finder{background:var(--panel);padding:clamp(16px,2.2vw,32px);border:1px solid var(--line);border-top:3px solid var(--ink);margin:0 0 2rem;overflow-wrap:anywhere}
+#reader-finder h2{font:700 clamp(22px,2vw,30px)/1.15 var(--sans);letter-spacing:-.035em;margin:0 0 1rem}
+#reader-finder form:not([hidden]){display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;align-items:end;gap:14px}
+#reader-finder label,#reader-finder summary{font:600 14px/1.5 var(--sans)}
+#reader-finder select,#reader-finder button{display:block;width:100%;background:white;border:1px solid #98958e;padding:10px 8px;color:var(--ink);height:46px;margin-top:6px;font:400 16px var(--sans);text-overflow:ellipsis}
+#reader-finder button{background:var(--ink);color:white;font-weight:600;padding-inline:18px;border:0}
+#reader-finder button:hover{background:var(--red-dark)}
+#reader-finder [hidden]{display:none}
+#reader-finder summary{cursor:pointer;color:var(--blue);width:fit-content}
+#reader-finder details,#reader-finder p{margin:12px 0 0;max-width:78ch;line-height:1.55}
+#findings>div{padding:22px 0;border-bottom:1px solid var(--line)}
+#findings small{display:block;font:13px/1.5 var(--mono);color:var(--muted);margin-bottom:.6rem}
+#findings a{font:700 19px/1.4 var(--sans);text-decoration-color:var(--line)}
+#findings>div>p{font:20px/1.45 var(--serif);max-width:70ch}
+@media(max-width:960px){#reader-finder form:not([hidden]){grid-template-columns:minmax(0,1fr)}}
+

@@ -6,6 +6,7 @@ Canonical HTML pages are the citation targets. The Markdown and JSON links provi
 
 ## Microplate reader evidence
 
+- [Reader features and qualifications](https://discoveryinpractice.com/data/reader-features.json) pairs each scorecard status with the full profile answer, profile link and source section. Keep option requirements and uncertainty with the answer.
 - [Microplate reader index](https://discoveryinpractice.com/data/reader-index.jsonl) groups identical reader, topic and detail text. Follow references[].url for the full comparison and its conditions. Repeated citations can refer to the same source. Citation detail measures traceability only.
 - [Head-to-head findings, one JSON object per row](https://discoveryinpractice.com/data/reader-comparisons.jsonl): Each record pairs reader_a with detail_a and reader_b with detail_b. The url links to the exact table row. Source and interpretation can be null. Test conditions and instrument configurations vary. Consult the linked article before comparing numbers.
 

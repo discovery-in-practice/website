@@ -1,0 +1,1136 @@
+[
+ {
+  "reader": "Agilent BioTek Synergy Neo2",
+  "feature": "A dedicated low-noise detector for luminescence, separate from the fluorescence detector?",
+  "status": "Partly",
+  "answer": "Partly. The two top detectors are different types: one red-extended, one lower-noise.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#questions-and-answers-agilent-biotek-synergy-neo2-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy Neo2",
+  "feature": "A monochromator whose bandwidth tunes up to 100 nm?",
+  "status": "Partly",
+  "answer": "Partly. 3 to 50 nm.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#questions-and-answers-agilent-biotek-synergy-neo2-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy Neo2",
+  "feature": "A dichroic mirror that tunes to the dye, on a path with no light guides?",
+  "status": "No",
+  "answer": "No. Mirrors are fixed in filter cubes, and the monochromator reads through light guides.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#questions-and-answers-agilent-biotek-synergy-neo2-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy Neo2",
+  "feature": "Two wavelength-matched detectors that read both colors of a ratio at once?",
+  "status": "Partly",
+  "answer": "Partly. Two colors at once from the top only, on two unlike detectors. For BRET the one-pass read puts a color on the noisy red-extended tube, and BioTek advises against it, so the choice is a longer read or two passes.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#questions-and-answers-agilent-biotek-synergy-neo2-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy Neo2",
+  "feature": "Detectors and electronics that are cooled and held steady?",
+  "status": "No",
+  "answer": "No. No cooling.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#questions-and-answers-agilent-biotek-synergy-neo2-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy Neo2",
+  "feature": "A chamber that follows the room temperature automatically?",
+  "status": "No",
+  "answer": "No. In Alpha mode it holds only from 3 °C above the room up to 30 °C.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#questions-and-answers-agilent-biotek-synergy-neo2-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy Neo2",
+  "feature": "Automatic gain for every well inside one read, kinetics included?",
+  "status": "No",
+  "answer": "No. The gain is set from the brightest well before the run; BioTek says extended range is “simply not possible” in flash assays.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#questions-and-answers-agilent-biotek-synergy-neo2-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy Neo2",
+  "feature": "Injection at the read position, with unused reagent returned to the bottle?",
+  "status": "No",
+  "answer": "No. It injects away from the read position, from an external module with a 2 mL minimum prime.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#questions-and-answers-agilent-biotek-synergy-neo2-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy Neo2",
+  "feature": "Software with no license key or seat count?",
+  "status": "No",
+  "answer": "No. Five installations and a USB key for each PC.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#questions-and-answers-agilent-biotek-synergy-neo2-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy Neo2",
+  "feature": "Software that knows which optics are fitted?",
+  "status": "Partly",
+  "answer": "Partly. Standard cubes are identified; every custom cube reports the same ID, 255.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#questions-and-answers-agilent-biotek-synergy-neo2-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy Neo2",
+  "feature": "Every mode readable from below through the same optics?",
+  "status": "No",
+  "answer": "No. Bottom reads need their own cubes, with one detector, a fixed focus and no luminescence.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#questions-and-answers-agilent-biotek-synergy-neo2-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy Neo2",
+  "feature": "A crosstalk aperture applied automatically?",
+  "status": "No",
+  "answer": "No. Crosstalk is handled by buying a different cube.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#questions-and-answers-agilent-biotek-synergy-neo2-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy Neo2",
+  "feature": "A brochure figure that is also the acceptance figure?",
+  "status": "No",
+  "answer": "No. The sheet prints “typical” values; the installation test passes looser ones.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#questions-and-answers-agilent-biotek-synergy-neo2-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy Neo2",
+  "feature": "Every lamp flash measured and corrected, with no recalibration mid-run?",
+  "status": "Not confirmed",
+  "answer": "Not confirmed.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#questions-and-answers-agilent-biotek-synergy-neo2-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-neo2-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy H1",
+  "feature": "A dedicated low-noise detector for luminescence, separate from the fluorescence detector?",
+  "status": "Partly",
+  "answer": "Partly. One detector per path, low-noise or red-shifted; the red option makes the luminescence guarantee 6.7 times looser.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#questions-and-answers-agilent-biotek-synergy-h1-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy H1",
+  "feature": "A monochromator whose bandwidth tunes up to 100 nm?",
+  "status": "No",
+  "answer": "No. Fixed at 16 nm on eight of twelve builds; the four M2 builds reach 50 nm.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#questions-and-answers-agilent-biotek-synergy-h1-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy H1",
+  "feature": "A dichroic mirror that tunes to the dye, on a path with no light guides?",
+  "status": "No",
+  "answer": "No. The monochromator path has no dichroic and runs through fibers.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#questions-and-answers-agilent-biotek-synergy-h1-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy H1",
+  "feature": "Two wavelength-matched detectors that read both colors of a ratio at once?",
+  "status": "No",
+  "answer": "No. One detector on the filter path.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#questions-and-answers-agilent-biotek-synergy-h1-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy H1",
+  "feature": "Detectors and electronics that are cooled and held steady?",
+  "status": "No",
+  "answer": "No. No cooling.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#questions-and-answers-agilent-biotek-synergy-h1-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy H1",
+  "feature": "A chamber that follows the room temperature automatically?",
+  "status": "No",
+  "answer": "No. The lowest setting is 4 °C above the room.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#questions-and-answers-agilent-biotek-synergy-h1-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy H1",
+  "feature": "Automatic gain for every well inside one read, kinetics included?",
+  "status": "No",
+  "answer": "No. A read tops out at 99,999 counts, so somebody sets the gain.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#questions-and-answers-agilent-biotek-synergy-h1-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy H1",
+  "feature": "Injection at the read position, with unused reagent returned to the bottle?",
+  "status": "No",
+  "answer": "No. It injects away from the read position, from an external module with a 2 mL minimum prime.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#questions-and-answers-agilent-biotek-synergy-h1-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy H1",
+  "feature": "Software with no license key or seat count?",
+  "status": "No",
+  "answer": "No. Five installations; Part 11 is a separately sold edition.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#questions-and-answers-agilent-biotek-synergy-h1-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy H1",
+  "feature": "Software that knows which optics are fitted?",
+  "status": "Not confirmed",
+  "answer": "Not confirmed.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#questions-and-answers-agilent-biotek-synergy-h1-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy H1",
+  "feature": "Every mode readable from below through the same optics?",
+  "status": "No",
+  "answer": "No. Filters read from the top only, so FP can’t be read from below.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#questions-and-answers-agilent-biotek-synergy-h1-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy H1",
+  "feature": "A crosstalk aperture applied automatically?",
+  "status": "No",
+  "answer": "No. Promega measured its crosstalk at two values 9.6 times apart.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#questions-and-answers-agilent-biotek-synergy-h1-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy H1",
+  "feature": "A brochure figure that is also the acceptance figure?",
+  "status": "No",
+  "answer": "No. The sheet’s figures are 2.5 to 40 times better than the guarantees.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#questions-and-answers-agilent-biotek-synergy-h1-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Agilent BioTek Synergy H1",
+  "feature": "Every lamp flash measured and corrected, with no recalibration mid-run?",
+  "status": "Not confirmed",
+  "answer": "Not confirmed.",
+  "profile": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#questions-and-answers-agilent-biotek-synergy-h1-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/agilent-biotek-synergy-h1-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH CLARIOstar Plus",
+  "feature": "A dedicated low-noise detector for luminescence, separate from the fluorescence detector?",
+  "status": "Yes",
+  "answer": "Yes. A low-noise PMT for luminescence and Alpha, and a red-sensitive PMT for fluorescence.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#questions-and-answers-bmg-labtech-clariostar-plus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH CLARIOstar Plus",
+  "feature": "A monochromator whose bandwidth tunes up to 100 nm?",
+  "status": "Yes",
+  "answer": "Yes. 8 to 100 nm on excitation and emission, with no slit.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#questions-and-answers-bmg-labtech-clariostar-plus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH CLARIOstar Plus",
+  "feature": "A dichroic mirror that tunes to the dye, on a path with no light guides?",
+  "status": "Yes",
+  "answer": "Yes. A linear variable dichroic, 340 to 740 nm, on a free-air path.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#questions-and-answers-bmg-labtech-clariostar-plus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH CLARIOstar Plus",
+  "feature": "Two wavelength-matched detectors that read both colors of a ratio at once?",
+  "status": "No",
+  "answer": "No. One detector reads at a time.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#questions-and-answers-bmg-labtech-clariostar-plus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH CLARIOstar Plus",
+  "feature": "Detectors and electronics that are cooled and held steady?",
+  "status": "No",
+  "answer": "No. The reader heats only.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#questions-and-answers-bmg-labtech-clariostar-plus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH CLARIOstar Plus",
+  "feature": "A chamber that follows the room temperature automatically?",
+  "status": "No",
+  "answer": "No.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#questions-and-answers-bmg-labtech-clariostar-plus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH CLARIOstar Plus",
+  "feature": "Automatic gain for every well inside one read, kinetics included?",
+  "status": "Yes",
+  "answer": "Yes. Eight decades in one read, in endpoint and kinetic reads.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#questions-and-answers-bmg-labtech-clariostar-plus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH CLARIOstar Plus",
+  "feature": "Injection at the read position, with unused reagent returned to the bottle?",
+  "status": "Yes",
+  "answer": "Yes. With the needle for that position fitted; unused reagent is pumped back.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#questions-and-answers-bmg-labtech-clariostar-plus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH CLARIOstar Plus",
+  "feature": "Software with no license key or seat count?",
+  "status": "Yes",
+  "answer": "Yes. Any number of PCs.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#questions-and-answers-bmg-labtech-clariostar-plus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH CLARIOstar Plus",
+  "feature": "Software that knows which optics are fitted?",
+  "status": "Yes",
+  "answer": "Yes. Filter slides are identified; the monochromators need nothing fitted.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#questions-and-answers-bmg-labtech-clariostar-plus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH CLARIOstar Plus",
+  "feature": "Every mode readable from below through the same optics?",
+  "status": "Partly",
+  "answer": "Partly. Bottom reading is an option, with autofocus and the same tunable dichroic.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#questions-and-answers-bmg-labtech-clariostar-plus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH CLARIOstar Plus",
+  "feature": "A crosstalk aperture applied automatically?",
+  "status": "Yes",
+  "answer": "Yes. Applied automatically.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#questions-and-answers-bmg-labtech-clariostar-plus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH CLARIOstar Plus",
+  "feature": "A brochure figure that is also the acceptance figure?",
+  "status": "Yes",
+  "answer": "Yes. One grade; each figure is printed as a limit with its conditions.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#questions-and-answers-bmg-labtech-clariostar-plus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH CLARIOstar Plus",
+  "feature": "Every lamp flash measured and corrected, with no recalibration mid-run?",
+  "status": "Yes",
+  "answer": "Yes. A reference channel reads every flash.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#questions-and-answers-bmg-labtech-clariostar-plus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-clariostar-plus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH PHERAstar FSX",
+  "feature": "A dedicated low-noise detector for luminescence, separate from the fluorescence detector?",
+  "status": "Yes",
+  "answer": "Yes. A matched low-noise pair reads luminescence; a separate red-shifted pair reads TR-FRET.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#questions-and-answers-bmg-labtech-pherastar-fsx-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH PHERAstar FSX",
+  "feature": "A monochromator whose bandwidth tunes up to 100 nm?",
+  "status": "No",
+  "answer": "No. No monochromator; each optic module’s band is chosen for its dye.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#questions-and-answers-bmg-labtech-pherastar-fsx-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH PHERAstar FSX",
+  "feature": "A dichroic mirror that tunes to the dye, on a path with no light guides?",
+  "status": "Partly",
+  "answer": "Partly. No tuning: each optic module carries a mirror matched to its assay, on a free-air path.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#questions-and-answers-bmg-labtech-pherastar-fsx-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH PHERAstar FSX",
+  "feature": "Two wavelength-matched detectors that read both colors of a ratio at once?",
+  "status": "Yes",
+  "answer": "Yes. Two matched pairs, top or bottom.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#questions-and-answers-bmg-labtech-pherastar-fsx-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH PHERAstar FSX",
+  "feature": "Detectors and electronics that are cooled and held steady?",
+  "status": "Yes",
+  "answer": "Yes. With the AAS option.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#questions-and-answers-bmg-labtech-pherastar-fsx-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH PHERAstar FSX",
+  "feature": "A chamber that follows the room temperature automatically?",
+  "status": "Yes",
+  "answer": "Yes. With AAS: its room thermometer lets the chamber follow ambient with no user input.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#questions-and-answers-bmg-labtech-pherastar-fsx-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH PHERAstar FSX",
+  "feature": "Automatic gain for every well inside one read, kinetics included?",
+  "status": "Yes",
+  "answer": "Yes. In fluorescence and luminescence, in one visit to the well.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#questions-and-answers-bmg-labtech-pherastar-fsx-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH PHERAstar FSX",
+  "feature": "Injection at the read position, with unused reagent returned to the bottle?",
+  "status": "Yes",
+  "answer": "Yes. Into plates of up to 384 wells.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#questions-and-answers-bmg-labtech-pherastar-fsx-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH PHERAstar FSX",
+  "feature": "Software with no license key or seat count?",
+  "status": "Yes",
+  "answer": "Yes. Any number of PCs.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#questions-and-answers-bmg-labtech-pherastar-fsx-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH PHERAstar FSX",
+  "feature": "Software that knows which optics are fitted?",
+  "status": "Yes",
+  "answer": "Yes. Optic modules are bar-coded and read before a run.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#questions-and-answers-bmg-labtech-pherastar-fsx-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH PHERAstar FSX",
+  "feature": "Every mode readable from below through the same optics?",
+  "status": "Yes",
+  "answer": "Yes. Every mode, luminescence and Alpha included.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#questions-and-answers-bmg-labtech-pherastar-fsx-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH PHERAstar FSX",
+  "feature": "A crosstalk aperture applied automatically?",
+  "status": "Yes",
+  "answer": "Yes. Carried on the optic module, matched to the plate format.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#questions-and-answers-bmg-labtech-pherastar-fsx-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH PHERAstar FSX",
+  "feature": "A brochure figure that is also the acceptance figure?",
+  "status": "Yes",
+  "answer": "Yes. Each figure is printed as a limit with its conditions.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#questions-and-answers-bmg-labtech-pherastar-fsx-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH PHERAstar FSX",
+  "feature": "Every lamp flash measured and corrected, with no recalibration mid-run?",
+  "status": "Yes",
+  "answer": "Yes. A reference channel reads every flash.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#questions-and-answers-bmg-labtech-pherastar-fsx-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-pherastar-fsx-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH VANTAstar",
+  "feature": "A dedicated low-noise detector for luminescence, separate from the fluorescence detector?",
+  "status": "No",
+  "answer": "No. One low-noise PMT reads fluorescence and luminescence.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#questions-and-answers-bmg-labtech-vantastar-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH VANTAstar",
+  "feature": "A monochromator whose bandwidth tunes up to 100 nm?",
+  "status": "Yes",
+  "answer": "Yes. 8 to 100 nm, with no slit.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#questions-and-answers-bmg-labtech-vantastar-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH VANTAstar",
+  "feature": "A dichroic mirror that tunes to the dye, on a path with no light guides?",
+  "status": "Yes",
+  "answer": "Yes. A linear variable dichroic on a free-air path, top and bottom.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#questions-and-answers-bmg-labtech-vantastar-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH VANTAstar",
+  "feature": "Two wavelength-matched detectors that read both colors of a ratio at once?",
+  "status": "No",
+  "answer": "No. One detector per read.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#questions-and-answers-bmg-labtech-vantastar-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH VANTAstar",
+  "feature": "Detectors and electronics that are cooled and held steady?",
+  "status": "No",
+  "answer": "No. No cooling.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#questions-and-answers-bmg-labtech-vantastar-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH VANTAstar",
+  "feature": "A chamber that follows the room temperature automatically?",
+  "status": "No",
+  "answer": "No.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#questions-and-answers-bmg-labtech-vantastar-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH VANTAstar",
+  "feature": "Automatic gain for every well inside one read, kinetics included?",
+  "status": "Yes",
+  "answer": "Yes. Under a tenth of a second per well, across eight decades.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#questions-and-answers-bmg-labtech-vantastar-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH VANTAstar",
+  "feature": "Injection at the read position, with unused reagent returned to the bottle?",
+  "status": "Partly",
+  "answer": "Partly. Unused reagent is returned to the bottle; injection is away from the read position.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#questions-and-answers-bmg-labtech-vantastar-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH VANTAstar",
+  "feature": "Software with no license key or seat count?",
+  "status": "Yes",
+  "answer": "Yes. Any number of PCs.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#questions-and-answers-bmg-labtech-vantastar-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH VANTAstar",
+  "feature": "Software that knows which optics are fitted?",
+  "status": "Yes",
+  "answer": "Yes. Filter slides are identified; the monochromators and dichroic need nothing fitted.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#questions-and-answers-bmg-labtech-vantastar-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH VANTAstar",
+  "feature": "Every mode readable from below through the same optics?",
+  "status": "Yes",
+  "answer": "Yes. FP, luminescence and TR-FRET read from the bottom.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#questions-and-answers-bmg-labtech-vantastar-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH VANTAstar",
+  "feature": "A crosstalk aperture applied automatically?",
+  "status": "Yes",
+  "answer": "Yes. Applied automatically up to 384 wells.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#questions-and-answers-bmg-labtech-vantastar-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH VANTAstar",
+  "feature": "A brochure figure that is also the acceptance figure?",
+  "status": "Yes",
+  "answer": "Yes. Each figure is printed as a limit with its conditions.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#questions-and-answers-bmg-labtech-vantastar-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "BMG LABTECH VANTAstar",
+  "feature": "Every lamp flash measured and corrected, with no recalibration mid-run?",
+  "status": "Yes",
+  "answer": "Yes. A reference channel reads every flash.",
+  "profile": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#questions-and-answers-bmg-labtech-vantastar-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/bmg-labtech-vantastar-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Molecular Devices SpectraMax iD3 and iD5",
+  "feature": "A dedicated low-noise detector for luminescence, separate from the fluorescence detector?",
+  "status": "No",
+  "answer": "No. One cooled detector for every mode.",
+  "profile": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#questions-and-answers-molecular-devices-spectramax-id3-and-id5-plate-readers",
+  "sources": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Molecular Devices SpectraMax iD3 and iD5",
+  "feature": "A monochromator whose bandwidth tunes up to 100 nm?",
+  "status": "No",
+  "answer": "No. Fixed at 15 nm excitation and 25 nm emission.",
+  "profile": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#questions-and-answers-molecular-devices-spectramax-id3-and-id5-plate-readers",
+  "sources": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Molecular Devices SpectraMax iD3 and iD5",
+  "feature": "A dichroic mirror that tunes to the dye, on a path with no light guides?",
+  "status": "No",
+  "answer": "No. No dichroic on the monochromator path, which reads through light guides.",
+  "profile": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#questions-and-answers-molecular-devices-spectramax-id3-and-id5-plate-readers",
+  "sources": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Molecular Devices SpectraMax iD3 and iD5",
+  "feature": "Two wavelength-matched detectors that read both colors of a ratio at once?",
+  "status": "No",
+  "answer": "No. Ratios are read one color after the other.",
+  "profile": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#questions-and-answers-molecular-devices-spectramax-id3-and-id5-plate-readers",
+  "sources": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Molecular Devices SpectraMax iD3 and iD5",
+  "feature": "Detectors and electronics that are cooled and held steady?",
+  "status": "Partly",
+  "answer": "Partly. The detector is cooled; MD publishes no warm-up, stability or drift figure.",
+  "profile": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#questions-and-answers-molecular-devices-spectramax-id3-and-id5-plate-readers",
+  "sources": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Molecular Devices SpectraMax iD3 and iD5",
+  "feature": "A chamber that follows the room temperature automatically?",
+  "status": "No",
+  "answer": "No. The temperature shown is the chamber air’s.",
+  "profile": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#questions-and-answers-molecular-devices-spectramax-id3-and-id5-plate-readers",
+  "sources": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Molecular Devices SpectraMax iD3 and iD5",
+  "feature": "Automatic gain for every well inside one read, kinetics included?",
+  "status": "Partly",
+  "answer": "Partly. Automatic gain on endpoint reads only; a kinetic gets one fixed gain.",
+  "profile": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#questions-and-answers-molecular-devices-spectramax-id3-and-id5-plate-readers",
+  "sources": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Molecular Devices SpectraMax iD3 and iD5",
+  "feature": "Injection at the read position, with unused reagent returned to the bottle?",
+  "status": "No",
+  "answer": "No. It waits half a second after injecting, and the tubing locks out at 3,000 mL.",
+  "profile": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#questions-and-answers-molecular-devices-spectramax-id3-and-id5-plate-readers",
+  "sources": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Molecular Devices SpectraMax iD3 and iD5",
+  "feature": "Software with no license key or seat count?",
+  "status": "No",
+  "answer": "No. SoftMax Pro is licensed by the seat; importing touchscreen data is a separate license.",
+  "profile": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#questions-and-answers-molecular-devices-spectramax-id3-and-id5-plate-readers",
+  "sources": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Molecular Devices SpectraMax iD3 and iD5",
+  "feature": "Software that knows which optics are fitted?",
+  "status": "Yes",
+  "answer": "Yes. iD5 filter slides are identified automatically.",
+  "profile": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#questions-and-answers-molecular-devices-spectramax-id3-and-id5-plate-readers",
+  "sources": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Molecular Devices SpectraMax iD3 and iD5",
+  "feature": "Every mode readable from below through the same optics?",
+  "status": "No",
+  "answer": "No. Bottom luminescence is a factory option, 20 to 30 times weaker than the top read.",
+  "profile": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#questions-and-answers-molecular-devices-spectramax-id3-and-id5-plate-readers",
+  "sources": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Molecular Devices SpectraMax iD3 and iD5",
+  "feature": "A crosstalk aperture applied automatically?",
+  "status": "No",
+  "answer": "No. MD support has told customers to use every other well.",
+  "profile": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#questions-and-answers-molecular-devices-spectramax-id3-and-id5-plate-readers",
+  "sources": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Molecular Devices SpectraMax iD3 and iD5",
+  "feature": "A brochure figure that is also the acceptance figure?",
+  "status": "No",
+  "answer": "No. The brochure prints optimized figures; the guarantees are up to ten times looser.",
+  "profile": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#questions-and-answers-molecular-devices-spectramax-id3-and-id5-plate-readers",
+  "sources": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Molecular Devices SpectraMax iD3 and iD5",
+  "feature": "Every lamp flash measured and corrected, with no recalibration mid-run?",
+  "status": "Not published",
+  "answer": "Not published.",
+  "profile": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#questions-and-answers-molecular-devices-spectramax-id3-and-id5-plate-readers",
+  "sources": "https://discoveryinpractice.com/compare/molecular-devices-spectramax-id3-and-id5-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Revvity (formerly PerkinElmer) EnVision Nexus",
+  "feature": "A dedicated low-noise detector for luminescence, separate from the fluorescence detector?",
+  "status": "Yes",
+  "answer": "Yes. As an option: a photon counter that reads one color, from the top only.",
+  "profile": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#questions-and-answers-revvity-formerly-perkinelmer-envision-nexus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Revvity (formerly PerkinElmer) EnVision Nexus",
+  "feature": "A monochromator whose bandwidth tunes up to 100 nm?",
+  "status": "No",
+  "answer": "No. No monochromator.",
+  "profile": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#questions-and-answers-revvity-formerly-perkinelmer-envision-nexus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Revvity (formerly PerkinElmer) EnVision Nexus",
+  "feature": "A dichroic mirror that tunes to the dye, on a path with no light guides?",
+  "status": "No",
+  "answer": "No. Each filter module carries fixed mirrors.",
+  "profile": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#questions-and-answers-revvity-formerly-perkinelmer-envision-nexus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Revvity (formerly PerkinElmer) EnVision Nexus",
+  "feature": "Two wavelength-matched detectors that read both colors of a ratio at once?",
+  "status": "Partly",
+  "answer": "Partly. On the filter path only; the ultrasensitive detector and fast Alpha have one channel.",
+  "profile": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#questions-and-answers-revvity-formerly-perkinelmer-envision-nexus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Revvity (formerly PerkinElmer) EnVision Nexus",
+  "feature": "Detectors and electronics that are cooled and held steady?",
+  "status": "No",
+  "answer": "No. No cooling in any generation.",
+  "profile": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#questions-and-answers-revvity-formerly-perkinelmer-envision-nexus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Revvity (formerly PerkinElmer) EnVision Nexus",
+  "feature": "A chamber that follows the room temperature automatically?",
+  "status": "Partly",
+  "answer": "Partly. On the stacker the chamber is adjusted to ambient; it can’t go below the room, and each result stores one temperature.",
+  "profile": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#questions-and-answers-revvity-formerly-perkinelmer-envision-nexus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Revvity (formerly PerkinElmer) EnVision Nexus",
+  "feature": "Automatic gain for every well inside one read, kinetics included?",
+  "status": "No",
+  "answer": "No. No gain to set, and no saturation flag on the sensitive path.",
+  "profile": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#questions-and-answers-revvity-formerly-perkinelmer-envision-nexus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Revvity (formerly PerkinElmer) EnVision Nexus",
+  "feature": "Injection at the read position, with unused reagent returned to the bottle?",
+  "status": "Not published",
+  "answer": "Not published. The manual has no injector specification.",
+  "profile": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#questions-and-answers-revvity-formerly-perkinelmer-envision-nexus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Revvity (formerly PerkinElmer) EnVision Nexus",
+  "feature": "Software with no license key or seat count?",
+  "status": "No",
+  "answer": "No. It runs from a Revvity-supplied PC kept off the customer’s network.",
+  "profile": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#questions-and-answers-revvity-formerly-perkinelmer-envision-nexus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Revvity (formerly PerkinElmer) EnVision Nexus",
+  "feature": "Software that knows which optics are fitted?",
+  "status": "Partly",
+  "answer": "Partly. Filter modules are recognized; a mismatched crosstalk aperture can still run.",
+  "profile": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#questions-and-answers-revvity-formerly-perkinelmer-envision-nexus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Revvity (formerly PerkinElmer) EnVision Nexus",
+  "feature": "Every mode readable from below through the same optics?",
+  "status": "No",
+  "answer": "No. Only fluorescence, TRF and standard luminescence read from below.",
+  "profile": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#questions-and-answers-revvity-formerly-perkinelmer-envision-nexus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Revvity (formerly PerkinElmer) EnVision Nexus",
+  "feature": "A crosstalk aperture applied automatically?",
+  "status": "No",
+  "answer": "No. Apertures are loaded by hand to match the plate format.",
+  "profile": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#questions-and-answers-revvity-formerly-perkinelmer-envision-nexus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Revvity (formerly PerkinElmer) EnVision Nexus",
+  "feature": "A brochure figure that is also the acceptance figure?",
+  "status": "No",
+  "answer": "No. Revvity’s own note measured luminescence up to 8,290 times above the sheet.",
+  "profile": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#questions-and-answers-revvity-formerly-perkinelmer-envision-nexus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Revvity (formerly PerkinElmer) EnVision Nexus",
+  "feature": "Every lamp flash measured and corrected, with no recalibration mid-run?",
+  "status": "Not published",
+  "answer": "Not published.",
+  "profile": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#questions-and-answers-revvity-formerly-perkinelmer-envision-nexus-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/revvity-formerly-perkinelmer-envision-nexus-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Tecan Spark",
+  "feature": "A dedicated low-noise detector for luminescence, separate from the fluorescence detector?",
+  "status": "Yes",
+  "answer": "Yes. A separate photon-counting luminescence detector.",
+  "profile": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#questions-and-answers-tecan-spark-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Tecan Spark",
+  "feature": "A monochromator whose bandwidth tunes up to 100 nm?",
+  "status": "Partly",
+  "answer": "Partly. Fixed at 20 nm on the standard module; 5 to 50 nm through a slit on the enhanced one.",
+  "profile": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#questions-and-answers-tecan-spark-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Tecan Spark",
+  "feature": "A dichroic mirror that tunes to the dye, on a path with no light guides?",
+  "status": "Partly",
+  "answer": "Partly. No light guides, but the mirrors are fixed colors the user buys and fits; any other dye goes through a 50% mirror.",
+  "profile": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#questions-and-answers-tecan-spark-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Tecan Spark",
+  "feature": "Two wavelength-matched detectors that read both colors of a ratio at once?",
+  "status": "No",
+  "answer": "No. One fluorescence detector; every ratio is two reads.",
+  "profile": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#questions-and-answers-tecan-spark-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Tecan Spark",
+  "feature": "Detectors and electronics that are cooled and held steady?",
+  "status": "No",
+  "answer": "No. An add-on chiller cools the chamber air; no detector stability figure is published.",
+  "profile": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#questions-and-answers-tecan-spark-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Tecan Spark",
+  "feature": "A chamber that follows the room temperature automatically?",
+  "status": "No",
+  "answer": "No. For Alpha, Tecan’s manual asks for a room held within ±1 °C.",
+  "profile": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#questions-and-answers-tecan-spark-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Tecan Spark",
+  "feature": "Automatic gain for every well inside one read, kinetics included?",
+  "status": "No",
+  "answer": "No. Four gain modes chosen before the run; the wide-range one reads the plate twice.",
+  "profile": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#questions-and-answers-tecan-spark-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Tecan Spark",
+  "feature": "Injection at the read position, with unused reagent returned to the bottle?",
+  "status": "No",
+  "answer": "No. It injects in one place and reads in another.",
+  "profile": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#questions-and-answers-tecan-spark-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Tecan Spark",
+  "feature": "Software with no license key or seat count?",
+  "status": "No",
+  "answer": "No. Two installations, and a PC change can mean requalification.",
+  "profile": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#questions-and-answers-tecan-spark-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Tecan Spark",
+  "feature": "Software that knows which optics are fitted?",
+  "status": "Partly",
+  "answer": "Partly. A user-fitted dichroic is defined in the software by hand.",
+  "profile": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#questions-and-answers-tecan-spark-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Tecan Spark",
+  "feature": "Every mode readable from below through the same optics?",
+  "status": "No",
+  "answer": "No. No luminescence from the bottom in the documents reviewed; bottom fluorescence is 11 to 22 times weaker.",
+  "profile": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#questions-and-answers-tecan-spark-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Tecan Spark",
+  "feature": "A crosstalk aperture applied automatically?",
+  "status": "Partly",
+  "answer": "Partly. The enhanced aperture is a separate line on the quote.",
+  "profile": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#questions-and-answers-tecan-spark-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Tecan Spark",
+  "feature": "A brochure figure that is also the acceptance figure?",
+  "status": "No",
+  "answer": "No. Brochure figures are factory averages; the manual’s are up to 40 times looser.",
+  "profile": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#questions-and-answers-tecan-spark-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Tecan Spark",
+  "feature": "Every lamp flash measured and corrected, with no recalibration mid-run?",
+  "status": "Not published",
+  "answer": "Not published.",
+  "profile": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#questions-and-answers-tecan-spark-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/tecan-spark-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Thermo Scientific Varioskan LUX",
+  "feature": "A dedicated low-noise detector for luminescence, separate from the fluorescence detector?",
+  "status": "No",
+  "answer": "No. One PMT for every mode.",
+  "profile": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#questions-and-answers-thermo-scientific-varioskan-lux-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Thermo Scientific Varioskan LUX",
+  "feature": "A monochromator whose bandwidth tunes up to 100 nm?",
+  "status": "No",
+  "answer": "No. The emission slit is fixed at 12 nm.",
+  "profile": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#questions-and-answers-thermo-scientific-varioskan-lux-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Thermo Scientific Varioskan LUX",
+  "feature": "A dichroic mirror that tunes to the dye, on a path with no light guides?",
+  "status": "No",
+  "answer": "No. Light guides carry the light to and from the well; nothing adjusts to the dye.",
+  "profile": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#questions-and-answers-thermo-scientific-varioskan-lux-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Thermo Scientific Varioskan LUX",
+  "feature": "Two wavelength-matched detectors that read both colors of a ratio at once?",
+  "status": "No",
+  "answer": "No. One detector; every ratio is two reads.",
+  "profile": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#questions-and-answers-thermo-scientific-varioskan-lux-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Thermo Scientific Varioskan LUX",
+  "feature": "Detectors and electronics that are cooled and held steady?",
+  "status": "No",
+  "answer": "No. Drift is handled by a calibration that expires every ten minutes.",
+  "profile": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#questions-and-answers-thermo-scientific-varioskan-lux-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Thermo Scientific Varioskan LUX",
+  "feature": "A chamber that follows the room temperature automatically?",
+  "status": "No",
+  "answer": "No. Temperature holds only while the software is connected.",
+  "profile": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#questions-and-answers-thermo-scientific-varioskan-lux-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Thermo Scientific Varioskan LUX",
+  "feature": "Automatic gain for every well inside one read, kinetics included?",
+  "status": "Partly",
+  "answer": "Partly. A trial flash picks one of four gains; Thermo doesn’t say whether it runs in kinetics.",
+  "profile": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#questions-and-answers-thermo-scientific-varioskan-lux-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Thermo Scientific Varioskan LUX",
+  "feature": "Injection at the read position, with unused reagent returned to the bottle?",
+  "status": "Partly",
+  "answer": "Partly. Two dispensing positions; in the wrong one the plate moves before the read.",
+  "profile": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#questions-and-answers-thermo-scientific-varioskan-lux-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Thermo Scientific Varioskan LUX",
+  "feature": "Software with no license key or seat count?",
+  "status": "Partly",
+  "answer": "Partly. No install limit, but Part 11 is a separate edition and activation needs a code from Thermo.",
+  "profile": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#questions-and-answers-thermo-scientific-varioskan-lux-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Thermo Scientific Varioskan LUX",
+  "feature": "Software that knows which optics are fitted?",
+  "status": "No",
+  "answer": "No. Filters are typed into the software’s filter table by hand.",
+  "profile": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#questions-and-answers-thermo-scientific-varioskan-lux-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Thermo Scientific Varioskan LUX",
+  "feature": "Every mode readable from below through the same optics?",
+  "status": "No",
+  "answer": "No. Fixed optics with no focus; from below it is ten times less sensitive.",
+  "profile": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#questions-and-answers-thermo-scientific-varioskan-lux-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Thermo Scientific Varioskan LUX",
+  "feature": "A crosstalk aperture applied automatically?",
+  "status": "No",
+  "answer": "No. The remedy is a smaller aperture that cuts the signal.",
+  "profile": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#questions-and-answers-thermo-scientific-varioskan-lux-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Thermo Scientific Varioskan LUX",
+  "feature": "A brochure figure that is also the acceptance figure?",
+  "status": "No",
+  "answer": "No. Figures carry no volume, flash count or read time.",
+  "profile": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#questions-and-answers-thermo-scientific-varioskan-lux-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ },
+ {
+  "reader": "Thermo Scientific Varioskan LUX",
+  "feature": "Every lamp flash measured and corrected, with no recalibration mid-run?",
+  "status": "No",
+  "answer": "No. Calibrations expire every ten minutes (luminescence) and every hour (absorbance).",
+  "profile": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#questions-and-answers-thermo-scientific-varioskan-lux-plate-reader",
+  "sources": "https://discoveryinpractice.com/compare/thermo-scientific-varioskan-lux-specifications/#about-the-sources",
+  "scorecard": "https://discoveryinpractice.com/compare/plate-reader-comparison/#which-plate-readers-have-which-features"
+ }
+]
